@@ -1,75 +1,75 @@
-{
-  "phase": "nacos",
-  "environment": "Docker Compose / shared MySQL 8.4 / loopback HTTP",
-  "started": "2026-11-28 16:07:21",
-  "result": {
-    "before": [
-      {
-        "serviceId": "cinema-schedule-service",
-        "host": "192.0.2.1",
-        "port": 8081,
-        "secure": false
-      },
-      {
-        "serviceId": "cinema-schedule-service",
-        "host": "192.0.2.2",
-        "port": 8081,
-        "secure": false
-      }
-    ],
-    "hits": {
-      "schedule-b": 6,
-      "schedule-a": 6
-    },
-    "sharedMovie": {
-      "id": 4,
-      "title": "round2 shared 1922201e updated",
-      "duration": 120,
-      "genre": "test",
-      "description": null,
-      "posterUrl": null,
-      "status": "ACTIVE",
-      "createdAt": "2026-11-28T16:07:31.724"
-    },
-    "sameDataOnB": {
-      "id": 4,
-      "title": "round2 shared 1922201e",
-      "duration": 120,
-      "genre": "test",
-      "description": null,
-      "posterUrl": null,
-      "status": "ACTIVE",
-      "createdAt": "2026-11-28T16:07:31.724"
-    },
-    "remaining": [
-      {
-        "serviceId": "cinema-schedule-service",
-        "host": "192.0.2.1",
-        "port": 8081,
-        "secure": false
-      }
-    ],
-    "singleHits": {
-      "schedule-a": 6
-    },
-    "after": [
-      {
-        "serviceId": "cinema-schedule-service",
-        "host": "192.0.2.1",
-        "port": 8081,
-        "secure": false
-      },
-      {
-        "serviceId": "cinema-schedule-service",
-        "host": "192.0.2.2",
-        "port": 8081,
-        "secure": false
-      }
-    ],
-    "recoveredHits": {
-      "schedule-b": 6,
-      "schedule-a": 6
-    }
-  },
-  "status": "PASS"
+{
+  "phase": "nacos",
+  "environment": "Docker Compose / shared MySQL 8.4 / loopback HTTP",
+  "started": "2026-11-28 16:07:21",
+  "result": {
+    "before": [
+      {
+        "serviceId": "cinema-schedule-service",
+        "host": "192.0.2.1",
+        "port": 8081,
+        "secure": false
+      },
+      {
+        "serviceId": "cinema-schedule-service",
+        "host": "192.0.2.2",
+        "port": 8081,
+        "secure": false
+      }
+    ],
+    "hits": {
+      "schedule-b": 6,
+      "schedule-a": 6
+    },
+    "sharedMovie": {
+      "id": 4,
+      "title": "round2 shared 1922201e updated",
+      "duration": 120,
+      "genre": "test",
+      "description": null,
+      "posterUrl": null,
+      "status": "ACTIVE",
+      "createdAt": "2026-11-28T16:07:31.724"
+    },
+    "sameDataOnB": {
+      "id": 4,
+      "title": "round2 shared 1922201e",
+      "duration": 120,
+      "genre": "test",
+      "description": null,
+      "posterUrl": null,
+      "status": "ACTIVE",
+      "createdAt": "2026-11-28T16:07:31.724"
+    },
+    "remaining": [
+      {
+        "serviceId": "cinema-schedule-service",
+        "host": "192.0.2.1",
+        "port": 8081,
+        "secure": false
+      }
+    ],
+    "singleHits": {
+      "schedule-a": 6
+    },
+    "after": [
+      {
+        "serviceId": "cinema-schedule-service",
+        "host": "192.0.2.1",
+        "port": 8081,
+        "secure": false
+      },
+      {
+        "serviceId": "cinema-schedule-service",
+        "host": "192.0.2.2",
+        "port": 8081,
+        "secure": false
+      }
+    ],
+    "recoveredHits": {
+      "schedule-b": 6,
+      "schedule-a": 6
+    }
+  },
+  "status": "PASS"
 }

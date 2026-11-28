@@ -1,5 +1,6 @@
 {
   "sourceSha256": "5744f01dd654b838391d23ffe0c284d821bc0a0fce0c18594aa61900d633d675",
-  "publishedSha256": "5744f01dd654b838391d23ffe0c284d821bc0a0fce0c18594aa61900d633d675",
-  "policy": "paths, usernames, personal emails, sessions and private network addresses masked; test outcomes unchanged"
+  "publishedSha256": "36c3f11b42865cc7f32d471bc554760394cf5d00d1a5e80e754f351f9c71bc29",
+  "policy": "paths, usernames, personal emails, sessions and private network addresses masked; test outcomes unchanged",
+  "newlinePolicy": "LF; Windows duplicate carriage returns normalized without changing outcomes"
 }

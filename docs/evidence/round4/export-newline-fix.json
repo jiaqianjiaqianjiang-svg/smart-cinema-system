@@ -1,0 +1,6 @@
+{
+  "issue": "Windows raw JSON exports acquired duplicate carriage returns when write_text translated CRLF again",
+  "effect": "git diff --check reported trailing carriage returns; no test result changed",
+  "fix": "normalize published fourth-stage text to LF, fix exporter, recompute actual published-byte SHA256 sidecars",
+  "originalEvidence": "raw and historical round2/round3 evidence retained"
+}

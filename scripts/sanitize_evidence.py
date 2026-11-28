@@ -2,6 +2,7 @@
 from pathlib import Path
 import argparse,re,hashlib,json,ipaddress
 def sanitize(text):
+    text=text.replace('\r\r\n','\n').replace('\r\n','\n').replace('\r','\n')
     text=re.sub(r'(?<![A-Za-z0-9_])[A-Za-z]:[\\/]+[^\s"\'<>\)\],;]+','<REDACTED_LOCAL_PATH>',text)
     text=re.sub(r'WIN-[A-Z0-9-]+','DEV-HOST',text)
     text=re.sub(r'(?i)\bAdministrator\b','DEV_USER',text)

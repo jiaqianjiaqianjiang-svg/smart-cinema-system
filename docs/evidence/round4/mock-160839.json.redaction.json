@@ -1,5 +1,6 @@
 {
   "sourceSha256": "77c97b20c7b60b4953dc949e7e9e18fc302e2a86af7274227dfac8537fbf76fc",
-  "publishedSha256": "77c97b20c7b60b4953dc949e7e9e18fc302e2a86af7274227dfac8537fbf76fc",
-  "policy": "private paths/IPs redacted; observed outcomes retained"
+  "publishedSha256": "c0d9ba4c9872139b38982f3c62ea811c0e673dca7bce3fc587b9c1c12dae6684",
+  "policy": "private paths/IPs redacted; observed outcomes retained",
+  "newlinePolicy": "LF; Windows duplicate carriage returns normalized without changing outcomes"
 }

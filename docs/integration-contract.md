@@ -1,3 +1,5 @@
+> 第四阶段公共工程说明（2026-11-28）：当前模块位于 `backend/`，构建使用 `mvn -f backend/pom.xml clean verify`；初始化脚本为 `database/init/01-schedule.sql`，Dockerfile位于 `deploy/docker/`。第三轮历史验收结论保留，实际新工程验证见 [test-record.md](test-record.md)，协作入口见 [development-guide.md](development-guide.md)。正式订单/认证/检票尚未集成。
+
 # 小组内部接口契约 v1（第三轮暂定版）
 
 排期服务名 `cinema-schedule-service`；订单服务名暂定 `cinema-order-service`，由全组统一后配置替换。本文是代码已支持的对接规范，不代表代光金的正式订单模块已经实现。HTTP Mock 只证明接口和流程可运行。

@@ -1,3 +1,4 @@
+from runtime import port as mapped_port
 """Measure Sentinel responses for one schedule-service instance with Python stdlib."""
 import argparse
 import concurrent.futures
@@ -31,7 +32,7 @@ def one(url):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--url", default="http://127.0.0.1:8081/api/showtimes")
+    parser.add_argument("--url", default=f"http://127.0.0.1:{mapped_port(8081)}/api/showtimes")
     parser.add_argument("--count", type=int, default=20)
     parser.add_argument("--workers", type=int, default=20)
     parser.add_argument("--delay-ms", type=int, default=0)

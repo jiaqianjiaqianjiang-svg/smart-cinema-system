@@ -1,0 +1,4 @@
+movie	20
+hall	22
+seat	254
+showtime	32

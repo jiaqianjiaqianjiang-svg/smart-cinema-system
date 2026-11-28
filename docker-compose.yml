@@ -1,3 +1,4 @@
+name: smart-cinema-system
 services:
   mysql:
     image: mysql:8.4.13
@@ -11,7 +12,7 @@ services:
       - "127.0.0.1:${MYSQL_PORT:-3306}:3306"
     volumes:
       - mysql-data:/var/lib/mysql
-      - ./database/init.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+      - ./database/init/01-schedule.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
       - ./database/migrations/V3__stable_seats_lifecycle.sql:/docker-entrypoint-initdb.d/02-v3.sql:ro
       - ./database/migrations/V4__operation_results.sql:/docker-entrypoint-initdb.d/03-v4.sql:ro
     healthcheck:
@@ -62,7 +63,7 @@ services:
   sentinel-dashboard:
     build:
       context: .
-      dockerfile: deploy/Dockerfile.sentinel
+      dockerfile: deploy/docker/Dockerfile.sentinel
     environment:
       SENTINEL_USERNAME: ${SENTINEL_USERNAME:?set in .env}
       SENTINEL_PASSWORD: ${SENTINEL_PASSWORD:?set in .env}
@@ -76,12 +77,12 @@ services:
     mem_limit: 384m
 
   schedule:
-    profiles: [apps]
+    profiles: [apps, schedule]
     build:
       context: .
-      dockerfile: deploy/Dockerfile.app
+      dockerfile: deploy/docker/Dockerfile.app
       args:
-        JAR_FILE: cinema-schedule-service/target/cinema-schedule-service-0.1.0-SNAPSHOT.jar
+        JAR_FILE: backend/cinema-schedule-service/target/cinema-schedule-service-0.1.0-SNAPSHOT.jar
     environment:
       SCHEDULE_PORT: 8081
       SCHEDULE_INSTANCE_ID: schedule-a
@@ -98,7 +99,7 @@ services:
       NACOS_SERVER_ADDR: nacos:8848
       SENTINEL_DASHBOARD: sentinel-dashboard:8858
     ports:
-      - "127.0.0.1:8081:8081"
+      - "127.0.0.1:${SCHEDULE_HTTP_PORT:-8081}:8081"
     depends_on:
       mysql:
         condition: service_healthy
@@ -113,19 +114,19 @@ services:
     mem_limit: 512m
 
   consumer:
-    profiles: [apps]
+    profiles: [apps, schedule]
     build:
       context: .
-      dockerfile: deploy/Dockerfile.app
+      dockerfile: deploy/docker/Dockerfile.app
       args:
-        JAR_FILE: cinema-consumer-demo/target/cinema-consumer-demo-0.1.0-SNAPSHOT.jar
+        JAR_FILE: backend/cinema-consumer-demo/target/cinema-consumer-demo-0.1.0-SNAPSHOT.jar
     environment:
       CONSUMER_PORT: 8082
       SPRING_PROFILES_ACTIVE: ${CONSUMER_PROFILES:-default}
       SPRING_CLOUD_SENTINEL_TRANSPORT_DASHBOARD: sentinel-dashboard:8858
       NACOS_SERVER_ADDR: nacos:8848
     ports:
-      - "127.0.0.1:8082:8082"
+      - "127.0.0.1:${CONSUMER_HTTP_PORT:-8082}:8082"
     depends_on:
       nacos:
         condition: service_healthy
@@ -138,12 +139,12 @@ services:
     mem_limit: 384m
 
   coordinator-a:
-    profiles: [apps]
+    profiles: [apps, schedule]
     build:
       context: .
-      dockerfile: deploy/Dockerfile.app
+      dockerfile: deploy/docker/Dockerfile.app
       args:
-        JAR_FILE: cinema-coordinator/target/cinema-coordinator-0.1.0-SNAPSHOT.jar
+        JAR_FILE: backend/cinema-coordinator/target/cinema-coordinator-0.1.0-SNAPSHOT.jar
     environment:
       COORDINATOR_PORT: 8083
       COORDINATOR_INSTANCE_ID: A
@@ -153,7 +154,7 @@ services:
       ZK_CONNECT: zookeeper:2181
       RECONCILE_DRY_RUN: "true"
     ports:
-      - "127.0.0.1:8083:8083"
+      - "127.0.0.1:${COORDINATOR_A_HTTP_PORT:-8083}:8083"
     depends_on:
       zookeeper:
         condition: service_healthy
@@ -166,12 +167,12 @@ services:
     mem_limit: 384m
 
   coordinator-b:
-    profiles: [apps]
+    profiles: [apps, schedule]
     build:
       context: .
-      dockerfile: deploy/Dockerfile.app
+      dockerfile: deploy/docker/Dockerfile.app
       args:
-        JAR_FILE: cinema-coordinator/target/cinema-coordinator-0.1.0-SNAPSHOT.jar
+        JAR_FILE: backend/cinema-coordinator/target/cinema-coordinator-0.1.0-SNAPSHOT.jar
     environment:
       COORDINATOR_PORT: 8084
       COORDINATOR_INSTANCE_ID: B
@@ -181,7 +182,7 @@ services:
       ZK_CONNECT: zookeeper:2181
       RECONCILE_DRY_RUN: "true"
     ports:
-      - "127.0.0.1:8084:8084"
+      - "127.0.0.1:${COORDINATOR_B_HTTP_PORT:-8084}:8084"
     depends_on:
       zookeeper:
         condition: service_healthy

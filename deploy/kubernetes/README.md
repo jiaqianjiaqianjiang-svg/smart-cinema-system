@@ -1,0 +1,3 @@
+# Kubernetes集成预留
+
+由林航宇在真实模块联合验收后添加Deployment/Service/Ingress及配置引用。当前没有声称完成Kubernetes部署，不生成指向不存在业务服务的清单。建议镜像以commit SHA标识，密钥使用集群Secret且不入Git；基础运行以根Compose为准。

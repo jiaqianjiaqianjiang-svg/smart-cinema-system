@@ -6,6 +6,8 @@ spring:
   cloud:
     nacos:
       discovery:
+        ip: ${NACOS_DISCOVERY_IP:}
+        port: ${NACOS_DISCOVERY_PORT:${server.port}}
         server-addr: ${NACOS_SERVER_ADDR:localhost:8848}
         username: ${NACOS_USERNAME:}
         password: ${NACOS_PASSWORD:}
@@ -16,6 +18,7 @@ spring:
       transport:
         dashboard: ${SENTINEL_DASHBOARD:localhost:8858}
         port: ${SENTINEL_CLIENT_PORT:8719}
+        client-ip: ${SENTINEL_CLIENT_IP:}
   datasource:
     url: ${DB_URL}
     username: ${DB_USER}

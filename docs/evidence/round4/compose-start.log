@@ -1,0 +1,234 @@
+ Image smart-cinema-round4-coordinator-a Building 
+ Image smart-cinema-round4-consumer Building 
+ Image smart-cinema-round4-sentinel-dashboard Building 
+ Image smart-cinema-round4-mock-orders Building 
+ Image smart-cinema-round4-schedule Building 
+ Image smart-cinema-round4-coordinator-b Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 4.02kB 0.0s done
+#1 DONE 0.0s
+
+#2 [sentinel-dashboard internal] load build definition from Dockerfile.sentinel
+#2 transferring dockerfile: 446B done
+#2 DONE 0.1s
+
+#3 [coordinator-a internal] load build definition from Dockerfile.app
+#3 transferring dockerfile: 199B 0.0s done
+#3 DONE 0.1s
+
+#4 [coordinator-b internal] load metadata for docker.io/library/eclipse-temurin:17.0.20.1_1-jre
+#4 DONE 0.0s
+
+#5 [schedule internal] load .dockerignore
+#5 transferring context: 298B 0.0s done
+#5 DONE 0.0s
+
+#6 [schedule 1/3] FROM docker.io/library/eclipse-temurin:17.0.20.1_1-jre@sha256:33de5586014f156ad310ac8e15a671f94b3b57b7699ccfda90bf12e66841e29a
+#6 resolve docker.io/library/eclipse-temurin:17.0.20.1_1-jre@sha256:33de5586014f156ad310ac8e15a671f94b3b57b7699ccfda90bf12e66841e29a 0.0s done
+#6 resolve docker.io/library/eclipse-temurin:17.0.20.1_1-jre@sha256:33de5586014f156ad310ac8e15a671f94b3b57b7699ccfda90bf12e66841e29a 0.0s done
+#6 DONE 0.1s
+
+#7 [coordinator-b internal] load build context
+#7 ...
+
+#8 [sentinel-dashboard 3/3] ADD https://github.com/alibaba/Sentinel/releases/download/1.8.8/sentinel-dashboard-1.8.8.jar /app/sentinel-dashboard.jar
+#8 DONE 2.0s
+
+#9 [sentinel-dashboard 2/3] WORKDIR /app
+#9 CACHED
+
+#10 [sentinel-dashboard 3/3] ADD https://github.com/alibaba/Sentinel/releases/download/1.8.8/sentinel-dashboard-1.8.8.jar /app/sentinel-dashboard.jar
+#10 CACHED
+
+#7 [coordinator-b internal] load build context
+#7 ...
+
+#11 [sentinel-dashboard] exporting to image
+#11 exporting layers done
+#11 exporting manifest sha256:b20346eeb5a47b7b04e89994dd382082af3762478eb9084ba1ff5e65bc0c722f 0.0s done
+#11 exporting config sha256:61045ff2a0e3c53268ab92db4df508a03b9c0f047b23c1ed9ddc2926121593f3 0.0s done
+#11 exporting attestation manifest sha256:6f357c347597ba406704ced31a2ddb86933584972c81a7b96b893101c54ccfab 0.0s done
+#11 exporting manifest list sha256:c0f5f961870e9c5c861cfcca3f83cc96e4dd93bb5094dad9e13097ceb3737918 0.0s done
+#11 naming to docker.io/library/smart-cinema-round4-sentinel-dashboard:latest done
+#11 unpacking to docker.io/library/smart-cinema-round4-sentinel-dashboard:latest done
+#11 DONE 0.2s
+
+#7 [coordinator-b internal] load build context
+#7 ...
+
+#12 [sentinel-dashboard] resolving provenance for metadata file
+#12 DONE 0.2s
+
+#7 [coordinator-b internal] load build context
+#7 transferring context: 23.53MB 5.0s
+#7 transferring context: 39.53MB 8.5s done
+#7 DONE 8.6s
+
+#9 [schedule 2/3] WORKDIR /app
+#9 CACHED
+
+#13 [coordinator-b 3/3] COPY backend/cinema-coordinator/target/cinema-coordinator-0.1.0-SNAPSHOT.jar app.jar
+#13 DONE 0.2s
+
+#14 [coordinator-b] exporting to image
+#14 exporting layers
+#14 ...
+
+#15 [schedule internal] load build context
+#15 ...
+
+#16 [consumer internal] load build context
+#16 transferring context: 50.23MB 10.1s done
+#16 DONE 10.1s
+
+#15 [schedule internal] load build context
+#15 ...
+
+#17 [consumer 3/3] COPY backend/cinema-consumer-demo/target/cinema-consumer-demo-0.1.0-SNAPSHOT.jar app.jar
+#17 DONE 0.4s
+
+#14 [coordinator-b] exporting to image
+#14 exporting layers 1.6s done
+#14 exporting manifest sha256:b2e0c9161cc7981180125e785b14fd476594b38a87862787f9b94c076de5a017 0.1s done
+#14 exporting config sha256:4979bf6da7928fe2a3f33fc232999b43ef5d2548fe2c49c2b914a09e984269bb 0.1s done
+#14 exporting attestation manifest sha256:59e5e06b85fa802767e9f13528f0d3bf55d0f7141068dd550731121e72232520 0.1s done
+#14 exporting manifest list sha256:e42fd2999dda57d7c14bd7e34f705d0b5a8d97b3bc7b8702c7cf61d16e7ac5fc
+#14 exporting manifest list sha256:e42fd2999dda57d7c14bd7e34f705d0b5a8d97b3bc7b8702c7cf61d16e7ac5fc 0.1s done
+#14 naming to docker.io/library/smart-cinema-round4-coordinator-b:latest 0.1s done
+#14 unpacking to docker.io/library/smart-cinema-round4-coordinator-b:latest
+#14 ...
+
+#15 [schedule internal] load build context
+#15 transferring context: 63.75MB 11.0s done
+#15 DONE 11.1s
+
+#18 [schedule 3/3] COPY backend/cinema-schedule-service/target/cinema-schedule-service-0.1.0-SNAPSHOT.jar app.jar
+#18 ...
+
+#19 [coordinator-a] exporting to image
+#19 exporting layers 1.6s done
+#19 exporting manifest sha256:26de39437b2e98c60947acc583d2a43df9b5c3ae4631bf2077354e9ad20c31aa 0.1s done
+#19 exporting config sha256:41b1fab7cc92a4537614cadab4c59a18bd714a2904688196f8bb36796ba36288 0.1s done
+#19 exporting attestation manifest sha256:d2d5165d6e5e9ed81c58098659890dd37ac851463493ff57381a6e63ec9c525e 0.1s done
+#19 exporting manifest list sha256:fcb5dd9b7a1a080330dc486c196699cbf50593e444cfbe8adc68db56473ee10a 0.0s done
+#19 naming to docker.io/library/smart-cinema-round4-coordinator-a:latest 0.0s done
+#19 unpacking to docker.io/library/smart-cinema-round4-coordinator-a:latest 0.6s done
+#19 DONE 2.6s
+
+#14 [coordinator-b] exporting to image
+#14 unpacking to docker.io/library/smart-cinema-round4-coordinator-b:latest 0.6s done
+#14 DONE 2.6s
+
+#20 [mock-orders] exporting to image
+#20 exporting layers 1.6s done
+#20 exporting manifest sha256:bc6febaebe05e5099a197b80661cea38bdbe10c5b2d89df9ea1fce3226bc16bd 0.1s done
+#20 exporting config sha256:1e1a25d9d4c350680f02a9ab8962c0d66caf43f49174a838da172280fa34f7a2 0.1s done
+#20 exporting attestation manifest sha256:f167ab414082bf247e79dd5e7a9eef0b070e3f8fa80906083f894e24854ad500 0.1s done
+#20 exporting manifest list sha256:e9742c48de039cc28a5df562a4bbbc5c8a21484c701ffa5d8e4006dab39e7c1c 0.1s done
+#20 naming to docker.io/library/smart-cinema-round4-mock-orders:latest 0.0s done
+#20 unpacking to docker.io/library/smart-cinema-round4-mock-orders:latest 0.7s done
+#20 DONE 2.7s
+
+#21 [consumer] exporting to image
+#21 ...
+
+#18 [schedule 3/3] COPY backend/cinema-schedule-service/target/cinema-schedule-service-0.1.0-SNAPSHOT.jar app.jar
+#18 DONE 0.6s
+
+#22 [coordinator-b] resolving provenance for metadata file
+#22 DONE 0.1s
+
+#23 [coordinator-a] resolving provenance for metadata file
+#23 DONE 0.2s
+
+#24 [mock-orders] resolving provenance for metadata file
+#24 DONE 0.0s
+
+#25 [schedule] exporting to image
+#25 ...
+
+#21 [consumer] exporting to image
+#21 exporting layers 2.1s done
+#21 exporting manifest sha256:c890a247c16268ce04819bb01595532d0adec9d86ae67e8f9e436aa6b7a79f37 0.0s done
+#21 exporting config sha256:6dee5da7d30df8ced99b90df08d2479915696233a064f9cf39bffbcc7127b6f6 0.0s done
+#21 exporting attestation manifest sha256:d9e0d6350c6651ad0c836c2f215d4419a2cc9dfdfec36e37c7542fca09222555 0.0s done
+#21 exporting manifest list sha256:37c1ac9a1d5cbbc90550894971114515ccb8787683bd0046562bea40250f4372 0.0s done
+#21 naming to docker.io/library/smart-cinema-round4-consumer:latest done
+#21 unpacking to docker.io/library/smart-cinema-round4-consumer:latest 0.3s done
+#21 DONE 2.5s
+
+#26 [consumer] resolving provenance for metadata file
+#26 DONE 0.0s
+
+#25 [schedule] exporting to image
+#25 exporting layers 1.9s done
+#25 exporting manifest sha256:62e65ebe3e368e3768b57e9f29640cbc6a9a4b9c28be557a6a1a762517269beb 0.0s done
+#25 exporting config sha256:9df0f3a6898265a6556439edec432fd4e065cf5fd3f54e449607031a99b6c6db 0.0s done
+#25 exporting attestation manifest sha256:ebce59e6c5bae2032acd996823e3b76c511dfa35b6f9c3fe323f110cfc407d5b 0.0s done
+#25 exporting manifest list sha256:65b1ffdbcccac8fd6ae65d3562db34ad3cdb2fba5b3c6569775330594cd38818 0.0s done
+#25 naming to docker.io/library/smart-cinema-round4-schedule:latest
+#25 naming to docker.io/library/smart-cinema-round4-schedule:latest done
+#25 unpacking to docker.io/library/smart-cinema-round4-schedule:latest
+#25 unpacking to docker.io/library/smart-cinema-round4-schedule:latest 0.6s done
+#25 DONE 2.6s
+
+#27 [schedule] resolving provenance for metadata file
+#27 DONE 0.0s
+ Image smart-cinema-round4-mock-orders Built 
+ Image smart-cinema-round4-coordinator-a Built 
+ Image smart-cinema-round4-coordinator-b Built 
+ Image smart-cinema-round4-schedule Built 
+ Image smart-cinema-round4-sentinel-dashboard Built 
+ Image smart-cinema-round4-consumer Built 
+ Volume smart-cinema-round4_nacos-data Creating 
+ Network smart-cinema-round4_default Creating 
+ Volume smart-cinema-round4_mysql-data Creating 
+ Volume smart-cinema-round4_zk-data Creating 
+ Volume smart-cinema-round4_zk-log Creating 
+ Volume smart-cinema-round4_zk-data Created 
+ Volume smart-cinema-round4_zk-log Created 
+ Volume smart-cinema-round4_mysql-data Created 
+ Volume smart-cinema-round4_nacos-data Created 
+ Network smart-cinema-round4_default Created 
+ Container smart-cinema-round4-nacos-1 Creating 
+ Container smart-cinema-round4-sentinel-dashboard-1 Creating 
+ Container smart-cinema-round4-mock-orders-1 Creating 
+ Container smart-cinema-round4-zookeeper-1 Creating 
+ Container smart-cinema-round4-mysql-1 Creating 
+ Container smart-cinema-round4-zookeeper-1 Created 
+ Container smart-cinema-round4-coordinator-b-1 Creating 
+ Container smart-cinema-round4-coordinator-a-1 Creating 
+ Container smart-cinema-round4-sentinel-dashboard-1 Created 
+ Container smart-cinema-round4-nacos-1 Created 
+ Container smart-cinema-round4-mock-orders-1 Created 
+ Container smart-cinema-round4-consumer-1 Creating 
+ Container smart-cinema-round4-mysql-1 Created 
+ Container smart-cinema-round4-schedule-1 Creating 
+ Container smart-cinema-round4-coordinator-b-1 Created 
+ Container smart-cinema-round4-coordinator-a-1 Created 
+ Container smart-cinema-round4-consumer-1 Created 
+ Container smart-cinema-round4-schedule-1 Created 
+ Container smart-cinema-round4-mock-orders-1 Starting 
+ Container smart-cinema-round4-mysql-1 Starting 
+ Container smart-cinema-round4-nacos-1 Starting 
+ Container smart-cinema-round4-zookeeper-1 Starting 
+ Container smart-cinema-round4-sentinel-dashboard-1 Starting 
+ Container smart-cinema-round4-mock-orders-1 Started 
+ Container smart-cinema-round4-mysql-1 Started 
+ Container smart-cinema-round4-mysql-1 Waiting 
+ Container smart-cinema-round4-nacos-1 Started 
+ Container smart-cinema-round4-nacos-1 Waiting 
+ Container smart-cinema-round4-zookeeper-1 Started 
+ Container smart-cinema-round4-zookeeper-1 Waiting 
+ Container smart-cinema-round4-sentinel-dashboard-1 Started 
+ Container smart-cinema-round4-zookeeper-1 Healthy 
+ Container smart-cinema-round4-coordinator-b-1 Starting 
+ Container smart-cinema-round4-coordinator-a-1 Starting 
+ Container smart-cinema-round4-coordinator-b-1 Started 
+ Container smart-cinema-round4-coordinator-a-1 Started 
+ Container smart-cinema-round4-nacos-1 Healthy 
+ Container smart-cinema-round4-consumer-1 Starting 
+ Container smart-cinema-round4-consumer-1 Started 
+ Container smart-cinema-round4-mysql-1 Healthy 
+ Container smart-cinema-round4-schedule-1 Starting 
+ Container smart-cinema-round4-schedule-1 Started 

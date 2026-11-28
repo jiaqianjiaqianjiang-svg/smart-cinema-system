@@ -1,0 +1,30 @@
+"""Export text evidence for public review. Never changes the raw input or test outcomes."""
+from pathlib import Path
+import argparse,re,hashlib,json,ipaddress
+def sanitize(text):
+    text=re.sub(r'(?<![A-Za-z0-9_])[A-Za-z]:[\\/]+[^\s"\'<>\)\],;]+','<REDACTED_LOCAL_PATH>',text)
+    text=re.sub(r'WIN-[A-Z0-9-]+','DEV-HOST',text)
+    text=re.sub(r'(?i)\bAdministrator\b','DEV_USER',text)
+    text=re.sub(r'(?i)[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}',lambda m:m.group() if m.group().endswith(('@users.noreply.github.com','@example.com')) else '<PRIVATE_EMAIL>',text)
+    mapping={}
+    def ip(match):
+        value=match.group()
+        try:a=ipaddress.ip_address(value)
+        except ValueError:return value
+        if a.is_loopback or value=='0.0.0.0':return value
+        private=any(a in ipaddress.ip_network(n) for n in ['10.0.0.0/8','172.16.0.0/12','192.168.0.0/16','100.64.0.0/10','169.254.0.0/16'])
+        if not private:return value
+        if value not in mapping:mapping[value]='192.0.2.'+str(len(mapping)+1)
+        return mapping[value]
+    text=re.sub(r'\b(?:\d{1,3}\.){3}\d{1,3}\b',ip,text)
+    text=re.sub(r'(?i)(?:Set-Cookie|Cookie):[^\r\n]+','Cookie: <REDACTED_SESSION>',text)
+    return text
+if __name__=='__main__':
+    p=argparse.ArgumentParser();p.add_argument('input',type=Path);p.add_argument('--output',type=Path,required=True);a=p.parse_args()
+    if a.input.resolve()==a.output.resolve() or a.output.exists():p.error('Output must be a new file, separate from private raw evidence')
+    raw=a.input.read_bytes()
+    try:text=raw.decode('utf-8-sig')
+    except UnicodeDecodeError:text=raw.decode('gb18030',errors='replace')
+    cleaned=sanitize(text).encode('utf-8');a.output.parent.mkdir(parents=True,exist_ok=True);a.output.write_bytes(cleaned)
+    a.output.with_name(a.output.name+'.redaction.json').write_text(json.dumps({'sourceSha256':hashlib.sha256(raw).hexdigest(),'publishedSha256':hashlib.sha256(cleaned).hexdigest(),'policy':'paths, usernames, personal emails, sessions and private network addresses masked; test outcomes unchanged'},indent=2),encoding='utf-8')
+    print('Exported public text evidence:',a.output.name)

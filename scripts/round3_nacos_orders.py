@@ -1,13 +1,14 @@
 """Prove the real Nacos route using the isolated HTTP order simulator; restore registration/config on exit."""
 from round3_acceptance import ROOT,DOCKER,req,ok,wait,movie,hall,create,initialize_open
 import subprocess,urllib.request,urllib.parse,urllib.error,json,uuid,datetime,threading
+from runtime import port as mapped_port
 EXTRA=['-f','compose.round3-nacos-mock.yml']
 BASE=DOCKER[:DOCKER.index('--profile')]
 TAIL=DOCKER[DOCKER.index('--profile'):]
 def compose(extra):
     subprocess.run(BASE+extra+TAIL+['up','-d','--no-build','schedule'],cwd=ROOT,check=True,stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
 def nacos(method,params,path='/nacos/v1/ns/instance'):
-    url='http://127.0.0.1:8848'+path+'?'+urllib.parse.urlencode(params)
+    url=f'http://127.0.0.1:{mapped_port(8848)}'+path+'?'+urllib.parse.urlencode(params)
     request=urllib.request.Request(url,method=method)
     opener=urllib.request.build_opener(urllib.request.ProxyHandler({}))
     try:

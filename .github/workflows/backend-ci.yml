@@ -1,0 +1,47 @@
+name: Backend CI
+on:
+  push:
+    branches: [main, integration, 'feat/**']
+  pull_request:
+    branches: [main, integration]
+permissions:
+  contents: read
+concurrency:
+  group: backend-ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    name: Java 17 / Maven verify
+    runs-on: ubuntu-24.04
+    env:
+      TZ: Asia/Shanghai
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: maven
+          cache-dependency-path: backend/**/pom.xml
+      - name: Public content audit
+        working-directory: .
+        run: python scripts/publication_audit.py --history
+      - name: Build and test existing modules
+        run: mvn -B -ntp clean verify
+      - name: Actual Surefire summary
+        if: always()
+        run: python ../scripts/test_summary.py
+      - name: Preserve test reports, including failures
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: junit-reports-${{ github.sha }}
+          path: backend/**/target/surefire-reports/
+          if-no-files-found: warn
+          retention-days: 14

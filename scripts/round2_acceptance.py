@@ -1,3 +1,4 @@
+from runtime import port as mapped_port
 """Local-only round-two container acceptance. Preserves DB and restores faulted services."""
 import argparse
 import collections
@@ -21,7 +22,7 @@ def req(port,path,method='GET',body=None,form=None):
     data=None
     if body is not None: data=json.dumps(body,ensure_ascii=False).encode();headers['Content-Type']='application/json'
     if form is not None: data=urllib.parse.urlencode(form).encode();headers['Content-Type']='application/x-www-form-urlencoded'
-    request=urllib.request.Request(f'http://127.0.0.1:{port}{path}',data=data,method=method,headers=headers)
+    request=urllib.request.Request(f'http://127.0.0.1:{mapped_port(port)}{path}',data=data,method=method,headers=headers)
     try: response=HTTP.open(request,timeout=12)
     except urllib.error.HTTPError as error: response=error
     raw=response.read().decode()

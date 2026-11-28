@@ -1,3 +1,5 @@
+> 第四阶段公共工程说明（2026-11-28）：当前模块位于 `backend/`，构建使用 `mvn -f backend/pom.xml clean verify`；初始化脚本为 `database/init/01-schedule.sql`，Dockerfile位于 `deploy/docker/`。第三轮历史验收结论保留，实际新工程验证见 [test-record.md](test-record.md)，协作入口见 [development-guide.md](development-guide.md)。正式订单/认证/检票尚未集成。
+
 # ZooKeeper 对账选主与集成
 
 两个 `cinema-coordinator` 实例连接相同 `ZK_CONNECT`，在 `/cinema/reconciliation/leader` 上用 Curator `LeaderLatch` 竞争领导权。`GET /internal/coordinator/status` 显示 `LEADER` 或 `FOLLOWER`。Follower 每轮仅记录 `scan=skipped`，Leader 才发起对账。

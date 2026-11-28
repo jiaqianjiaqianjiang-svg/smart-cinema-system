@@ -5,6 +5,6 @@ services:
       service: schedule
     profiles: [dual]
     ports: !override
-      - "127.0.0.1:8085:8081"
+      - "127.0.0.1:${SCHEDULE_B_HTTP_PORT:-8085}:8081"
     environment:
       SCHEDULE_INSTANCE_ID: schedule-b

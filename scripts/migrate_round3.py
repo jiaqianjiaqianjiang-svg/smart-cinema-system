@@ -2,7 +2,7 @@
 from pathlib import Path
 import subprocess,json,hashlib,sys,argparse,datetime
 ROOT=Path(__file__).resolve().parents[1]
-parser=argparse.ArgumentParser();parser.add_argument('version',nargs='?',default='V3',choices=['V3','V4']);parser.add_argument('--backup-report',type=Path,default=ROOT/'docs/evidence/round3/preflight-backup.json');ARGS=parser.parse_args();VERSION=ARGS.version
+parser=argparse.ArgumentParser();parser.add_argument('version',nargs='?',default='V3',choices=['V3','V4']);parser.add_argument('--backup-report',type=Path,required=True);ARGS=parser.parse_args();VERSION=ARGS.version
 assert VERSION in ('V3','V4')
 SQL=ROOT/'database/migrations'/({'V3':'V3__stable_seats_lifecycle.sql','V4':'V4__operation_results.sql'}[VERSION])
 def mysql(sql):

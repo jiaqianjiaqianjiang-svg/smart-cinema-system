@@ -1,3 +1,4 @@
+from runtime import port as mapped_port
 """HTTP smoke test against a schedule service connected to the real MySQL database.
 
 Run after the Compose schedule service is healthy. Each run creates two movies,
@@ -38,7 +39,7 @@ def expect_status(result, expected, label):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--base-url", default="http://localhost:8081")
+    parser.add_argument("--base-url", default=f"http://127.0.0.1:{mapped_port(8081)}")
     args = parser.parse_args()
     base = args.base_url
 

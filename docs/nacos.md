@@ -1,3 +1,5 @@
+> 第四阶段公共工程说明（2026-11-28）：当前模块位于 `backend/`，构建使用 `mvn -f backend/pom.xml clean verify`；初始化脚本为 `database/init/01-schedule.sql`，Dockerfile位于 `deploy/docker/`。第三轮历史验收结论保留，实际新工程验证见 [test-record.md](test-record.md)，协作入口见 [development-guide.md](development-guide.md)。正式订单/认证/检票尚未集成。
+
 # Nacos 注册发现演示
 
 排期服务名固定 `cinema-schedule-service`，消费者用 `@LoadBalanced RestTemplate` 请求 `http://cinema-schedule-service/api/showtimes`。服务地址由 Nacos Discovery 提供；消费者不写死实例 IP 或端口。注册元数据含模块名与 API 版本，健康端点为 `/actuator/health`。

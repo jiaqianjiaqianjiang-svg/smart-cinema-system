@@ -1,0 +1,46 @@
+2026-11-28T16:14:46.152+08:00  INFO 34536 --- [cinema-schedule-service] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback12.LogbackNacosLoggingAdapterBuilder
+2026-11-28T16:14:46.188+08:00  INFO 34536 --- [cinema-schedule-service] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapterBuilder
+2026-11-28T16:14:46.208+08:00  INFO 34536 --- [cinema-schedule-service] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapter match ch.qos.logback.classic.Logger success.
+2026-11-28T16:14:46.238+08:00  INFO 34536 --- [cinema-schedule-service] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.log4j2.Log4j2NacosLoggingAdapterBuilder
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.9)
+
+2026-11-28T16:14:46.739+08:00  INFO 34536 --- [cinema-schedule-service] [           main] c.j.cinema.schedule.ScheduleApplication  : Starting ScheduleApplication using Java 17.0.20.1 with PID 34536 (<REDACTED_LOCAL_PATH> started by DEV_USER in <REDACTED_LOCAL_PATH>)
+2026-11-28T16:14:46.741+08:00  INFO 34536 --- [cinema-schedule-service] [           main] c.j.cinema.schedule.ScheduleApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-11-28T16:14:48.903+08:00  INFO 34536 --- [cinema-schedule-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=f4dd146a-2c54-3fc4-bac5-8a25a827261a
+2026-11-28T16:14:49.431+08:00  WARN 34536 --- [cinema-schedule-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-11-28T16:14:49.435+08:00  WARN 34536 --- [cinema-schedule-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-11-28T16:14:49.941+08:00  INFO 34536 --- [cinema-schedule-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 18081 (http)
+2026-11-28T16:14:49.957+08:00  INFO 34536 --- [cinema-schedule-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-28T16:14:49.958+08:00  INFO 34536 --- [cinema-schedule-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.28]
+2026-11-28T16:14:50.047+08:00  INFO 34536 --- [cinema-schedule-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-11-28T16:14:50.050+08:00  INFO 34536 --- [cinema-schedule-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3247 ms
+INFO: Sentinel log output type is: file
+INFO: Sentinel log charset is: utf-8
+INFO: Sentinel log base directory is: <REDACTED_LOCAL_PATH>
+INFO: Sentinel log name use pid is: false
+INFO: Sentinel log level is: INFO
+2026-11-28T16:14:51.135+08:00  INFO 34536 --- [cinema-schedule-service] [           main] c.a.c.sentinel.SentinelWebMvcConfigurer  : [Sentinel Starter] register SentinelWebInterceptor with urlPatterns: [/**].
+2026-11-28T16:14:52.085+08:00  WARN 34536 --- [cinema-schedule-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-11-28T16:14:52.091+08:00  INFO 34536 --- [cinema-schedule-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+2026-11-28T16:14:52.282+08:00  INFO 34536 --- [cinema-schedule-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 18081 (http) with context path ''
+2026-11-28T16:14:52.367+08:00  INFO 34536 --- [cinema-schedule-service] [           main] c.a.n.p.a.s.c.ClientAuthPluginManager    : [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.impl.NacosClientAuthServiceImpl success.
+2026-11-28T16:14:52.369+08:00  INFO 34536 --- [cinema-schedule-service] [           main] c.a.n.p.a.s.c.ClientAuthPluginManager    : [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.ram.RamClientAuthServiceImpl success.
+2026-11-28T16:14:53.279+08:00  INFO 34536 --- [cinema-schedule-service] [           main] c.a.n.c.a.AbstractAbilityControlManager  : Ready to get current node abilities...
+2026-11-28T16:14:53.283+08:00  INFO 34536 --- [cinema-schedule-service] [           main] c.a.n.c.a.AbstractAbilityControlManager  : Ready to initialize current node abilities, support modes: [SDK_CLIENT]
+2026-11-28T16:14:53.285+08:00  INFO 34536 --- [cinema-schedule-service] [           main] c.a.n.c.a.AbstractAbilityControlManager  : Initialize current abilities finish...
+2026-11-28T16:14:53.287+08:00  INFO 34536 --- [cinema-schedule-service] [           main] c.a.n.c.a.d.NacosAbilityManagerHolder    : [AbilityControlManager] Successfully initialize AbilityControlManager
+2026-11-28T16:14:53.322+08:00  INFO 34536 --- [cinema-schedule-service] [           main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP cinema-schedule-service 192.0.2.1:18081 register finished
+2026-11-28T16:14:53.440+08:00  INFO 34536 --- [cinema-schedule-service] [           main] c.j.cinema.schedule.ScheduleApplication  : Started ScheduleApplication in 8.099 seconds (process running for 10.168)
+2026-11-28T16:15:14.014+08:00  INFO 34536 --- [cinema-schedule-service] [io-18081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-28T16:15:14.015+08:00  INFO 34536 --- [cinema-schedule-service] [io-18081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-28T16:15:14.017+08:00  INFO 34536 --- [cinema-schedule-service] [io-18081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-11-28T16:15:14.200+08:00  INFO 34536 --- [cinema-schedule-service] [io-18081-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-28T16:15:14.887+08:00  INFO 34536 --- [cinema-schedule-service] [io-18081-exec-1] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@497a367b
+2026-11-28T16:15:14.901+08:00  INFO 34536 --- [cinema-schedule-service] [io-18081-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.

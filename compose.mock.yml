@@ -3,15 +3,15 @@ services:
     profiles: [mock]
     build:
       context: .
-      dockerfile: deploy/Dockerfile.app
+      dockerfile: deploy/docker/Dockerfile.app
       args:
-        JAR_FILE: cinema-coordinator/target/cinema-coordinator-0.1.0-SNAPSHOT.jar
+        JAR_FILE: backend/cinema-coordinator/target/cinema-coordinator-0.1.0-SNAPSHOT.jar
     environment:
       SPRING_PROFILES_ACTIVE: mock-orders
       COORDINATOR_PORT: 8090
       ORDER_RECONCILE_BEARER_TOKEN: ${ORDER_RECONCILE_BEARER_TOKEN:-}
     ports:
-      - "127.0.0.1:8090:8090"
+      - "127.0.0.1:${MOCK_ORDER_HTTP_PORT:-8090}:8090"
     healthcheck:
       test: ["CMD-SHELL", "curl -fsS http://127.0.0.1:8090/actuator/health/readiness >/dev/null"]
       interval: 10s

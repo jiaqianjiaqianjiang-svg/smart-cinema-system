@@ -1,3 +1,4 @@
+from runtime import port as mapped_port
 """Round-three real MySQL/HTTP-Mock/ZooKeeper acceptance. Creates only isolated fixtures; never clears data."""
 from pathlib import Path
 from datetime import datetime,timedelta
@@ -8,7 +9,7 @@ DOCKER=['docker','compose','-f','docker-compose.yml','-f','compose.mock.yml','-f
 HTTP=urllib.request.build_opener(urllib.request.ProxyHandler({}))
 def req(port,path,method='GET',body=None,headers=None):
     h={'Content-Type':'application/json'};h.update(headers or {})
-    request=urllib.request.Request(f'http://127.0.0.1:{port}{path}',data=None if body is None else json.dumps(body).encode(),method=method,headers=h)
+    request=urllib.request.Request(f'http://127.0.0.1:{mapped_port(port)}{path}',data=None if body is None else json.dumps(body).encode(),method=method,headers=h)
     try:r=HTTP.open(request,timeout=20)
     except urllib.error.HTTPError as ex:r=ex
     raw=r.read().decode()

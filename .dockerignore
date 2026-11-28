@@ -11,3 +11,9 @@ database/
 **/target/maven-archiver/
 **/target/maven-status/
 **/*.log
+
+.idea/
+.vscode/
+.m2/
+**/__pycache__/
+**/node_modules/

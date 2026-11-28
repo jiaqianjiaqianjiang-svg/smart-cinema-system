@@ -1,3 +1,5 @@
+> 第四阶段公共工程说明（2026-11-28）：当前模块位于 `backend/`，构建使用 `mvn -f backend/pom.xml clean verify`；初始化脚本为 `database/init/01-schedule.sql`，Dockerfile位于 `deploy/docker/`。第三轮历史验收结论保留，实际新工程验证见 [test-record.md](test-record.md)，协作入口见 [development-guide.md](development-guide.md)。正式订单/认证/检票尚未集成。
+
 # Sentinel 流控演示
 
 排期查询资源名 `showtimes-query`，默认每实例 5 QPS。预留订单抢票入口资源名 `ticket-entry`，默认每实例 10 QPS；未来订单模块在进入抢票路径时调用 `SentinelRules.checkTicketEntry()` 并在结束后 `Entry.exit()`。当前模块不实现占座。

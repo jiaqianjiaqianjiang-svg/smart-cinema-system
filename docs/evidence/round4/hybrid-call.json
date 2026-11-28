@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "environment": "Windows host Java17 schedule + Docker consumer/Nacos/MySQL; actual LoadBalanced HTTP response checked",
+  "hostPort": 18081,
+  "attempts": [
+    {
+      "http": 200,
+      "instanceHeader": "local-ide-demo",
+      "resultType": "list",
+      "instances": [
+        {
+          "serviceId": "cinema-schedule-service",
+          "host": "192.0.2.1",
+          "port": 18081,
+          "secure": false
+        }
+      ]
+    }
+  ],
+  "recordedAt": "2026-11-28 16:15:15"
+}

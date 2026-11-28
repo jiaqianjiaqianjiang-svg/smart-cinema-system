@@ -10,12 +10,13 @@ allowed_suffixes = {'.java', '.xml', '.yml', '.yaml', '.sql', '.py', '.md', '.js
 files = []
 for path in root.rglob('*'):
     rel = path.relative_to(root)
-    if not path.is_file() or any(p in {'target', '.git', '_local_tools', '__pycache__', '.scratch'} for p in rel.parts):
+    if not path.is_file() or any(p in {'target', '.git', '_local_tools', '__pycache__', '.scratch', '.idea', '.vscode', '.m2', '_shared_packages'} for p in rel.parts):
         continue
+    if path.suffix in {'.jar','.zip','.pem','.key','.pfx','.p12'}:continue
     if path.name == '.env' or path.name.startswith('.env.') and path.name != '.env.example':
         continue
     if path.suffix == '.log' and rel.parts[:2] != ('docs', 'evidence'):
         continue
-    if path.suffix in allowed_suffixes or path.name in {'.gitignore', '.dockerignore', 'Dockerfile.app', 'Dockerfile.sentinel'}:
+    if path.suffix in allowed_suffixes or path.name in {'.gitignore', '.gitattributes', '.dockerignore', 'Dockerfile.app', 'Dockerfile.sentinel'}:
         files.append(rel.as_posix())
 print(json.dumps({'policy':'source-only; private .env and build/tools excluded; evidence retained', 'files':sorted(files)}, ensure_ascii=False, indent=2))

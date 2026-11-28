@@ -1,0 +1,5 @@
+{
+  "sourceSha256": "8419c15fb845645cd2b6d5d793be4a25e1f8c84e08ac8b1048974c67042fb7af",
+  "publishedSha256": "1ce6de7295ea8f07d079349422af17588a645ffbaf720bf7374858de7e504ba8",
+  "policy": "paths, usernames, personal emails, sessions and private network addresses masked; test outcomes unchanged"
+}

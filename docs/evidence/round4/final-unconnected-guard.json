@@ -1,0 +1,83 @@
+{
+  "environment": "final default Docker Compose; order adapter unconnected; no Mock",
+  "recordedAt": "2026-11-28 16:34:45",
+  "correction": "earlier ad hoc check incorrectly assumed failed initialization leaves NOT_OPEN; existing lifecycle reserve closes sales before calling the adapter; business code and original tests unchanged",
+  "created": {
+    "id": 9,
+    "movieId": 7,
+    "cinemaId": 1,
+    "hallId": 9,
+    "startTime": "2027-01-02T10:00:00",
+    "endTime": "2027-01-02T12:00:00",
+    "price": 35.0,
+    "status": "SCHEDULED",
+    "createdAt": "2026-11-28T16:34:45.994",
+    "saleStatus": "NOT_OPEN",
+    "version": 0,
+    "initializationMode": "NONE",
+    "initializedVersion": -1,
+    "saleCutoff": "2027-01-02T09:55:00",
+    "operationId": null
+  },
+  "initialize": {
+    "http": 503,
+    "body": {
+      "code": 503,
+      "message": "\u8ba2\u5355\u9002\u914d\u5668\u5c1a\u672a\u63a5\u5165"
+    },
+    "operationId": null
+  },
+  "openWithCurrentVersion": {
+    "http": 409,
+    "body": {
+      "code": 409,
+      "message": "\u672a\u5b8c\u6210\u6709\u6548\u5ea7\u4f4d\u521d\u59cb\u5316\uff0c\u4e0d\u5f97\u5f00\u552e"
+    },
+    "operationId": null
+  },
+  "snapshot": {
+    "id": 9,
+    "movieId": 7,
+    "cinemaId": 1,
+    "hallId": 9,
+    "startTime": "2027-01-02T10:00:00",
+    "endTime": "2027-01-02T12:00:00",
+    "price": 35.0,
+    "status": "SCHEDULED",
+    "createdAt": "2026-11-28T16:34:45.994",
+    "saleStatus": "CLOSED",
+    "version": 1,
+    "initializationMode": "NONE",
+    "initializedVersion": -1,
+    "saleCutoff": "2027-01-02T09:55:00",
+    "operationId": "6fe153d8-b87a-4ebf-a7f3-ce0f3a3faf9b"
+  },
+  "operationProgress": {
+    "operationId": "6fe153d8-b87a-4ebf-a7f3-ce0f3a3faf9b",
+    "kind": "INITIALIZE",
+    "targetId": 9,
+    "status": "PENDING",
+    "error": "\u8ba2\u5355\u9002\u914d\u5668\u5c1a\u672a\u63a5\u5165",
+    "createdAt": "2026-11-28T16:34:46.009",
+    "updatedAt": "2026-11-28T16:34:46",
+    "targets": [
+      {
+        "status": "SCHEDULED",
+        "operationId": "6fe153d8-b87a-4ebf-a7f3-ce0f3a3faf9b",
+        "version": 1,
+        "showtimeId": 9,
+        "saleStatus": "CLOSED"
+      }
+    ],
+    "phases": []
+  },
+  "publicQuery": {
+    "http": 404,
+    "body": {
+      "code": 404,
+      "message": "\u573a\u6b21\u6682\u4e0d\u53ef\u552e"
+    },
+    "operationId": null
+  },
+  "status": "PASS"
+}

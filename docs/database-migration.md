@@ -15,6 +15,8 @@ python scripts/migrate_round3.py V4 --backup-report docs/evidence/round3/preflig
 
 脚本通过Docker容器环境取本地数据库密码，不回显。报告必须指向实际存在且哈希一致的备份。备份含当时业务数据，应仅本地保存；未实施对原库回滚/恢复，不把备份校验说成已完成灾难恢复演练。
 
+新生成的preflight-backup-日期时间.json包含私有备份路径，已由.gitignore排除；保留本机供migrate_round3.py使用，不推送。需要公开审阅时另导出不同文件名的脱敏副本，不能拿脱敏占位路径报告执行真实迁移。
+
 ## 本机实际复核与迁移
 
 2026-11-28迁移前：movie=10、hall=10、showtime=16。备份 `preflight-backup.json` 记录私有备份位置及哈希。没有超出新座位上限的影厅；发现5组旧场次不满足15分钟清场，记录ID对为(1,2)、(4,5)、(7,8)、(10,11)、(14,15)。保留原时间和业务记录，不删除或移动旧场次。

@@ -1,3 +1,11 @@
+# 第四阶段追加（2026-11-28）
+
+原工程与backend布局分别执行Java17 Maven clean verify：实际均36项，失败/错误/跳过均0。未删除原测试。Windows新建独立Compose项目、真实MySQL/Nacos/Sentinel/ZooKeeper；第三轮场次取消/HTTP Mock退款幂等/Leader补偿、双实例共享库读写与故障恢复、Dashboard调规则/重启恢复、Sentinel熔断和ZooKeeper退出/kill/断连恢复均PASS。宿主Java＋容器消费者通过真实Nacos调用得到HTTP200及local-ide-demo响应头。原194项文件哈希未变，原库保留。命令、范围和逐项证据见[round4-delivery.md](round4-delivery.md)及evidence/round4/。
+
+本地H2/Curator JUnit、真实中间件验收与HTTP Mock订单严格分列；正式小组模块尚未接入。GitHub授权/推送/Actions/远程Clone结果待实际执行后追加，不能以此处本机PASS替代。后续记录保留此前真实历史。
+
+
+
 # 实际测试记录
 
 ## 阶段 1：环境与骨架（2026-11-24）
@@ -113,9 +121,3 @@
 
 
 - 第三轮最终交付复核：`final-delivery-health.json` 记录最终36项构建部署后八服务全healthy、单Leader、默认初始化503且无FORMAL标记、原182座及迁移checksum不变；`delivery-audit.json`记录36项JUnit XML汇总、源码凭据扫描、文档链接和交付排除规则通过。
-# 第四阶段追加（2026-11-28）
-
-原工程与backend布局分别执行Java17 Maven clean verify：实际均36项，失败/错误/跳过均0。未删除原测试。Windows新建独立Compose项目、真实MySQL/Nacos/Sentinel/ZooKeeper；第三轮场次取消/HTTP Mock退款幂等/Leader补偿、双实例共享库读写与故障恢复、Dashboard调规则/重启恢复、Sentinel熔断和ZooKeeper退出/kill/断连恢复均PASS。宿主Java＋容器消费者通过真实Nacos调用得到HTTP200及local-ide-demo响应头。原194项文件哈希未变，原库保留。命令、范围和逐项证据见[round4-delivery.md](round4-delivery.md)及evidence/round4/。
-
-本地H2/Curator JUnit、真实中间件验收与HTTP Mock订单严格分列；正式小组模块尚未接入。GitHub授权/推送/Actions/远程Clone结果待实际执行后追加，不能以此处本机PASS替代。以下保留历史记录。
-

@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "historicalBlobsChecked": 291,
+  "findings": [],
+  "policy": "private addresses in all historical blobs checked; loopback and RFC5737 examples permitted; only the five canonical CIDR definitions inside the sanitization source are recognized as generic ranges",
+  "initialScan": "private-network-initial-findings.json retained; two findings were the sanitizers own network-range definitions, not machine addresses"
+}

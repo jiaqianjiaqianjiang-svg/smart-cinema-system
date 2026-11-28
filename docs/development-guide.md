@@ -17,7 +17,11 @@ setup_env从.env.example创建随机本地密码，已有.env不会覆盖；也�
 
 ## 模式B：Docker基础设施 + 本机Java
 
+先完成.env和JAR构建。以下命令也适用于没有启动过模式A的新目录：
+
 ```powershell
+docker compose up -d mysql nacos sentinel-dashboard zookeeper
+docker compose --profile schedule up -d --build consumer
 docker compose --profile schedule stop schedule
 docker compose exec -T consumer getent ahostsv4 host.docker.internal
 python scripts/run_local.py schedule --discovery-ip 上一步第一列IP
@@ -36,6 +40,8 @@ Nacos注册IP必须容器可达，不能把127.0.0.1注册给容器消费者。�
 IDEA Run/Debug Configurations填写上述环境变量、本人.env密码，Working directory选仓库或模块目录。点击Debug，在Controller/ScheduleService行号旁设断点，用Swagger请求触发，再Step Over检查参数、调用栈；不要提交运行配置或含密码截图。Java代码包名保持不变。
 
 容器消费者保留运行，调用 /demo/instances，再调用 /demo/showtimes，检查X-Schedule-Instance=local-ide-demo。本轮真实混合验证结果见test-record。停止本机Java后 `docker compose --profile schedule start schedule`，等健康并再次检查发现与调用。
+
+可运行 `python scripts/hybrid_acceptance.py --output 本人新证据文件.json` 自动确认消费者实际HTTP响应及本机实例头；切换期间Nacos/LoadBalancer旧实例缓存可能短暂失败，脚本会等待刷新。本轮Windows实测成功见evidence/round4/hybrid-call.json，报告中私网IP为脱敏示例，不可照搬；须用自己容器解析出的host.docker.internal地址。
 
 ## 数据库、日志与代码生效
 

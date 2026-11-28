@@ -1,0 +1,19 @@
+{
+  "cloneSource": "local Git repository; remote GitHub repository not yet created because account device authorization expired",
+  "sourceCommit": "4e61756e0cc0ca4381ec787ed03a8ef795c389fe",
+  "buildCommand": "mvn -f backend/pom.xml -B -ntp -Dmaven.repo.local=<NEW_EMPTY_CACHE> clean verify",
+  "freshDependencyCache": true,
+  "reliedOnOriginalEnv": false,
+  "newComposeProject": "smart-cinema-clone-check",
+  "newRandomCredentials": true,
+  "newEmptyDatabaseVolumes": true,
+  "junit": {
+    "tests": 36,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "composeBuildExit": 0,
+  "smokeStatus": "PASS",
+  "remoteUrlCloneStatus": "NOT_RUN_AUTHORIZATION_PENDING"
+}

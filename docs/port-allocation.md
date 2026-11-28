@@ -16,4 +16,4 @@
 
 默认绑定127.0.0.1。容器之间使用DNS+内部端口；排期副本内部仍8081，协调器内部8083/8084。宿主偏移只改变映射，不改变Docker内部地址。
 
-建议服务名 cinema-schedule-service/order-service/auth-service/ticket-service/coordinator/consumer-demo，正式模块迁入时核对统一。真实业务注册发现统一Nacos，ZooKeeper只做协调，不另建注册机制。
+服务名：cinema-schedule-service、cinema-order-service、cinema-auth-service、cinema-ticket-service、cinema-coordinator、cinema-consumer-demo；订单/认证/检票是候选名，正式模块迁入时核对统一。真实业务注册发现统一Nacos，ZooKeeper只做协调，不另建注册机制。

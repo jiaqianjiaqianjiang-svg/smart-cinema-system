@@ -20,12 +20,27 @@ def sanitize(text):
     text=re.sub(r'\b(?:\d{1,3}\.){3}\d{1,3}\b',ip,text)
     text=re.sub(r'(?i)(?:Set-Cookie|Cookie):[^\r\n]+','Cookie: <REDACTED_SESSION>',text)
     return text
+
+def sanitize_document(text):
+    """Redact decoded JSON values before encoding; replacing raw escaped paths can break JSON."""
+    def visit(value):
+        if isinstance(value,str):return sanitize(value)
+        if isinstance(value,list):return [visit(item) for item in value]
+        if isinstance(value,dict):return {key:visit(item) for key,item in value.items()}
+        return value
+    try:return json.dumps(visit(json.loads(text)),ensure_ascii=False,indent=2)+'\n'
+    except json.JSONDecodeError:pass
+    lines=[line for line in text.splitlines() if line.strip()]
+    try:
+        if lines:return '\n'.join(json.dumps(visit(json.loads(line)),ensure_ascii=False) for line in lines)+'\n'
+    except json.JSONDecodeError:pass
+    return sanitize(text)
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('input',type=Path);p.add_argument('--output',type=Path,required=True);a=p.parse_args()
     if a.input.resolve()==a.output.resolve() or a.output.exists():p.error('Output must be a new file, separate from private raw evidence')
     raw=a.input.read_bytes()
     try:text=raw.decode('utf-8-sig')
     except UnicodeDecodeError:text=raw.decode('gb18030',errors='replace')
-    cleaned=sanitize(text).encode('utf-8');a.output.parent.mkdir(parents=True,exist_ok=True);a.output.write_bytes(cleaned)
+    cleaned=sanitize_document(text).encode('utf-8');a.output.parent.mkdir(parents=True,exist_ok=True);a.output.write_bytes(cleaned)
     a.output.with_name(a.output.name+'.redaction.json').write_text(json.dumps({'sourceSha256':hashlib.sha256(raw).hexdigest(),'publishedSha256':hashlib.sha256(cleaned).hexdigest(),'policy':'paths, usernames, personal emails, sessions and private network addresses masked; test outcomes unchanged'},indent=2),encoding='utf-8')
     print('Exported public text evidence:',a.output.name)

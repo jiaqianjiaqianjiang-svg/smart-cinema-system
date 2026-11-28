@@ -1,0 +1,15 @@
+{
+  "status": "FAIL",
+  "historicalBlobsChecked": 291,
+  "findings": [
+    {
+      "path": "scripts/sanitize_evidence.py",
+      "category": "private-network-literal"
+    },
+    {
+      "path": "scripts/sanitize_evidence.py",
+      "category": "private-network-literal"
+    }
+  ],
+  "policy": "actual private network literals must be redacted; loopback and RFC5737 example aliases permitted"
+}

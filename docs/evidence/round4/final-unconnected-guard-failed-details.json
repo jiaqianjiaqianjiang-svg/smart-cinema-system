@@ -1,0 +1,39 @@
+{
+  "environment": "final default Docker Compose; unconnected order adapter, no Mock overlay",
+  "recordedAt": "2026-11-28 16:34:00",
+  "initialize": {
+    "http": 503,
+    "body": {
+      "code": 503,
+      "message": "\u8ba2\u5355\u9002\u914d\u5668\u5c1a\u672a\u63a5\u5165"
+    },
+    "operationId": null
+  },
+  "open": {
+    "http": 409,
+    "body": {
+      "code": 409,
+      "message": "\u573a\u6b21\u7248\u672c\u5df2\u53d8\u5316\uff0c\u8bf7\u91cd\u65b0\u83b7\u53d6\u540e\u63d0\u4ea4"
+    },
+    "operationId": null
+  },
+  "snapshot": {
+    "id": 8,
+    "movieId": 6,
+    "cinemaId": 1,
+    "hallId": 8,
+    "startTime": "2027-01-02T10:00:00",
+    "endTime": "2027-01-02T12:00:00",
+    "price": 35.0,
+    "status": "SCHEDULED",
+    "createdAt": "2026-11-28T16:34:01.007",
+    "saleStatus": "CLOSED",
+    "version": 1,
+    "initializationMode": "NONE",
+    "initializedVersion": -1,
+    "saleCutoff": "2027-01-02T09:55:00",
+    "operationId": "8573328d-eb78-4c43-bce8-1a247f25dc70"
+  },
+  "status": "FAIL",
+  "error": "AssertionError()"
+}

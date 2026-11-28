@@ -1,0 +1,167 @@
+M	.dockerignore
+M	.env.example
+M	.gitattributes
+A	.github/pull_request_template.md
+A	.github/workflows/backend-ci.yml
+M	.gitignore
+A	AGENTS.md
+A	CONTRIBUTING.md
+A	NOTICE.md
+M	README.md
+A	backend/README.md
+R100	cinema-consumer-demo/pom.xml	backend/cinema-consumer-demo/pom.xml
+R100	cinema-consumer-demo/src/main/java/cn/jjq/cinema/consumer/CallCircuit.java	backend/cinema-consumer-demo/src/main/java/cn/jjq/cinema/consumer/CallCircuit.java
+R100	cinema-consumer-demo/src/main/java/cn/jjq/cinema/consumer/CircuitExperimentController.java	backend/cinema-consumer-demo/src/main/java/cn/jjq/cinema/consumer/CircuitExperimentController.java
+R100	cinema-consumer-demo/src/main/java/cn/jjq/cinema/consumer/ConsumerApplication.java	backend/cinema-consumer-demo/src/main/java/cn/jjq/cinema/consumer/ConsumerApplication.java
+R100	cinema-consumer-demo/src/main/java/cn/jjq/cinema/consumer/ConsumerExceptionHandler.java	backend/cinema-consumer-demo/src/main/java/cn/jjq/cinema/consumer/ConsumerExceptionHandler.java
+R100	cinema-consumer-demo/src/main/java/cn/jjq/cinema/consumer/DiscoveryDemoController.java	backend/cinema-consumer-demo/src/main/java/cn/jjq/cinema/consumer/DiscoveryDemoController.java
+R100	cinema-consumer-demo/src/main/resources/application.yml	backend/cinema-consumer-demo/src/main/resources/application.yml
+R100	cinema-consumer-demo/src/test/java/cn/jjq/cinema/consumer/CallCircuitTest.java	backend/cinema-consumer-demo/src/test/java/cn/jjq/cinema/consumer/CallCircuitTest.java
+R100	cinema-consumer-demo/src/test/java/cn/jjq/cinema/consumer/ConsumerFailureTest.java	backend/cinema-consumer-demo/src/test/java/cn/jjq/cinema/consumer/ConsumerFailureTest.java
+R100	cinema-coordinator/pom.xml	backend/cinema-coordinator/pom.xml
+R100	cinema-coordinator/src/main/java/cn/jjq/cinema/coordinator/CancellationCompensator.java	backend/cinema-coordinator/src/main/java/cn/jjq/cinema/coordinator/CancellationCompensator.java
+R100	cinema-coordinator/src/main/java/cn/jjq/cinema/coordinator/CoordinatorApplication.java	backend/cinema-coordinator/src/main/java/cn/jjq/cinema/coordinator/CoordinatorApplication.java
+R100	cinema-coordinator/src/main/java/cn/jjq/cinema/coordinator/CoordinatorStatusController.java	backend/cinema-coordinator/src/main/java/cn/jjq/cinema/coordinator/CoordinatorStatusController.java
+R100	cinema-coordinator/src/main/java/cn/jjq/cinema/coordinator/LeaderCoordinator.java	backend/cinema-coordinator/src/main/java/cn/jjq/cinema/coordinator/LeaderCoordinator.java
+R100	cinema-coordinator/src/main/java/cn/jjq/cinema/coordinator/MockOrderController.java	backend/cinema-coordinator/src/main/java/cn/jjq/cinema/coordinator/MockOrderController.java
+R100	cinema-coordinator/src/main/java/cn/jjq/cinema/coordinator/MockShowtimeOrdersController.java	backend/cinema-coordinator/src/main/java/cn/jjq/cinema/coordinator/MockShowtimeOrdersController.java
+R100	cinema-coordinator/src/main/java/cn/jjq/cinema/coordinator/OrderReconciliationClient.java	backend/cinema-coordinator/src/main/java/cn/jjq/cinema/coordinator/OrderReconciliationClient.java
+R100	cinema-coordinator/src/main/java/cn/jjq/cinema/coordinator/ReconciliationClient.java	backend/cinema-coordinator/src/main/java/cn/jjq/cinema/coordinator/ReconciliationClient.java
+R100	cinema-coordinator/src/main/java/cn/jjq/cinema/coordinator/ReconciliationScheduler.java	backend/cinema-coordinator/src/main/java/cn/jjq/cinema/coordinator/ReconciliationScheduler.java
+R100	cinema-coordinator/src/main/java/cn/jjq/cinema/coordinator/ZooKeeperHealth.java	backend/cinema-coordinator/src/main/java/cn/jjq/cinema/coordinator/ZooKeeperHealth.java
+R100	cinema-coordinator/src/main/resources/application-mock-orders.yml	backend/cinema-coordinator/src/main/resources/application-mock-orders.yml
+R100	cinema-coordinator/src/main/resources/application.yml	backend/cinema-coordinator/src/main/resources/application.yml
+R100	cinema-coordinator/src/test/java/cn/jjq/cinema/coordinator/CancellationCompensatorTest.java	backend/cinema-coordinator/src/test/java/cn/jjq/cinema/coordinator/CancellationCompensatorTest.java
+R100	cinema-coordinator/src/test/java/cn/jjq/cinema/coordinator/CoordinatorReadinessTest.java	backend/cinema-coordinator/src/test/java/cn/jjq/cinema/coordinator/CoordinatorReadinessTest.java
+R100	cinema-coordinator/src/test/java/cn/jjq/cinema/coordinator/LeaderCoordinatorTest.java	backend/cinema-coordinator/src/test/java/cn/jjq/cinema/coordinator/LeaderCoordinatorTest.java
+R100	cinema-coordinator/src/test/java/cn/jjq/cinema/coordinator/Round2CoordinatorTest.java	backend/cinema-coordinator/src/test/java/cn/jjq/cinema/coordinator/Round2CoordinatorTest.java
+R100	cinema-coordinator/src/test/java/cn/jjq/cinema/coordinator/Round3MockTest.java	backend/cinema-coordinator/src/test/java/cn/jjq/cinema/coordinator/Round3MockTest.java
+R100	cinema-schedule-service/pom.xml	backend/cinema-schedule-service/pom.xml
+R100	cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/ScheduleApplication.java	backend/cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/ScheduleApplication.java
+R100	cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/api/AdminController.java	backend/cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/api/AdminController.java
+R100	cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/api/ApiException.java	backend/cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/api/ApiException.java
+R100	cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/api/ApiExceptionHandler.java	backend/cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/api/ApiExceptionHandler.java
+R100	cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/api/DevelopmentAccessFilter.java	backend/cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/api/DevelopmentAccessFilter.java
+R100	cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/api/InstanceHeaderFilter.java	backend/cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/api/InstanceHeaderFilter.java
+R100	cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/api/InternalAccessFilter.java	backend/cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/api/InternalAccessFilter.java
+R100	cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/api/InternalController.java	backend/cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/api/InternalController.java
+R100	cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/api/Models.java	backend/cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/api/Models.java
+R100	cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/api/PublicController.java	backend/cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/api/PublicController.java
+R100	cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/governance/SentinelRules.java	backend/cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/governance/SentinelRules.java
+R100	cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/integration/HttpOrderAdapter.java	backend/cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/integration/HttpOrderAdapter.java
+R100	cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/integration/OrderContracts.java	backend/cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/integration/OrderContracts.java
+R100	cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/integration/OrderIntegrationPort.java	backend/cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/integration/OrderIntegrationPort.java
+R100	cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/integration/UnconnectedOrderAdapter.java	backend/cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/integration/UnconnectedOrderAdapter.java
+R100	cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/service/BusinessRules.java	backend/cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/service/BusinessRules.java
+R100	cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/service/ScheduleService.java	backend/cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/service/ScheduleService.java
+R100	cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/service/ShowtimeLifecycleService.java	backend/cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/service/ShowtimeLifecycleService.java
+R100	cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/service/ShowtimeMaintenance.java	backend/cinema-schedule-service/src/main/java/cn/jjq/cinema/schedule/service/ShowtimeMaintenance.java
+R100	cinema-schedule-service/src/main/resources/application-demo.yml	backend/cinema-schedule-service/src/main/resources/application-demo.yml
+R090	cinema-schedule-service/src/main/resources/application.yml	backend/cinema-schedule-service/src/main/resources/application.yml
+R100	cinema-schedule-service/src/main/resources/schema-h2.sql	backend/cinema-schedule-service/src/main/resources/schema-h2.sql
+R100	cinema-schedule-service/src/test/java/cn/jjq/cinema/schedule/Round3BusinessTest.java	backend/cinema-schedule-service/src/test/java/cn/jjq/cinema/schedule/Round3BusinessTest.java
+R100	cinema-schedule-service/src/test/java/cn/jjq/cinema/schedule/ScheduleServiceTest.java	backend/cinema-schedule-service/src/test/java/cn/jjq/cinema/schedule/ScheduleServiceTest.java
+R100	cinema-schedule-service/src/test/resources/application.yml	backend/cinema-schedule-service/src/test/resources/application.yml
+R096	pom.xml	backend/pom.xml
+M	compose.dual.yml
+M	compose.mock.yml
+R100	database/init.sql	database/init/01-schedule.sql
+R100	deploy/Dockerfile.app	deploy/docker/Dockerfile.app
+R100	deploy/Dockerfile.sentinel	deploy/docker/Dockerfile.sentinel
+A	deploy/kubernetes/README.md
+M	docker-compose.yml
+M	docs/api.md
+M	docs/architecture.md
+M	docs/business-rules.md
+M	docs/database-design.md
+M	docs/database-migration.md
+A	docs/deployment-guide.md
+A	docs/development-guide.md
+A	docs/evidence/round4/acceptance-160347.json
+A	docs/evidence/round4/business-source-preservation.json
+A	docs/evidence/round4/changed-files-final-local.txt
+A	docs/evidence/round4/changed-files.txt
+A	docs/evidence/round4/circuit-160636.json
+A	docs/evidence/round4/circuit-160636.json.redaction.json
+A	docs/evidence/round4/circuit.log
+A	docs/evidence/round4/compose-start.log
+A	docs/evidence/round4/compose-start.log.redaction.json
+A	docs/evidence/round4/dashboard-160632.json
+A	docs/evidence/round4/dashboard-160632.json.redaction.json
+A	docs/evidence/round4/dashboard.log
+A	docs/evidence/round4/docker-smoke.json
+A	docs/evidence/round4/documentation-links.json
+A	docs/evidence/round4/evidence-json-validation.json
+A	docs/evidence/round4/export-newline-fix.json
+A	docs/evidence/round4/final-default-smoke.json
+A	docs/evidence/round4/final-default-start.log
+A	docs/evidence/round4/final-original-containers.json
+A	docs/evidence/round4/final-public-containers.json
+A	docs/evidence/round4/final-unconnected-guard-failed-details.json
+A	docs/evidence/round4/final-unconnected-guard-failed.json
+A	docs/evidence/round4/final-unconnected-guard.json
+A	docs/evidence/round4/fresh-clone-compose.log
+A	docs/evidence/round4/fresh-clone-compose.log.redaction.json
+A	docs/evidence/round4/fresh-clone-junit.json
+A	docs/evidence/round4/fresh-clone-verify.log
+A	docs/evidence/round4/fresh-clone-verify.log.redaction.json
+A	docs/evidence/round4/hybrid-call.json
+A	docs/evidence/round4/hybrid-java.log
+A	docs/evidence/round4/independent-clone-environment.json
+A	docs/evidence/round4/independent-local-clone-smoke.json
+A	docs/evidence/round4/junit-summary.json
+A	docs/evidence/round4/mock-160839.json
+A	docs/evidence/round4/mock-160839.json.redaction.json
+A	docs/evidence/round4/mock-zk.log
+A	docs/evidence/round4/monorepo-verify.log
+A	docs/evidence/round4/monorepo-verify.log.redaction.json
+A	docs/evidence/round4/nacos-160748.json
+A	docs/evidence/round4/nacos-160748.json.redaction.json
+A	docs/evidence/round4/nacos.log
+A	docs/evidence/round4/original-containers.json
+A	docs/evidence/round4/original-db-counts.txt
+A	docs/evidence/round4/original-db-final-counts.txt
+A	docs/evidence/round4/original-preservation.json
+A	docs/evidence/round4/original-verify.log
+A	docs/evidence/round4/original-verify.log.redaction.json
+A	docs/evidence/round4/private-network-history-check.json
+A	docs/evidence/round4/private-network-initial-findings.json
+A	docs/evidence/round4/public-container-status.json
+A	docs/evidence/round4/publication-audit-final-local.json
+A	docs/evidence/round4/publication-audit-prepush.json
+A	docs/evidence/round4/round3-acceptance.log
+A	docs/evidence/round4/round3-acceptance.log.redaction.json
+A	docs/evidence/round4/source-manifest-final-local.json
+A	docs/evidence/round4/source-manifest.json
+A	docs/evidence/round4/structured-redaction-fix.json
+A	docs/evidence/round4/two-environment-secret-check-final-local.json
+A	docs/evidence/round4/two-environment-secret-check.json
+A	docs/group-chat-message.md
+A	docs/group-integration-baseline.md
+M	docs/integration-contract.md
+M	docs/nacos.md
+A	docs/port-allocation.md
+A	docs/round4-delivery.md
+M	docs/sentinel.md
+M	docs/test-record.md
+A	docs/troubleshooting.md
+M	docs/versions.md
+M	docs/zookeeper.md
+M	docs/项目详细说明.md
+A	frontend/README.md
+M	scripts/check_mysql.py
+A	scripts/compose.py
+A	scripts/hybrid_acceptance.py
+M	scripts/measure_sentinel.py
+M	scripts/migrate_round3.py
+A	scripts/publication_audit.py
+M	scripts/round2_acceptance.py
+M	scripts/round3_acceptance.py
+M	scripts/round3_nacos_orders.py
+A	scripts/run_local.py
+A	scripts/runtime.py
+A	scripts/sanitize_evidence.py
+A	scripts/setup_env.py
+A	scripts/smoke.py
+M	scripts/source_manifest.py
+A	scripts/test_summary.py

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "javaFilesCompared": 43,
+  "changedJavaFiles": [],
+  "originalDatabaseCountsUnchanged": true,
+  "tableCounts": {
+    "movie": "20",
+    "hall": "22",
+    "seat": "254",
+    "showtime": "32"
+  },
+  "scope": "business code and JUnit source unchanged; original MySQL counts checked read-only before and after isolated tests"
+}

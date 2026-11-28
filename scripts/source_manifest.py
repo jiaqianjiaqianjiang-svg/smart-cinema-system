@@ -15,6 +15,8 @@ for path in root.rglob('*'):
     if path.suffix in {'.jar','.zip','.pem','.key','.pfx','.p12'}:continue
     if path.name == '.env' or path.name.startswith('.env.') and path.name != '.env.example':
         continue
+    if path.name.startswith('preflight-backup-') and path.suffix == '.json':
+        continue  # New raw backup reports contain private paths; retain only reviewed public exports.
     if path.suffix == '.log' and rel.parts[:2] != ('docs', 'evidence'):
         continue
     if path.suffix in allowed_suffixes or path.name in {'.gitignore', '.gitattributes', '.dockerignore', 'Dockerfile.app', 'Dockerfile.sentinel'}:

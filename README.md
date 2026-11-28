@@ -4,6 +4,8 @@
 
 仓库：https://github.com/jiaqianjiaqianjiang-svg/smart-cinema-system
 
+发布状态：本地Git与验收已完成，GitHub网页登录尚未完成；远程仓库/分支、Actions及URL Clone验证需授权后继续。以下是发布后的共享使用步骤，实际进度以docs/round4-delivery.md为准。
+
 | 成员 | 职责 | 开发分支 |
 | --- | --- | --- |
 | 蒋佳倩 | 排期、Nacos、Sentinel、ZooKeeper | feat/jjq-schedule |

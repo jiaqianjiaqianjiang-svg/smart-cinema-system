@@ -14,6 +14,8 @@ seat由排期管理：稳定自增ID，影厅/行/列唯一。创建影厅在同
 
 初始化记录 mode=NONE/MOCK/FORMAL 与 initializedVersion；仅数量和版本匹配的成功回执才记录初始化。MOCK需显式允许，仍标记MOCK。初始化后仍需单独开放售票；开放前校验电影有效、尚未停售、版本和初始化有效，再协调解冻。未配置订单适配器时initialize失败，场次保持不可售。
 
+现有初始化流程先预留operationId/版本并关闭销售，再调用订单freeze/initialize。因此未连接适配器而失败后为CLOSED、mode仍NONE；不是自动回退新建时的NOT_OPEN。应查询最新version和操作进度，接入适配器后按原operationId重试，不得绕过初始化开售。
+
 公众可售查询要求：电影ACTIVE、场次SCHEDULED、saleStatus=OPEN、初始化版本有效、模式获当前环境允许、now < saleCutoff。管理员/内部保留全部状态和历史。精确停售由查询和订单创建检查保证；维护任务默认每60秒将到停售时间的OPEN场次关闭，并将已结束场次标FINISHED。维护不更改历史订单或票券。
 
 同影厅冲突范围包含SCHEDULED与CANCELLING。使用电影/影厅行锁、READ_COMMITTED及 `[start,end)` 加清场缓冲校验。前场12:00结束，后场最早12:15开始。历史已存在的相邻场次不被自动移动，修改/新建必须满足当前规则。

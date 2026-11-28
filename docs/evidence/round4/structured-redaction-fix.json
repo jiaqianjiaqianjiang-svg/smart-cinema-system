@@ -1,0 +1,5 @@
+{
+  "issue": "raw JSONL redaction replaced Windows escaped drive paths, leaving invalid escape sequences in four new Docker status exports",
+  "fix": "parse JSON/JSONL first, redact string values, then JSON encode; regenerated current exports from retained private raw originals",
+  "scope": "Docker status metadata only; no business fields or test outcomes changed; all historical JSON validated unchanged"
+}

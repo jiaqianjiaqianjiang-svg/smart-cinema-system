@@ -31,3 +31,5 @@ Thumbs.db
 # Keep only reviewed evidence logs
 *.log
 !docs/evidence/**/*.log
+# Newly generated raw backup reports contain private absolute backup paths.
+docs/evidence/**/preflight-backup-*.json

@@ -1,0 +1,5 @@
+{
+  "status": "PASS",
+  "jsonOrJsonlEvidenceFilesChecked": 84,
+  "policy": "strict parse of all public evidence JSON or Docker JSONL; prior export issues documented separately"
+}

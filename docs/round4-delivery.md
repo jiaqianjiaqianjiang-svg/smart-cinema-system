@@ -24,8 +24,11 @@ GitHub计划地址为 https://github.com/jiaqianjiaqianjiang-svg/smart-cinema-sy
 | ZooKeeper对账/幂等/故障 | 单Leader主动调用、正常退出/kill/断连/恢复，PASS | mock-160839.json |
 | 宿主Java＋容器消费者 | 实际HTTP200及local-ide-demo响应头，PASS | hybrid-call.json |
 | 恢复后readiness/公众API/消费者 | PASS，仅一个Leader | docker-smoke.json |
+| 最终默认环境复核 | 八服务烟测PASS；initialize503、当前version开售409、mode NONE/CLOSED，公众404 | final-default-smoke.json、final-unconnected-guard.json |
 | 公开前审计 | 文本/路径/暂存内容/完整已有历史通过 | publication-audit-prepush.json |
 | 两套私有环境实际凭据排查 | 不回显值，暂存源码未包含 | two-environment-secret-check.json |
+| 全部Git历史私网地址排查 | PASS；初扫描将脱敏程序CIDR常量误报，保留两次结果 | private-network-history-check.json、private-network-initial-findings.json |
+| 独立本地Git Clone＋空Maven缓存 | 从依赖源下载、36项全部通过，新.env/空卷八服务启动烟测PASS | fresh-clone-verify.log、fresh-clone-junit.json、independent-clone-environment.json、independent-local-clone-smoke.json |
 | GitHub Actions及远程Clone | 尚未执行，等待设备登录 | 后续追加，不以本地测试替代 |
 
 实际环境：Windows、Java17、Maven3.9.11、Docker Desktop Linux容器；H2/Curator测试与真实MySQL分列，不混淆Mock与正式订单。新测试项目smart-cinema-round4，宿主端口统一+10000（排期18081、消费者18082、Nacos18848/19848、MySQL13306）。原项目cinema-jjq继续使用原端口和原卷。只读复核原库movie/hall/seat/showtime为20/22/254/32，未清空数据库。源文件哈希复核不能替代数据库备份恢复演练，本轮未执行灾难恢复。
@@ -52,3 +55,15 @@ GitHub计划地址为 https://github.com/jiaqianjiaqianjiang-svg/smart-cinema-sy
 正式待集成：订单的事务冻结/初始化/取消/模拟退款/幂等及showtime_seat，认证管理/内部身份，票券归属核销，前端和全系统部署。全组还需确认共享库名/表账户权限、读写分离、服务名/端口、token方案、已核销异常处理，以及共享行锁或独立库持久冻结协议。当前不宣称跨服务并发一致性、全局集群限流或生产容量。
 
 本机继续开发：在新公共目录检查git status→fetch→切feat/jjq-schedule→merge origin/integration→修改/测试/文档/审计→commit→普通push→PR。未授权完成远程前禁止伪造push/CI结果；原目录作为可恢复个人版本保留。
+
+## 本地补充验收与保留的问题
+
+独立Clone验收的源码为4e61756e0cc0ca4381ec787ed03a8ef795c389fe，来源是本机Git库，并非尚未建立的GitHub URL；空依赖缓存构建2分34秒，36项全部通过，0失败/错误/跳过。按README生成独立随机.env，启动新项目名和空MySQL/Nacos卷后烟测PASS；测试容器已停止，卷保留。主公共工作目录恢复默认八服务、订单unconnected、协调器dry-run/补偿关闭，独立Mock停止。远程克隆和CI仍必须在登录/发布后验证，不能用本地Clone代替。
+
+公开新证据导出曾因Windows重复换行导致diff检查提示尾部回车，已修复导出器并对本轮公开副本规范LF、按实际文件字节重算摘要；原始证据和业务结论未变，记录export-newline-fix.json。历史私网地址初次检查误报sanitize_evidence.py内五个通用CIDR定义，保留初始发现，精确识别通用定义后其余全部历史无私人地址发现。
+
+四个新增Docker状态JSONL的Windows转义路径在初次按纯文本脱敏时产生非法转义，已改为先解码JSON值再脱敏/重编码，从私有原始状态输出重新导出；全部证据JSON/JSONL解析复核通过，记录structured-redaction-fix.json。仅修复公开导出格式，未改测试状态与原始数据。
+
+新增收尾临时验收曾误以为initialize503后仍为NOT_OPEN，实际既有reserve逻辑先关闭销售并预留版本，故为CLOSED，安全语义未改变。两次失败记录final-unconnected-guard-failed*.json保留；核对源码后单独检查新建NOT_OPEN、失败后CLOSED/NONE/initializedVersion=-1、使用最新version仍因未初始化返回409、公众404，全部通过。未改Java业务或原36项测试及断言来迎合此临时脚本。
+
+最终源码清单与审计会在本地收尾提交更新；如尚未登录，下一步由所有者执行GitHub CLI网页设备登录（不发送密码或Token），之后继续建仓、普通推送三分支/标签、检查Actions、设置简单main保护、远程URL独立Clone复测。未手动邀请任何Collaborator。

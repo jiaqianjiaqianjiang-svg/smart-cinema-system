@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "scope": "verified standalone single node; no storage cleared",
+  "privateBackup": "<WORKSPACE>/_local_tools/cinema-backups/nacos-before-peer-recovery-20261128",
+  "stableHostname": "cinema-nacos",
+  "officialResetPeersResponses": [
+    {
+      "groupId": "naming_service_metadata",
+      "code": 200
+    },
+    {
+      "groupId": "naming_instance_metadata",
+      "code": 200
+    },
+    {
+      "groupId": "naming_persistent_service_v2",
+      "code": 200
+    }
+  ],
+  "emptyOwnTestServiceCleanup": "ok",
+  "nodesAfter": {
+    "code": 200,
+    "message": null,
+    "data": [
+      {
+        "ip": "cinema-nacos",
+        "port": 8848,
+        "state": "UP",
+        "extendInfo": {
+          "lastRefreshTime": 1795849340072,
+          "raftMetaData": {
+            "metaDataMap": {
+              "naming_instance_metadata": {
+                "leader": "cinema-nacos:7848",
+                "raftGroupMember": [
+                  "cinema-nacos:7848"
+                ],
+                "term": 4
+              },
+              "naming_persistent_service_v2": {
+                "leader": "cinema-nacos:7848",
+                "raftGroupMember": [
+                  "cinema-nacos:7848"
+                ],
+                "term": 4
+              },
+              "naming_service_metadata": {
+                "leader": "cinema-nacos:7848",
+                "raftGroupMember": [
+                  "cinema-nacos:7848"
+                ],
+                "term": 4
+              }
+            }
+          },
+          "raftPort": "7848",
+          "readyToUpgrade": true,
+          "version": "2.4.3"
+        },
+        "address": "cinema-nacos:8848",
+        "failAccessCnt": 0,
+        "abilities": {
+          "remoteAbility": {
+            "supportRemoteConnection": true,
+            "grpcReportEnabled": true
+          },
+          "configAbility": {
+            "supportRemoteMetrics": false
+          },
+          "namingAbility": {
+            "supportJraft": true
+          }
+        },
+        "grpcReportEnabled": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "secretScan": "PASS",
+  "deliveryManifest": "PASS; .env and target/tools excluded; .env.example and evidence retained",
+  "runtimeEnvPreserved": true,
+  "fileCount": 131,
+  "documentationLinks": "PASS"
+}

@@ -1,0 +1,73 @@
+{
+  "phase": "circuit",
+  "environment": "Docker Compose / shared MySQL 8.4 / loopback HTTP",
+  "started": "2026-11-28 13:18:28",
+  "result": {
+    "normal": {
+      "http": 200,
+      "body": {
+        "resource": "schedule-experiment",
+        "result": "normal-or-successful-probe"
+      },
+      "instance": null,
+      "blocked": null
+    },
+    "failures": [
+      {
+        "http": 503,
+        "body": {
+          "code": 503,
+          "message": "排期服务暂时不可用，请稍后重试"
+        },
+        "instance": null,
+        "blocked": null
+      },
+      {
+        "http": 503,
+        "body": {
+          "code": 503,
+          "message": "排期服务暂时不可用，请稍后重试"
+        },
+        "instance": null,
+        "blocked": null
+      },
+      {
+        "http": 503,
+        "body": {
+          "code": 503,
+          "message": "排期服务暂时不可用，请稍后重试"
+        },
+        "instance": null,
+        "blocked": null
+      }
+    ],
+    "openBlocked": {
+      "http": 503,
+      "body": {
+        "code": 503,
+        "message": "下游调用已熔断，稍后允许探测恢复"
+      },
+      "instance": null,
+      "blocked": "degrade"
+    },
+    "halfOpenSuccessfulProbe": {
+      "http": 200,
+      "body": {
+        "resource": "schedule-experiment",
+        "result": "normal-or-successful-probe"
+      },
+      "instance": null,
+      "blocked": null
+    },
+    "closedNormal": {
+      "http": 200,
+      "body": {
+        "resource": "schedule-experiment",
+        "result": "normal-or-successful-probe"
+      },
+      "instance": null,
+      "blocked": null
+    }
+  },
+  "status": "PASS"
+}

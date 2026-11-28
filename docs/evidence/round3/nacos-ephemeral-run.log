@@ -1,0 +1,29 @@
+FAIL nacos-orders-145840.json
+Traceback (most recent call last):
+  File "<REDACTED_LOCAL_PATH>", line 14, in nacos
+    with opener.open(request,timeout=12) as response:return response.read().decode()
+         ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "<REDACTED_LOCAL_PATH>", line 495, in open
+    response = meth(req, response)
+  File "<REDACTED_LOCAL_PATH>", line 604, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "<REDACTED_LOCAL_PATH>", line 533, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "<REDACTED_LOCAL_PATH>", line 466, in _call_chain
+    result = func(*args)
+  File "<REDACTED_LOCAL_PATH>", line 613, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 400: 
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<REDACTED_LOCAL_PATH>", line 27, in <module>
+    report['registration']=nacos('POST',params);assert report['registration']=='ok'
+                           ~~~~~^^^^^^^^^^^^^^^
+  File "<REDACTED_LOCAL_PATH>", line 15, in nacos
+    except urllib.error.HTTPError as ex:raise RuntimeError(str(ex.code)+': '+ex.read().decode()[:1500])
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: 400: errCode: 400, errMsg: Current service DEFAULT_GROUP@@cinema-order-service is persistent service, can't register ephemeral instance. 

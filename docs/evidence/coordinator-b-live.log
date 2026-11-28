@@ -1,0 +1,120 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.9)
+
+2026-11-24T15:38:04.737+08:00  INFO 46176 --- [cinema-coordinator] [           main] c.j.c.c.CoordinatorApplication           : Starting CoordinatorApplication using Java 17.0.20.1 with PID 46176 (<REDACTED_LOCAL_PATH> started by DEV_USER in <REDACTED_LOCAL_PATH>)
+2026-11-24T15:38:04.739+08:00  INFO 46176 --- [cinema-coordinator] [           main] c.j.c.c.CoordinatorApplication           : No active profile set, falling back to 1 default profile: "default"
+2026-11-24T15:38:05.821+08:00  INFO 46176 --- [cinema-coordinator] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8084 (http)
+2026-11-24T15:38:05.831+08:00  INFO 46176 --- [cinema-coordinator] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-24T15:38:05.833+08:00  INFO 46176 --- [cinema-coordinator] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.28]
+2026-11-24T15:38:05.863+08:00  INFO 46176 --- [cinema-coordinator] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-11-24T15:38:05.864+08:00  INFO 46176 --- [cinema-coordinator] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1076 ms
+2026-11-24T15:38:06.103+08:00  INFO 46176 --- [cinema-coordinator] [           main] o.a.c.f.imps.CuratorFrameworkImpl        : Starting
+2026-11-24T15:38:06.110+08:00  INFO 46176 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:zookeeper.version=3.9.2-e454e8c7283100c7caec6dcae2bc82aaecb63023, built on 2024-02-12 20:59 UTC
+2026-11-24T15:38:06.110+08:00  INFO 46176 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:host.name=win-4j40j1ofmqc.tailf7f1bf.ts.net.
+2026-11-24T15:38:06.110+08:00  INFO 46176 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.version=17.0.20.1
+2026-11-24T15:38:06.110+08:00  INFO 46176 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.vendor=Eclipse Adoptium
+2026-11-24T15:38:06.110+08:00  INFO 46176 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.home=<REDACTED_LOCAL_PATH>
+2026-11-24T15:38:06.110+08:00  INFO 46176 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.class.path=cinema-coordinator\target\cinema-coordinator-0.1.0-SNAPSHOT.jar
+2026-11-24T15:38:06.110+08:00  INFO 46176 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.library.path=<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1117-835-0_26.1117.835.0_x64__3k8sg7r9htsxt\dependencies\native\powershell;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1117-835-0_26.1117.835.0_x64__3k8sg7r9htsxt\dependencies\native\powershell;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1117-835-0_26.1117.835.0_x64__3k8sg7r9htsxt\dependencies\native\libheif\libheif\bin;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1117-835-0_26.1117.835.0_x64__3k8sg7r9htsxt\dependencies\native\jxrlib\jxrlib\bin;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1117-835-0_26.1117.835.0_x64__3k8sg7r9htsxt\dependencies\native\poppler\Library\bin;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1117-835-0_26.1117.835.0_x64__3k8sg7r9htsxt\dependencies\bin\override;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> Files\Git\cmd;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> Files\Tailscale;<REDACTED_LOCAL_PATH> Files\nodejs;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> VS Code\bin;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1117-835-0_26.1117.835.0_x64__3k8sg7r9htsxt\dependencies\bin\fallback;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1117-835-0_26.1117.835.0_x64__3k8sg7r9htsxt\dependencies\node\bin;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1117-835-0_26.1117.835.0_x64__3k8sg7r9htsxt\dependencies\native\git\cmd;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.Codex_26.1021.3705.0_x64__2p2nqsd0c76g0\app\resources;.
+2026-11-24T15:38:06.110+08:00  INFO 46176 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.io.tmpdir=<REDACTED_LOCAL_PATH>
+2026-11-24T15:38:06.111+08:00  INFO 46176 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.compiler=<NA>
+2026-11-24T15:38:06.111+08:00  INFO 46176 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.name=Windows 11
+2026-11-24T15:38:06.111+08:00  INFO 46176 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.arch=amd64
+2026-11-24T15:38:06.111+08:00  INFO 46176 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.version=10.0
+2026-11-24T15:38:06.111+08:00  INFO 46176 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:user.name=DEV_USER
+2026-11-24T15:38:06.111+08:00  INFO 46176 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:user.home=<REDACTED_LOCAL_PATH>
+2026-11-24T15:38:06.111+08:00  INFO 46176 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:user.dir=<REDACTED_LOCAL_PATH>
+2026-11-24T15:38:06.111+08:00  INFO 46176 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.memory.free=131MB
+2026-11-24T15:38:06.111+08:00  INFO 46176 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.memory.max=4036MB
+2026-11-24T15:38:06.111+08:00  INFO 46176 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.memory.total=152MB
+2026-11-24T15:38:06.113+08:00  INFO 46176 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Initiating client connection, connectString=localhost:2181 sessionTimeout=6000 watcher=org.apache.curator.ConnectionState@7b1e5e55
+2026-11-24T15:38:06.119+08:00  INFO 46176 --- [cinema-coordinator] [           main] org.apache.zookeeper.common.X509Util     : Setting -D jdk.tls.rejectClientInitiatedRenegotiation=true to disable client-initiated TLS renegotiation
+2026-11-24T15:38:06.200+08:00  INFO 46176 --- [cinema-coordinator] [           main] org.apache.zookeeper.common.X509Util     : Default TLS protocol is TLSv1.3, supported TLS protocols are [TLSv1.3, TLSv1.2, TLSv1.1, TLSv1, SSLv3, SSLv2Hello]
+2026-11-24T15:38:06.218+08:00  INFO 46176 --- [cinema-coordinator] [           main] org.apache.zookeeper.ClientCnxnSocket    : jute.maxbuffer value is 1048575 Bytes
+2026-11-24T15:38:06.224+08:00  INFO 46176 --- [cinema-coordinator] [           main] org.apache.zookeeper.ClientCnxn          : zookeeper.request.timeout value is 0. feature enabled=false
+2026-11-24T15:38:06.228+08:00  INFO 46176 --- [cinema-coordinator] [localhost:2181)] org.apache.zookeeper.ClientCnxn          : Opening socket connection to server localhost/[0:0:0:0:0:0:0:1]:2181.
+2026-11-24T15:38:06.228+08:00  INFO 46176 --- [cinema-coordinator] [localhost:2181)] org.apache.zookeeper.ClientCnxn          : SASL config status: Will not attempt to authenticate using SASL (unknown error)
+2026-11-24T15:38:06.232+08:00  INFO 46176 --- [cinema-coordinator] [           main] o.a.c.f.imps.CuratorFrameworkImpl        : Default schema
+2026-11-24T15:38:06.233+08:00  INFO 46176 --- [cinema-coordinator] [           main] c.j.c.coordinator.LeaderCoordinator      : instance=B election started; waiting for ZooKeeper
+2026-11-24T15:38:06.259+08:00  WARN 46176 --- [cinema-coordinator] [localhost:2181)] org.apache.zookeeper.ClientCnxn          : Session 0x0 for server localhost/[0:0:0:0:0:0:0:1]:2181, Closing socket connection. Attempting reconnect except it is a SessionExpiredException.
+
+java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method) ~[na:na]
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:684) ~[na:na]
+	at java.base/sun.nio.ch.SocketChannelImpl.finishConnect(SocketChannelImpl.java:946) ~[na:na]
+	at org.apache.zookeeper.ClientCnxnSocketNIO.doTransport(ClientCnxnSocketNIO.java:344) ~[zookeeper-3.9.2.jar!/:3.9.2]
+	at org.apache.zookeeper.ClientCnxn$SendThread.run(ClientCnxn.java:1274) ~[zookeeper-3.9.2.jar!/:3.9.2]
+
+2026-11-24T15:38:06.610+08:00  INFO 46176 --- [cinema-coordinator] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+2026-11-24T15:38:06.660+08:00  INFO 46176 --- [cinema-coordinator] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8084 (http) with context path ''
+2026-11-24T15:38:06.674+08:00  INFO 46176 --- [cinema-coordinator] [           main] c.j.c.c.CoordinatorApplication           : Started CoordinatorApplication in 2.345 seconds (process running for 2.734)
+2026-11-24T15:38:06.684+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+2026-11-24T15:38:07.377+08:00  INFO 46176 --- [cinema-coordinator] [localhost:2181)] org.apache.zookeeper.ClientCnxn          : Opening socket connection to server localhost/127.0.0.1:2181.
+2026-11-24T15:38:07.377+08:00  INFO 46176 --- [cinema-coordinator] [localhost:2181)] org.apache.zookeeper.ClientCnxn          : SASL config status: Will not attempt to authenticate using SASL (unknown error)
+2026-11-24T15:38:07.380+08:00  INFO 46176 --- [cinema-coordinator] [localhost:2181)] org.apache.zookeeper.ClientCnxn          : Socket connection established, initiating session, client: /127.0.0.1:53414, server: localhost/127.0.0.1:2181
+2026-11-24T15:38:07.426+08:00  INFO 46176 --- [cinema-coordinator] [localhost:2181)] org.apache.zookeeper.ClientCnxn          : Session establishment complete on server localhost/127.0.0.1:2181, session id = 0x1003ea998730001, negotiated timeout = 6000
+2026-11-24T15:38:07.435+08:00  INFO 46176 --- [cinema-coordinator] [ain-EventThread] o.a.c.f.state.ConnectionStateManager     : State change: CONNECTED
+2026-11-24T15:38:07.437+08:00  INFO 46176 --- [cinema-coordinator] [nStateManager-0] c.j.c.coordinator.LeaderCoordinator      : instance=B ZooKeeper state=CONNECTED
+2026-11-24T15:38:07.444+08:00  INFO 46176 --- [cinema-coordinator] [ain-EventThread] o.a.c.framework.imps.EnsembleTracker     : New config event received: {}
+2026-11-24T15:38:07.444+08:00  INFO 46176 --- [cinema-coordinator] [ain-EventThread] o.a.c.framework.imps.EnsembleTracker     : New config event received: {}
+2026-11-24T15:38:09.690+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+2026-11-24T15:38:12.699+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+2026-11-24T15:38:15.706+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+2026-11-24T15:38:18.719+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+2026-11-24T15:38:21.735+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+2026-11-24T15:38:24.738+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+2026-11-24T15:38:27.751+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+2026-11-24T15:38:30.761+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+2026-11-24T15:38:33.075+08:00  INFO 46176 --- [cinema-coordinator] [nio-8084-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-24T15:38:33.076+08:00  INFO 46176 --- [cinema-coordinator] [nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-24T15:38:33.077+08:00  INFO 46176 --- [cinema-coordinator] [nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-11-24T15:38:33.764+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+2026-11-24T15:38:36.779+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+2026-11-24T15:38:39.785+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+2026-11-24T15:38:42.799+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+2026-11-24T15:38:45.813+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+2026-11-24T15:38:48.174+08:00  INFO 46176 --- [cinema-coordinator] [ain-EventThread] c.j.c.coordinator.LeaderCoordinator      : instance=B role=LEADER
+2026-11-24T15:38:48.819+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-598501976 batchSize=100
+2026-11-24T15:38:48.819+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-598501976 scanned=0 repaired=0 skipped=0
+2026-11-24T15:38:51.829+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-598501977 batchSize=100
+2026-11-24T15:38:51.831+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-598501977 scanned=0 repaired=0 skipped=0
+2026-11-24T15:38:54.845+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-598501978 batchSize=100
+2026-11-24T15:38:54.845+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-598501978 scanned=0 repaired=0 skipped=0
+2026-11-24T15:38:57.855+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-598501979 batchSize=100
+2026-11-24T15:38:57.855+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-598501979 scanned=0 repaired=0 skipped=0
+2026-11-24T15:39:00.861+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-598501980 batchSize=100
+2026-11-24T15:39:00.861+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-598501980 scanned=0 repaired=0 skipped=0
+2026-11-24T15:39:03.869+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-598501981 batchSize=100
+2026-11-24T15:39:03.869+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-598501981 scanned=0 repaired=0 skipped=0
+2026-11-24T15:39:06.884+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-598501982 batchSize=100
+2026-11-24T15:39:06.886+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-598501982 scanned=0 repaired=0 skipped=0
+2026-11-24T15:39:09.902+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-598501983 batchSize=100
+2026-11-24T15:39:09.902+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-598501983 scanned=0 repaired=0 skipped=0
+2026-11-24T15:39:12.907+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-598501984 batchSize=100
+2026-11-24T15:39:12.908+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-598501984 scanned=0 repaired=0 skipped=0
+2026-11-24T15:39:15.922+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-598501985 batchSize=100
+2026-11-24T15:39:15.922+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-598501985 scanned=0 repaired=0 skipped=0
+2026-11-24T15:39:18.926+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-598501986 batchSize=100
+2026-11-24T15:39:18.927+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-598501986 scanned=0 repaired=0 skipped=0
+2026-11-24T15:39:21.943+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-598501987 batchSize=100
+2026-11-24T15:39:21.945+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-598501987 scanned=0 repaired=0 skipped=0
+2026-11-24T15:39:24.951+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-598501988 batchSize=100
+2026-11-24T15:39:24.953+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-598501988 scanned=0 repaired=0 skipped=0
+2026-11-24T15:39:27.958+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-598501989 batchSize=100
+2026-11-24T15:39:27.958+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-598501989 scanned=0 repaired=0 skipped=0
+2026-11-24T15:39:30.970+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-598501990 batchSize=100
+2026-11-24T15:39:30.971+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-598501990 scanned=0 repaired=0 skipped=0
+2026-11-24T15:39:33.985+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-598501991 batchSize=100
+2026-11-24T15:39:33.985+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-598501991 scanned=0 repaired=0 skipped=0
+2026-11-24T15:39:36.993+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-598501992 batchSize=100
+2026-11-24T15:39:36.993+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-598501992 scanned=0 repaired=0 skipped=0
+2026-11-24T15:39:40.000+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-598501993 batchSize=100
+2026-11-24T15:39:40.001+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-598501993 scanned=0 repaired=0 skipped=0
+2026-11-24T15:39:43.016+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-598501994 batchSize=100
+2026-11-24T15:39:43.016+08:00  INFO 46176 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-598501994 scanned=0 repaired=0 skipped=0

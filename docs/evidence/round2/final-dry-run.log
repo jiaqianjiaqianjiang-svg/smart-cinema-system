@@ -1,0 +1,125 @@
+coordinator-b-1  | 
+coordinator-b-1  |   .   ____          _            __ _ _
+coordinator-b-1  |  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+coordinator-b-1  | ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+coordinator-b-1  |  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+coordinator-b-1  |   '  |____| .__|_| |_|_| |_\__, | / / / /
+coordinator-b-1  |  =========|_|==============|___/=/_/_/_/
+coordinator-b-1  |  :: Spring Boot ::                (v3.2.9)
+coordinator-b-1  | 
+coordinator-a-1  | 
+coordinator-b-1  | 2026-11-28T05:28:21.586Z  INFO 1 --- [cinema-coordinator] [           main] c.j.c.c.CoordinatorApplication           : Starting CoordinatorApplication using Java 17.0.20.1 with PID 1 (/app/app.jar started by root in /app)
+coordinator-a-1  |   .   ____          _            __ _ _
+coordinator-b-1  | 2026-11-28T05:28:21.591Z  INFO 1 --- [cinema-coordinator] [           main] c.j.c.c.CoordinatorApplication           : No active profile set, falling back to 1 default profile: "default"
+coordinator-a-1  |  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+coordinator-b-1  | 2026-11-28T05:28:23.700Z  INFO 1 --- [cinema-coordinator] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8084 (http)
+coordinator-b-1  | 2026-11-28T05:28:23.720Z  INFO 1 --- [cinema-coordinator] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+coordinator-b-1  | 2026-11-28T05:28:23.721Z  INFO 1 --- [cinema-coordinator] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.28]
+coordinator-b-1  | 2026-11-28T05:28:23.774Z  INFO 1 --- [cinema-coordinator] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+coordinator-b-1  | 2026-11-28T05:28:23.775Z  INFO 1 --- [cinema-coordinator] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2092 ms
+coordinator-b-1  | 2026-11-28T05:28:24.200Z  INFO 1 --- [cinema-coordinator] [           main] o.a.c.f.imps.CuratorFrameworkImpl        : Starting
+coordinator-b-1  | 2026-11-28T05:28:24.210Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:zookeeper.version=3.9.2-e454e8c7283100c7caec6dcae2bc82aaecb63023, built on 2024-02-12 20:59 UTC
+coordinator-b-1  | 2026-11-28T05:28:24.211Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:host.name=27b7fe2b1418
+coordinator-a-1  | ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+coordinator-b-1  | 2026-11-28T05:28:24.211Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.version=17.0.20.1
+coordinator-a-1  |  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+coordinator-b-1  | 2026-11-28T05:28:24.211Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.vendor=Eclipse Adoptium
+coordinator-a-1  |   '  |____| .__|_| |_|_| |_\__, | / / / /
+coordinator-b-1  | 2026-11-28T05:28:24.211Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.home=/opt/java/openjdk
+coordinator-a-1  |  =========|_|==============|___/=/_/_/_/
+coordinator-b-1  | 2026-11-28T05:28:24.211Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.class.path=/app/app.jar
+coordinator-a-1  |  :: Spring Boot ::                (v3.2.9)
+coordinator-b-1  | 2026-11-28T05:28:24.211Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.library.path=/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib
+coordinator-a-1  | 
+coordinator-b-1  | 2026-11-28T05:28:24.211Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.io.tmpdir=/tmp
+coordinator-b-1  | 2026-11-28T05:28:24.211Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.compiler=<NA>
+coordinator-b-1  | 2026-11-28T05:28:24.211Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.name=Linux
+coordinator-b-1  | 2026-11-28T05:28:24.211Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.arch=amd64
+coordinator-b-1  | 2026-11-28T05:28:24.211Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.version=6.18.58.1-microsoft-standard-WSL2
+coordinator-b-1  | 2026-11-28T05:28:24.211Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:user.name=root
+coordinator-b-1  | 2026-11-28T05:28:24.211Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:user.home=/root
+coordinator-b-1  | 2026-11-28T05:28:24.212Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:user.dir=/app
+coordinator-a-1  | 2026-11-28T05:28:21.981Z  INFO 1 --- [cinema-coordinator] [           main] c.j.c.c.CoordinatorApplication           : Starting CoordinatorApplication using Java 17.0.20.1 with PID 1 (/app/app.jar started by root in /app)
+coordinator-b-1  | 2026-11-28T05:28:24.212Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.memory.free=92MB
+coordinator-a-1  | 2026-11-28T05:28:21.986Z  INFO 1 --- [cinema-coordinator] [           main] c.j.c.c.CoordinatorApplication           : No active profile set, falling back to 1 default profile: "default"
+coordinator-b-1  | 2026-11-28T05:28:24.212Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.memory.max=371MB
+coordinator-a-1  | 2026-11-28T05:28:23.991Z  INFO 1 --- [cinema-coordinator] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8083 (http)
+coordinator-a-1  | 2026-11-28T05:28:24.017Z  INFO 1 --- [cinema-coordinator] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+coordinator-b-1  | 2026-11-28T05:28:24.212Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.memory.total=123MB
+coordinator-b-1  | 2026-11-28T05:28:24.215Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Initiating client connection, connectString=zookeeper:2181 sessionTimeout=6000 watcher=org.apache.curator.ConnectionState@7645f03e
+coordinator-b-1  | 2026-11-28T05:28:24.224Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.common.X509Util     : Setting -D jdk.tls.rejectClientInitiatedRenegotiation=true to disable client-initiated TLS renegotiation
+coordinator-b-1  | 2026-11-28T05:28:24.344Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.common.X509Util     : Default TLS protocol is TLSv1.3, supported TLS protocols are [TLSv1.3, TLSv1.2, TLSv1.1, TLSv1, SSLv3, SSLv2Hello]
+coordinator-a-1  | 2026-11-28T05:28:24.019Z  INFO 1 --- [cinema-coordinator] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.28]
+coordinator-b-1  | 2026-11-28T05:28:24.352Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ClientCnxnSocket    : jute.maxbuffer value is 1048575 Bytes
+coordinator-b-1  | 2026-11-28T05:28:24.364Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ClientCnxn          : zookeeper.request.timeout value is 0. feature enabled=false
+coordinator-b-1  | 2026-11-28T05:28:24.372Z  INFO 1 --- [cinema-coordinator] [zookeeper:2181)] org.apache.zookeeper.ClientCnxn          : Opening socket connection to server zookeeper/192.0.2.6:2181.
+coordinator-a-1  | 2026-11-28T05:28:24.086Z  INFO 1 --- [cinema-coordinator] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+coordinator-a-1  | 2026-11-28T05:28:24.089Z  INFO 1 --- [cinema-coordinator] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2032 ms
+coordinator-a-1  | 2026-11-28T05:28:24.500Z  INFO 1 --- [cinema-coordinator] [           main] o.a.c.f.imps.CuratorFrameworkImpl        : Starting
+coordinator-b-1  | 2026-11-28T05:28:24.372Z  INFO 1 --- [cinema-coordinator] [zookeeper:2181)] org.apache.zookeeper.ClientCnxn          : SASL config status: Will not attempt to authenticate using SASL (unknown error)
+coordinator-b-1  | 2026-11-28T05:28:24.374Z  INFO 1 --- [cinema-coordinator] [           main] o.a.c.f.imps.CuratorFrameworkImpl        : Default schema
+coordinator-b-1  | 2026-11-28T05:28:24.377Z  INFO 1 --- [cinema-coordinator] [           main] c.j.c.coordinator.LeaderCoordinator      : instance=B election started; waiting for ZooKeeper
+coordinator-a-1  | 2026-11-28T05:28:24.507Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:zookeeper.version=3.9.2-e454e8c7283100c7caec6dcae2bc82aaecb63023, built on 2024-02-12 20:59 UTC
+coordinator-b-1  | 2026-11-28T05:28:24.381Z  INFO 1 --- [cinema-coordinator] [zookeeper:2181)] org.apache.zookeeper.ClientCnxn          : Socket connection established, initiating session, client: /192.0.2.1:56936, server: zookeeper/192.0.2.6:2181
+coordinator-a-1  | 2026-11-28T05:28:24.507Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:host.name=c0acfce5420c
+coordinator-a-1  | 2026-11-28T05:28:24.508Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.version=17.0.20.1
+coordinator-a-1  | 2026-11-28T05:28:24.508Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.vendor=Eclipse Adoptium
+coordinator-b-1  | 2026-11-28T05:28:24.391Z  INFO 1 --- [cinema-coordinator] [zookeeper:2181)] org.apache.zookeeper.ClientCnxn          : Session establishment complete on server zookeeper/192.0.2.6:2181, session id = 0x10004ecd0500002, negotiated timeout = 6000
+coordinator-b-1  | 2026-11-28T05:28:24.399Z  INFO 1 --- [cinema-coordinator] [ain-EventThread] o.a.c.f.state.ConnectionStateManager     : State change: CONNECTED
+coordinator-a-1  | 2026-11-28T05:28:24.508Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.home=/opt/java/openjdk
+coordinator-b-1  | 2026-11-28T05:28:24.403Z  INFO 1 --- [cinema-coordinator] [nStateManager-0] c.j.c.coordinator.LeaderCoordinator      : instance=B ZooKeeper state=CONNECTED
+coordinator-b-1  | 2026-11-28T05:28:24.408Z  INFO 1 --- [cinema-coordinator] [ain-EventThread] o.a.c.framework.imps.EnsembleTracker     : New config event received: {}
+coordinator-a-1  | 2026-11-28T05:28:24.508Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.class.path=/app/app.jar
+coordinator-b-1  | 2026-11-28T05:28:24.409Z  INFO 1 --- [cinema-coordinator] [ain-EventThread] o.a.c.framework.imps.EnsembleTracker     : New config event received: {}
+coordinator-a-1  | 2026-11-28T05:28:24.508Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.library.path=/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib
+coordinator-b-1  | 2026-11-28T05:28:24.530Z  INFO 1 --- [cinema-coordinator] [ain-EventThread] c.j.c.coordinator.LeaderCoordinator      : instance=B role=LEADER
+coordinator-b-1  | 2026-11-28T05:28:25.115Z  INFO 1 --- [cinema-coordinator] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+coordinator-a-1  | 2026-11-28T05:28:24.508Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.io.tmpdir=/tmp
+coordinator-a-1  | 2026-11-28T05:28:24.509Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.compiler=<NA>
+coordinator-a-1  | 2026-11-28T05:28:24.509Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.name=Linux
+coordinator-a-1  | 2026-11-28T05:28:24.509Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.arch=amd64
+coordinator-b-1  | 2026-11-28T05:28:25.210Z  INFO 1 --- [cinema-coordinator] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8084 (http) with context path ''
+coordinator-a-1  | 2026-11-28T05:28:24.509Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.version=6.18.58.1-microsoft-standard-WSL2
+coordinator-b-1  | 2026-11-28T05:28:25.239Z  INFO 1 --- [cinema-coordinator] [           main] c.j.c.c.CoordinatorApplication           : Started CoordinatorApplication in 4.342 seconds (process running for 4.896)
+coordinator-a-1  | 2026-11-28T05:28:24.509Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:user.name=root
+coordinator-b-1  | 2026-11-28T05:28:25.253Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59861456 batchSize=100
+coordinator-a-1  | 2026-11-28T05:28:24.510Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:user.home=/root
+coordinator-a-1  | 2026-11-28T05:28:24.510Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:user.dir=/app
+coordinator-a-1  | 2026-11-28T05:28:24.510Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.memory.free=93MB
+coordinator-b-1  | 2026-11-28T05:28:25.254Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-59861456 scanned=0 repaired=0 skipped=0
+coordinator-a-1  | 2026-11-28T05:28:24.510Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.memory.max=371MB
+coordinator-b-1  | 2026-11-28T05:28:25.504Z  INFO 1 --- [cinema-coordinator] [nio-8084-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+coordinator-a-1  | 2026-11-28T05:28:24.511Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.memory.total=123MB
+coordinator-b-1  | 2026-11-28T05:28:25.505Z  INFO 1 --- [cinema-coordinator] [nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+coordinator-b-1  | 2026-11-28T05:28:25.508Z  INFO 1 --- [cinema-coordinator] [nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+coordinator-a-1  | 2026-11-28T05:28:24.513Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Initiating client connection, connectString=zookeeper:2181 sessionTimeout=6000 watcher=org.apache.curator.ConnectionState@2e1b374c
+coordinator-a-1  | 2026-11-28T05:28:24.523Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.common.X509Util     : Setting -D jdk.tls.rejectClientInitiatedRenegotiation=true to disable client-initiated TLS renegotiation
+coordinator-a-1  | 2026-11-28T05:28:24.634Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.common.X509Util     : Default TLS protocol is TLSv1.3, supported TLS protocols are [TLSv1.3, TLSv1.2, TLSv1.1, TLSv1, SSLv3, SSLv2Hello]
+coordinator-b-1  | 2026-11-28T05:28:55.262Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59861457 batchSize=100
+coordinator-a-1  | 2026-11-28T05:28:24.644Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ClientCnxnSocket    : jute.maxbuffer value is 1048575 Bytes
+coordinator-b-1  | 2026-11-28T05:28:55.263Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-59861457 scanned=0 repaired=0 skipped=0
+coordinator-a-1  | 2026-11-28T05:28:24.657Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ClientCnxn          : zookeeper.request.timeout value is 0. feature enabled=false
+coordinator-a-1  | 2026-11-28T05:28:24.667Z  INFO 1 --- [cinema-coordinator] [zookeeper:2181)] org.apache.zookeeper.ClientCnxn          : Opening socket connection to server zookeeper/192.0.2.6:2181.
+coordinator-b-1  | 2026-11-28T05:29:25.265Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59861458 batchSize=100
+coordinator-a-1  | 2026-11-28T05:28:24.668Z  INFO 1 --- [cinema-coordinator] [zookeeper:2181)] org.apache.zookeeper.ClientCnxn          : SASL config status: Will not attempt to authenticate using SASL (unknown error)
+coordinator-b-1  | 2026-11-28T05:29:25.266Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-59861458 scanned=0 repaired=0 skipped=0
+coordinator-b-1  | 2026-11-28T05:29:55.269Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59861459 batchSize=100
+coordinator-b-1  | 2026-11-28T05:29:55.269Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-59861459 scanned=0 repaired=0 skipped=0
+coordinator-a-1  | 2026-11-28T05:28:24.671Z  INFO 1 --- [cinema-coordinator] [           main] o.a.c.f.imps.CuratorFrameworkImpl        : Default schema
+coordinator-a-1  | 2026-11-28T05:28:24.674Z  INFO 1 --- [cinema-coordinator] [           main] c.j.c.coordinator.LeaderCoordinator      : instance=A election started; waiting for ZooKeeper
+coordinator-a-1  | 2026-11-28T05:28:24.685Z  INFO 1 --- [cinema-coordinator] [zookeeper:2181)] org.apache.zookeeper.ClientCnxn          : Socket connection established, initiating session, client: /192.0.2.5:55128, server: zookeeper/192.0.2.6:2181
+coordinator-a-1  | 2026-11-28T05:28:24.706Z  INFO 1 --- [cinema-coordinator] [zookeeper:2181)] org.apache.zookeeper.ClientCnxn          : Session establishment complete on server zookeeper/192.0.2.6:2181, session id = 0x10004ecd0500003, negotiated timeout = 6000
+coordinator-a-1  | 2026-11-28T05:28:24.711Z  INFO 1 --- [cinema-coordinator] [ain-EventThread] o.a.c.f.state.ConnectionStateManager     : State change: CONNECTED
+coordinator-a-1  | 2026-11-28T05:28:24.717Z  INFO 1 --- [cinema-coordinator] [nStateManager-0] c.j.c.coordinator.LeaderCoordinator      : instance=A ZooKeeper state=CONNECTED
+coordinator-a-1  | 2026-11-28T05:28:24.722Z  INFO 1 --- [cinema-coordinator] [ain-EventThread] o.a.c.framework.imps.EnsembleTracker     : New config event received: {}
+coordinator-a-1  | 2026-11-28T05:28:24.722Z  INFO 1 --- [cinema-coordinator] [ain-EventThread] o.a.c.framework.imps.EnsembleTracker     : New config event received: {}
+coordinator-a-1  | 2026-11-28T05:28:25.519Z  INFO 1 --- [cinema-coordinator] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+coordinator-a-1  | 2026-11-28T05:28:25.612Z  INFO 1 --- [cinema-coordinator] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8083 (http) with context path ''
+coordinator-a-1  | 2026-11-28T05:28:25.636Z  INFO 1 --- [cinema-coordinator] [           main] c.j.c.c.CoordinatorApplication           : Started CoordinatorApplication in 4.388 seconds (process running for 5.092)
+coordinator-a-1  | 2026-11-28T05:28:25.648Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-28T05:28:25.683Z  INFO 1 --- [cinema-coordinator] [nio-8083-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+coordinator-a-1  | 2026-11-28T05:28:25.684Z  INFO 1 --- [cinema-coordinator] [nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+coordinator-a-1  | 2026-11-28T05:28:25.690Z  INFO 1 --- [cinema-coordinator] [nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms
+coordinator-a-1  | 2026-11-28T05:28:55.656Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-28T05:29:25.657Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-28T05:29:55.659Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=FOLLOWER scan=skipped

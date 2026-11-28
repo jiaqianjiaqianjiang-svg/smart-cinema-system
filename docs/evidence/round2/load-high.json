@@ -1,0 +1,1 @@
+{"requests": 20, "success": 5, "limited": 15, "other": 0, "meanMs": 67.31, "maxMs": 147.75, "p95Ms": 146.09, "httpStatuses": {"429": 15, "200": 5}, "errors": {}}

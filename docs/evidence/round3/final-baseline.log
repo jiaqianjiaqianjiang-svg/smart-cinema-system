@@ -1,0 +1,255 @@
+coordinator-b-1  | 
+coordinator-b-1  |   .   ____          _            __ _ _
+coordinator-a-1  | 
+schedule-1       | 2026-11-28T15:11:12.259+08:00  INFO 1 --- [cinema-schedule-service] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback12.LogbackNacosLoggingAdapterBuilder
+coordinator-a-1  |   .   ____          _            __ _ _
+schedule-1       | 2026-11-28T15:11:12.268+08:00  INFO 1 --- [cinema-schedule-service] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapterBuilder
+coordinator-a-1  |  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+coordinator-a-1  | ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+nacos-1          | + export 'CUSTOM_SEARCH_NAMES=application'
+schedule-1       | 2026-11-28T15:11:12.269+08:00  INFO 1 --- [cinema-schedule-service] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapter match ch.qos.logback.classic.Logger success.
+nacos-1          | + export 'CUSTOM_SEARCH_LOCATIONS=file:/home/nacos/conf/'
+coordinator-a-1  |  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+nacos-1          | + export 'MEMBER_LIST='
+coordinator-a-1  |   '  |____| .__|_| |_|_| |_\__, | / / / /
+schedule-1       | 2026-11-28T15:11:12.285+08:00  INFO 1 --- [cinema-schedule-service] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.log4j2.Log4j2NacosLoggingAdapterBuilder
+schedule-1       | 
+schedule-1       |   .   ____          _            __ _ _
+schedule-1       |  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+schedule-1       | ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+schedule-1       |  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+schedule-1       |   '  |____| .__|_| |_|_| |_\__, | / / / /
+schedule-1       |  =========|_|==============|___/=/_/_/_/
+schedule-1       |  :: Spring Boot ::                (v3.2.9)
+nacos-1          | + PLUGINS_DIR=/home/nacos/plugins/peer-finder
+schedule-1       | 
+nacos-1          | + JAVA_OPT=' -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection -XX:CMSInitiatingOccupancyFraction=70 -XX:+CMSParallelRemarkEnabled -XX:SoftRefLRUPolicyMSPerMB=0 -XX:+CMSClassUnloadingEnabled -XX:SurvivorRatio=8 '
+nacos-1          | + '[[' standalone '==' standalone ]]
+coordinator-a-1  |  =========|_|==============|___/=/_/_/_/
+schedule-1       | 2026-11-28T15:11:12.576+08:00  INFO 1 --- [cinema-schedule-service] [           main] c.j.cinema.schedule.ScheduleApplication  : Starting ScheduleApplication using Java 17.0.20.1 with PID 1 (/app/app.jar started by root in /app)
+coordinator-a-1  |  :: Spring Boot ::                (v3.2.9)
+schedule-1       | 2026-11-28T15:11:12.578+08:00  INFO 1 --- [cinema-schedule-service] [           main] c.j.cinema.schedule.ScheduleApplication  : No active profile set, falling back to 1 default profile: "default"
+nacos-1          | + JAVA_OPT=' -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection -XX:CMSInitiatingOccupancyFraction=70 -XX:+CMSParallelRemarkEnabled -XX:SoftRefLRUPolicyMSPerMB=0 -XX:+CMSClassUnloadingEnabled -XX:SurvivorRatio=8  -Xms256m -Xmx512m -Xmn512m'
+nacos-1          | + JAVA_OPT=' -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection -XX:CMSInitiatingOccupancyFraction=70 -XX:+CMSParallelRemarkEnabled -XX:SoftRefLRUPolicyMSPerMB=0 -XX:+CMSClassUnloadingEnabled -XX:SurvivorRatio=8  -Xms256m -Xmx512m -Xmn512m -Dnacos.standalone=true'
+coordinator-a-1  | 
+nacos-1          | + '[[' all '==' config ]]
+schedule-1       | 2026-11-28T15:11:14.269+08:00  INFO 1 --- [cinema-schedule-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=f4dd146a-2c54-3fc4-bac5-8a25a827261a
+nacos-1          | + '[[' all '==' naming ]]
+coordinator-b-1  |  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+coordinator-a-1  | 2026-11-28T07:11:12.751Z  INFO 1 --- [cinema-coordinator] [           main] c.j.c.c.CoordinatorApplication           : Starting CoordinatorApplication using Java 17.0.20.1 with PID 1 (/app/app.jar started by root in /app)
+coordinator-a-1  | 2026-11-28T07:11:12.755Z  INFO 1 --- [cinema-coordinator] [           main] c.j.c.c.CoordinatorApplication           : No active profile set, falling back to 1 default profile: "default"
+nacos-1          | + '[[' '!' -z  ]]
+nacos-1          | + '[[' '!' -z  ]]
+coordinator-b-1  | ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+schedule-1       | 2026-11-28T15:11:14.692+08:00  WARN 1 --- [cinema-schedule-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+schedule-1       | 2026-11-28T15:11:14.697+08:00  WARN 1 --- [cinema-schedule-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+schedule-1       | 2026-11-28T15:11:15.076+08:00  INFO 1 --- [cinema-schedule-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+coordinator-a-1  | 2026-11-28T07:11:14.259Z  INFO 1 --- [cinema-coordinator] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8083 (http)
+schedule-1       | 2026-11-28T15:11:15.087+08:00  INFO 1 --- [cinema-schedule-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+coordinator-a-1  | 2026-11-28T07:11:14.273Z  INFO 1 --- [cinema-coordinator] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+schedule-1       | 2026-11-28T15:11:15.088+08:00  INFO 1 --- [cinema-schedule-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.28]
+schedule-1       | 2026-11-28T15:11:15.136+08:00  INFO 1 --- [cinema-schedule-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+schedule-1       | 2026-11-28T15:11:15.138+08:00  INFO 1 --- [cinema-schedule-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2501 ms
+schedule-1       | INFO: Sentinel log output type is: file
+coordinator-a-1  | 2026-11-28T07:11:14.273Z  INFO 1 --- [cinema-coordinator] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.28]
+nacos-1          | + '[[' '!' -z  ]]
+coordinator-a-1  | 2026-11-28T07:11:14.312Z  INFO 1 --- [cinema-coordinator] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+nacos-1          | + '[[' '!' -z  ]]
+coordinator-b-1  |  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+nacos-1          | + '[[' '!' -z false ]]
+schedule-1       | INFO: Sentinel log charset is: utf-8
+nacos-1          | + JAVA_OPT=' -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection -XX:CMSInitiatingOccupancyFraction=70 -XX:+CMSParallelRemarkEnabled -XX:SoftRefLRUPolicyMSPerMB=0 -XX:+CMSClassUnloadingEnabled -XX:SurvivorRatio=8  -Xms256m -Xmx512m -Xmn512m -Dnacos.standalone=true -Dnacos.core.auth.enabled=false'
+coordinator-a-1  | 2026-11-28T07:11:14.314Z  INFO 1 --- [cinema-coordinator] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1496 ms
+coordinator-a-1  | 2026-11-28T07:11:14.616Z  INFO 1 --- [cinema-coordinator] [           main] o.a.c.f.imps.CuratorFrameworkImpl        : Starting
+coordinator-a-1  | 2026-11-28T07:11:14.622Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:zookeeper.version=3.9.2-e454e8c7283100c7caec6dcae2bc82aaecb63023, built on 2024-02-12 20:59 UTC
+coordinator-a-1  | 2026-11-28T07:11:14.623Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:host.name=92a0a1c7bb1a
+coordinator-a-1  | 2026-11-28T07:11:14.623Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.version=17.0.20.1
+coordinator-a-1  | 2026-11-28T07:11:14.623Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.vendor=Eclipse Adoptium
+nacos-1          | + '[[' hostname '==' hostname ]]
+nacos-1          | + JAVA_OPT=' -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection -XX:CMSInitiatingOccupancyFraction=70 -XX:+CMSParallelRemarkEnabled -XX:SoftRefLRUPolicyMSPerMB=0 -XX:+CMSClassUnloadingEnabled -XX:SurvivorRatio=8  -Xms256m -Xmx512m -Xmn512m -Dnacos.standalone=true -Dnacos.core.auth.enabled=false -Dnacos.preferHostnameOverIp=true'
+coordinator-b-1  |   '  |____| .__|_| |_|_| |_\__, | / / / /
+nacos-1          | + JAVA_OPT=' -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection -XX:CMSInitiatingOccupancyFraction=70 -XX:+CMSParallelRemarkEnabled -XX:SoftRefLRUPolicyMSPerMB=0 -XX:+CMSClassUnloadingEnabled -XX:SurvivorRatio=8  -Xms256m -Xmx512m -Xmn512m -Dnacos.standalone=true -Dnacos.core.auth.enabled=false -Dnacos.preferHostnameOverIp=true -Dnacos.member.list='
+nacos-1          | + /usr/lib/jvm/java-1.8-openjdk/bin/java -version
+coordinator-b-1  |  =========|_|==============|___/=/_/_/_/
+coordinator-a-1  | 2026-11-28T07:11:14.623Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.home=/opt/java/openjdk
+schedule-1       | INFO: Sentinel log base directory is: /root/logs/csp/
+nacos-1          | + sed -E -n 's/.* version "([0-9]*).*$/\1/p'
+coordinator-a-1  | 2026-11-28T07:11:14.623Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.class.path=/app/app.jar
+nacos-1          | + JAVA_MAJOR_VERSION=1
+coordinator-a-1  | 2026-11-28T07:11:14.623Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.library.path=/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib
+coordinator-a-1  | 2026-11-28T07:11:14.623Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.io.tmpdir=/tmp
+coordinator-b-1  |  :: Spring Boot ::                (v3.2.9)
+coordinator-b-1  | 
+schedule-1       | INFO: Sentinel log name use pid is: false
+nacos-1          | + '[[' 1 -ge 9 ]]
+schedule-1       | INFO: Sentinel log level is: INFO
+nacos-1          | + JAVA_OPT_EXT_FIX='-Djava.ext.dirs=/usr/lib/jvm/java-1.8-openjdk/jre/lib/ext:/usr/lib/jvm/java-1.8-openjdk/lib/ext'
+schedule-1       | 2026-11-28T15:11:15.901+08:00  INFO 1 --- [cinema-schedule-service] [           main] c.a.c.sentinel.SentinelWebMvcConfigurer  : [Sentinel Starter] register SentinelWebInterceptor with urlPatterns: [/**].
+coordinator-b-1  | 2026-11-28T07:11:12.496Z  INFO 1 --- [cinema-coordinator] [           main] c.j.c.c.CoordinatorApplication           : Starting CoordinatorApplication using Java 17.0.20.1 with PID 1 (/app/app.jar started by root in /app)
+nacos-1          | + JAVA_OPT=' -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection -XX:CMSInitiatingOccupancyFraction=70 -XX:+CMSParallelRemarkEnabled -XX:SoftRefLRUPolicyMSPerMB=0 -XX:+CMSClassUnloadingEnabled -XX:SurvivorRatio=8  -Xms256m -Xmx512m -Xmn512m -Dnacos.standalone=true -Dnacos.core.auth.enabled=false -Dnacos.preferHostnameOverIp=true -Dnacos.member.list= -Xloggc:/home/nacos/logs/nacos_gc.log -verbose:gc -XX:+PrintGCDetails -XX:+PrintGCDateStamps -XX:+PrintGCTimeStamps -XX:+UseGCLogFileRotation -XX:NumberOfGCLogFiles=10 -XX:GCLogFileSize=100M'
+nacos-1          | + JAVA_OPT=' -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection -XX:CMSInitiatingOccupancyFraction=70 -XX:+CMSParallelRemarkEnabled -XX:SoftRefLRUPolicyMSPerMB=0 -XX:+CMSClassUnloadingEnabled -XX:SurvivorRatio=8  -Xms256m -Xmx512m -Xmn512m -Dnacos.standalone=true -Dnacos.core.auth.enabled=false -Dnacos.preferHostnameOverIp=true -Dnacos.member.list= -Xloggc:/home/nacos/logs/nacos_gc.log -verbose:gc -XX:+PrintGCDetails -XX:+PrintGCDateStamps -XX:+PrintGCTimeStamps -XX:+UseGCLogFileRotation -XX:NumberOfGCLogFiles=10 -XX:GCLogFileSize=100M -Dloader.path=/home/nacos/plugins,/home/nacos/plugins/health,/home/nacos/plugins/cmdb,/home/nacos/plugins/selector'
+nacos-1          | + JAVA_OPT=' -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection -XX:CMSInitiatingOccupancyFraction=70 -XX:+CMSParallelRemarkEnabled -XX:SoftRefLRUPolicyMSPerMB=0 -XX:+CMSClassUnloadingEnabled -XX:SurvivorRatio=8  -Xms256m -Xmx512m -Xmn512m -Dnacos.standalone=true -Dnacos.core.auth.enabled=false -Dnacos.preferHostnameOverIp=true -Dnacos.member.list= -Xloggc:/home/nacos/logs/nacos_gc.log -verbose:gc -XX:+PrintGCDetails -XX:+PrintGCDateStamps -XX:+PrintGCTimeStamps -XX:+UseGCLogFileRotation -XX:NumberOfGCLogFiles=10 -XX:GCLogFileSize=100M -Dloader.path=/home/nacos/plugins,/home/nacos/plugins/health,/home/nacos/plugins/cmdb,/home/nacos/plugins/selector -Dnacos.home=/home/nacos'
+coordinator-b-1  | 2026-11-28T07:11:12.499Z  INFO 1 --- [cinema-coordinator] [           main] c.j.c.c.CoordinatorApplication           : No active profile set, falling back to 1 default profile: "default"
+schedule-1       | 2026-11-28T15:11:16.767+08:00  WARN 1 --- [cinema-schedule-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+nacos-1          | + JAVA_OPT=' -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection -XX:CMSInitiatingOccupancyFraction=70 -XX:+CMSParallelRemarkEnabled -XX:SoftRefLRUPolicyMSPerMB=0 -XX:+CMSClassUnloadingEnabled -XX:SurvivorRatio=8  -Xms256m -Xmx512m -Xmn512m -Dnacos.standalone=true -Dnacos.core.auth.enabled=false -Dnacos.preferHostnameOverIp=true -Dnacos.member.list= -Xloggc:/home/nacos/logs/nacos_gc.log -verbose:gc -XX:+PrintGCDetails -XX:+PrintGCDateStamps -XX:+PrintGCTimeStamps -XX:+UseGCLogFileRotation -XX:NumberOfGCLogFiles=10 -XX:GCLogFileSize=100M -Dloader.path=/home/nacos/plugins,/home/nacos/plugins/health,/home/nacos/plugins/cmdb,/home/nacos/plugins/selector -Dnacos.home=/home/nacos -jar /home/nacos/target/nacos-server.jar'
+nacos-1          | + JAVA_OPT=' -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection -XX:CMSInitiatingOccupancyFraction=70 -XX:+CMSParallelRemarkEnabled -XX:SoftRefLRUPolicyMSPerMB=0 -XX:+CMSClassUnloadingEnabled -XX:SurvivorRatio=8  -Xms256m -Xmx512m -Xmn512m -Dnacos.standalone=true -Dnacos.core.auth.enabled=false -Dnacos.preferHostnameOverIp=true -Dnacos.member.list= -Xloggc:/home/nacos/logs/nacos_gc.log -verbose:gc -XX:+PrintGCDetails -XX:+PrintGCDateStamps -XX:+PrintGCTimeStamps -XX:+UseGCLogFileRotation -XX:NumberOfGCLogFiles=10 -XX:GCLogFileSize=100M -Dloader.path=/home/nacos/plugins,/home/nacos/plugins/health,/home/nacos/plugins/cmdb,/home/nacos/plugins/selector -Dnacos.home=/home/nacos -jar /home/nacos/target/nacos-server.jar '
+coordinator-b-1  | 2026-11-28T07:11:13.993Z  INFO 1 --- [cinema-coordinator] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8084 (http)
+nacos-1          | + JAVA_OPT=' -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection -XX:CMSInitiatingOccupancyFraction=70 -XX:+CMSParallelRemarkEnabled -XX:SoftRefLRUPolicyMSPerMB=0 -XX:+CMSClassUnloadingEnabled -XX:SurvivorRatio=8  -Xms256m -Xmx512m -Xmn512m -Dnacos.standalone=true -Dnacos.core.auth.enabled=false -Dnacos.preferHostnameOverIp=true -Dnacos.member.list= -Xloggc:/home/nacos/logs/nacos_gc.log -verbose:gc -XX:+PrintGCDetails -XX:+PrintGCDateStamps -XX:+PrintGCTimeStamps -XX:+UseGCLogFileRotation -XX:NumberOfGCLogFiles=10 -XX:GCLogFileSize=100M -Dloader.path=/home/nacos/plugins,/home/nacos/plugins/health,/home/nacos/plugins/cmdb,/home/nacos/plugins/selector -Dnacos.home=/home/nacos -jar /home/nacos/target/nacos-server.jar  --spring.config.additional-location=file:/home/nacos/conf/'
+nacos-1          | + JAVA_OPT=' -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection -XX:CMSInitiatingOccupancyFraction=70 -XX:+CMSParallelRemarkEnabled -XX:SoftRefLRUPolicyMSPerMB=0 -XX:+CMSClassUnloadingEnabled -XX:SurvivorRatio=8  -Xms256m -Xmx512m -Xmn512m -Dnacos.standalone=true -Dnacos.core.auth.enabled=false -Dnacos.preferHostnameOverIp=true -Dnacos.member.list= -Xloggc:/home/nacos/logs/nacos_gc.log -verbose:gc -XX:+PrintGCDetails -XX:+PrintGCDateStamps -XX:+PrintGCTimeStamps -XX:+UseGCLogFileRotation -XX:NumberOfGCLogFiles=10 -XX:GCLogFileSize=100M -Dloader.path=/home/nacos/plugins,/home/nacos/plugins/health,/home/nacos/plugins/cmdb,/home/nacos/plugins/selector -Dnacos.home=/home/nacos -jar /home/nacos/target/nacos-server.jar  --spring.config.additional-location=file:/home/nacos/conf/ --spring.config.name=application'
+nacos-1          | + JAVA_OPT=' -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection -XX:CMSInitiatingOccupancyFraction=70 -XX:+CMSParallelRemarkEnabled -XX:SoftRefLRUPolicyMSPerMB=0 -XX:+CMSClassUnloadingEnabled -XX:SurvivorRatio=8  -Xms256m -Xmx512m -Xmn512m -Dnacos.standalone=true -Dnacos.core.auth.enabled=false -Dnacos.preferHostnameOverIp=true -Dnacos.member.list= -Xloggc:/home/nacos/logs/nacos_gc.log -verbose:gc -XX:+PrintGCDetails -XX:+PrintGCDateStamps -XX:+PrintGCTimeStamps -XX:+UseGCLogFileRotation -XX:NumberOfGCLogFiles=10 -XX:GCLogFileSize=100M -Dloader.path=/home/nacos/plugins,/home/nacos/plugins/health,/home/nacos/plugins/cmdb,/home/nacos/plugins/selector -Dnacos.home=/home/nacos -jar /home/nacos/target/nacos-server.jar  --spring.config.additional-location=file:/home/nacos/conf/ --spring.config.name=application --logging.config=/home/nacos/conf/nacos-logback.xml'
+nacos-1          | + JAVA_OPT=' -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection -XX:CMSInitiatingOccupancyFraction=70 -XX:+CMSParallelRemarkEnabled -XX:SoftRefLRUPolicyMSPerMB=0 -XX:+CMSClassUnloadingEnabled -XX:SurvivorRatio=8  -Xms256m -Xmx512m -Xmn512m -Dnacos.standalone=true -Dnacos.core.auth.enabled=false -Dnacos.preferHostnameOverIp=true -Dnacos.member.list= -Xloggc:/home/nacos/logs/nacos_gc.log -verbose:gc -XX:+PrintGCDetails -XX:+PrintGCDateStamps -XX:+PrintGCTimeStamps -XX:+UseGCLogFileRotation -XX:NumberOfGCLogFiles=10 -XX:GCLogFileSize=100M -Dloader.path=/home/nacos/plugins,/home/nacos/plugins/health,/home/nacos/plugins/cmdb,/home/nacos/plugins/selector -Dnacos.home=/home/nacos -jar /home/nacos/target/nacos-server.jar  --spring.config.additional-location=file:/home/nacos/conf/ --spring.config.name=application --logging.config=/home/nacos/conf/nacos-logback.xml --server.max-http-header-size=524288'
+nacos-1          | + echo 'Nacos is starting, you can docker logs your container'
+coordinator-a-1  | 2026-11-28T07:11:14.623Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.compiler=<NA>
+schedule-1       | 2026-11-28T15:11:16.773+08:00  INFO 1 --- [cinema-schedule-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+coordinator-a-1  | 2026-11-28T07:11:14.623Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.name=Linux
+nacos-1          | + exec /usr/lib/jvm/java-1.8-openjdk/bin/java -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection '-XX:CMSInitiatingOccupancyFraction=70' -XX:+CMSParallelRemarkEnabled '-XX:SoftRefLRUPolicyMSPerMB=0' -XX:+CMSClassUnloadingEnabled '-XX:SurvivorRatio=8' -Xms256m -Xmx512m -Xmn512m '-Dnacos.standalone=true' '-Dnacos.core.auth.enabled=false' '-Dnacos.preferHostnameOverIp=true' '-Dnacos.member.list=' -Xloggc:/home/nacos/logs/nacos_gc.log -verbose:gc -XX:+PrintGCDetails -XX:+PrintGCDateStamps -XX:+PrintGCTimeStamps -XX:+UseGCLogFileRotation '-XX:NumberOfGCLogFiles=10' '-XX:GCLogFileSize=100M' '-Dloader.path=/home/nacos/plugins,/home/nacos/plugins/health,/home/nacos/plugins/cmdb,/home/nacos/plugins/selector' '-Dnacos.home=/home/nacos' -jar /home/nacos/target/nacos-server.jar '--spring.config.additional-location=file:/home/nacos/conf/' '--spring.config.name=application' '--logging.config=/home/nacos/conf/nacos-logback.xml' '--server.max-http-header-size=524288'
+nacos-1          | Nacos is starting, you can docker logs your container
+nacos-1          | OpenJDK 64-Bit Server VM warning: UseCMSCompactAtFullCollection is deprecated and will likely be removed in a future release.
+coordinator-b-1  | 2026-11-28T07:11:14.020Z  INFO 1 --- [cinema-coordinator] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+nacos-1          | OpenJDK 64-Bit Server VM warning: MaxNewSize (524288k) is equal to or greater than the entire heap (524288k).  A new max generation size of 524224k will be used.
+nacos-1          | 
+coordinator-b-1  | 2026-11-28T07:11:14.021Z  INFO 1 --- [cinema-coordinator] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.28]
+coordinator-b-1  | 2026-11-28T07:11:14.092Z  INFO 1 --- [cinema-coordinator] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+coordinator-b-1  | 2026-11-28T07:11:14.098Z  INFO 1 --- [cinema-coordinator] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1515 ms
+coordinator-a-1  | 2026-11-28T07:11:14.623Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.arch=amd64
+coordinator-b-1  | 2026-11-28T07:11:14.406Z  INFO 1 --- [cinema-coordinator] [           main] o.a.c.f.imps.CuratorFrameworkImpl        : Starting
+coordinator-a-1  | 2026-11-28T07:11:14.623Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.version=6.18.58.1-microsoft-standard-WSL2
+coordinator-a-1  | 2026-11-28T07:11:14.623Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:user.name=root
+coordinator-a-1  | 2026-11-28T07:11:14.623Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:user.home=/root
+schedule-1       | 2026-11-28T15:11:16.838+08:00  INFO 1 --- [cinema-schedule-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path ''
+coordinator-a-1  | 2026-11-28T07:11:14.623Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:user.dir=/app
+coordinator-a-1  | 2026-11-28T07:11:14.623Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.memory.free=92MB
+schedule-1       | 2026-11-28T15:11:16.887+08:00  INFO 1 --- [cinema-schedule-service] [           main] c.a.n.p.a.s.c.ClientAuthPluginManager    : [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.impl.NacosClientAuthServiceImpl success.
+nacos-1          |          ,--.
+coordinator-b-1  | 2026-11-28T07:11:14.413Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:zookeeper.version=3.9.2-e454e8c7283100c7caec6dcae2bc82aaecb63023, built on 2024-02-12 20:59 UTC
+coordinator-b-1  | 2026-11-28T07:11:14.413Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:host.name=d541ac00feb6
+coordinator-b-1  | 2026-11-28T07:11:14.413Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.version=17.0.20.1
+coordinator-a-1  | 2026-11-28T07:11:14.623Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.memory.max=371MB
+nacos-1          |        ,--.'|
+nacos-1          |    ,--,:  : |                                           Nacos 2.4.3
+coordinator-b-1  | 2026-11-28T07:11:14.413Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.vendor=Eclipse Adoptium
+coordinator-a-1  | 2026-11-28T07:11:14.623Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.memory.total=123MB
+coordinator-a-1  | 2026-11-28T07:11:14.625Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Initiating client connection, connectString=zookeeper:2181 sessionTimeout=6000 watcher=org.apache.curator.ConnectionState@3fcee3d9
+schedule-1       | 2026-11-28T15:11:16.887+08:00  INFO 1 --- [cinema-schedule-service] [           main] c.a.n.p.a.s.c.ClientAuthPluginManager    : [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.ram.RamClientAuthServiceImpl success.
+coordinator-b-1  | 2026-11-28T07:11:14.413Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.home=/opt/java/openjdk
+coordinator-b-1  | 2026-11-28T07:11:14.413Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.class.path=/app/app.jar
+coordinator-b-1  | 2026-11-28T07:11:14.413Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.library.path=/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib
+schedule-1       | 2026-11-28T15:11:17.490+08:00  INFO 1 --- [cinema-schedule-service] [           main] c.a.n.c.a.AbstractAbilityControlManager  : Ready to get current node abilities...
+schedule-1       | 2026-11-28T15:11:17.491+08:00  INFO 1 --- [cinema-schedule-service] [           main] c.a.n.c.a.AbstractAbilityControlManager  : Ready to initialize current node abilities, support modes: [SDK_CLIENT]
+schedule-1       | 2026-11-28T15:11:17.492+08:00  INFO 1 --- [cinema-schedule-service] [           main] c.a.n.c.a.AbstractAbilityControlManager  : Initialize current abilities finish...
+nacos-1          | ,`--.'`|  ' :                       ,---.               Running in stand alone mode, All function modules
+schedule-1       | 2026-11-28T15:11:17.545+08:00  INFO 1 --- [cinema-schedule-service] [           main] c.a.n.c.a.d.NacosAbilityManagerHolder    : [AbilityControlManager] Successfully initialize AbilityControlManager
+schedule-1       | 2026-11-28T15:11:17.586+08:00  INFO 1 --- [cinema-schedule-service] [           main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP cinema-schedule-service 192.0.2.2:8081 register finished
+schedule-1       | 2026-11-28T15:11:17.605+08:00  INFO 1 --- [cinema-schedule-service] [           main] c.j.cinema.schedule.ScheduleApplication  : Started ScheduleApplication in 5.904 seconds (process running for 6.444)
+schedule-1       | 2026-11-28T15:11:21.292+08:00  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+schedule-1       | 2026-11-28T15:11:21.293+08:00  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+schedule-1       | 2026-11-28T15:11:21.294+08:00  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+schedule-1       | 2026-11-28T15:11:21.337+08:00  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+coordinator-b-1  | 2026-11-28T07:11:14.413Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.io.tmpdir=/tmp
+schedule-1       | 2026-11-28T15:11:21.567+08:00  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-1] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2f473810
+nacos-1          | |   :  :  | |                      '   ,'\   .--.--.    Port: 8848
+nacos-1          | :   |   \ | :  ,--.--.     ,---.  /   /   | /  /    '   Pid: 1
+schedule-1       | 2026-11-28T15:11:21.569+08:00  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+coordinator-a-1  | 2026-11-28T07:11:14.635Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.common.X509Util     : Setting -D jdk.tls.rejectClientInitiatedRenegotiation=true to disable client-initiated TLS renegotiation
+coordinator-a-1  | 2026-11-28T07:11:14.723Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.common.X509Util     : Default TLS protocol is TLSv1.3, supported TLS protocols are [TLSv1.3, TLSv1.2, TLSv1.1, TLSv1, SSLv3, SSLv2Hello]
+nacos-1          | |   : '  '; | /       \   /     \.   ; ,. :|  :  /`./   Console: http://cinema-nacos:8848/nacos/index.html
+coordinator-b-1  | 2026-11-28T07:11:14.413Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.compiler=<NA>
+coordinator-b-1  | 2026-11-28T07:11:14.413Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.name=Linux
+coordinator-b-1  | 2026-11-28T07:11:14.414Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.arch=amd64
+coordinator-b-1  | 2026-11-28T07:11:14.414Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.version=6.18.58.1-microsoft-standard-WSL2
+nacos-1          | '   ' ;.    ;.--.  .-. | /    / ''   | |: :|  :  ;_
+nacos-1          | |   | | \   | \__\/: . ..    ' / '   | .; : \  \    `.      https://nacos.io
+coordinator-b-1  | 2026-11-28T07:11:14.414Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:user.name=root
+nacos-1          | '   : |  ; .' ," .--.; |'   ; :__|   :    |  `----.   \
+nacos-1          | |   | '`--'  /  /  ,.  |'   | '.'|\   \  /  /  /`--'  /
+nacos-1          | '   : |     ;  :   .'   \   :    : `----'  '--'.     /
+nacos-1          | ;   |.'     |  ,     .-./\   \  /            `--'---'
+coordinator-a-1  | 2026-11-28T07:11:14.731Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ClientCnxnSocket    : jute.maxbuffer value is 1048575 Bytes
+coordinator-b-1  | 2026-11-28T07:11:14.414Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:user.home=/root
+coordinator-b-1  | 2026-11-28T07:11:14.414Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:user.dir=/app
+coordinator-a-1  | 2026-11-28T07:11:14.740Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ClientCnxn          : zookeeper.request.timeout value is 0. feature enabled=false
+nacos-1          | '---'        `--`---'     `----'
+coordinator-a-1  | 2026-11-28T07:11:14.748Z  INFO 1 --- [cinema-coordinator] [           main] o.a.c.f.imps.CuratorFrameworkImpl        : Default schema
+nacos-1          | 
+coordinator-a-1  | 2026-11-28T07:11:14.750Z  INFO 1 --- [cinema-coordinator] [zookeeper:2181)] org.apache.zookeeper.ClientCnxn          : Opening socket connection to server zookeeper/192.0.2.6:2181.
+nacos-1          | 2026-11-28 15:01:20,879 INFO Tomcat initialized with port(s): 8848 (http)
+coordinator-b-1  | 2026-11-28T07:11:14.414Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.memory.free=93MB
+nacos-1          | 
+coordinator-a-1  | 2026-11-28T07:11:14.750Z  INFO 1 --- [cinema-coordinator] [zookeeper:2181)] org.apache.zookeeper.ClientCnxn          : SASL config status: Will not attempt to authenticate using SASL (unknown error)
+nacos-1          | 2026-11-28 15:01:21,017 INFO Root WebApplicationContext: initialization completed in 3199 ms
+nacos-1          | 
+coordinator-a-1  | 2026-11-28T07:11:14.750Z  INFO 1 --- [cinema-coordinator] [           main] c.j.c.coordinator.LeaderCoordinator      : instance=A election started; waiting for ZooKeeper
+coordinator-a-1  | 2026-11-28T07:11:14.759Z  INFO 1 --- [cinema-coordinator] [zookeeper:2181)] org.apache.zookeeper.ClientCnxn          : Socket connection established, initiating session, client: /192.0.2.5:46120, server: zookeeper/192.0.2.6:2181
+coordinator-a-1  | 2026-11-28T07:11:14.770Z  INFO 1 --- [cinema-coordinator] [zookeeper:2181)] org.apache.zookeeper.ClientCnxn          : Session establishment complete on server zookeeper/192.0.2.6:2181, session id = 0x10004ecd050000d, negotiated timeout = 6000
+coordinator-b-1  | 2026-11-28T07:11:14.414Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.memory.max=371MB
+coordinator-a-1  | 2026-11-28T07:11:14.777Z  INFO 1 --- [cinema-coordinator] [ain-EventThread] o.a.c.f.state.ConnectionStateManager     : State change: CONNECTED
+coordinator-a-1  | 2026-11-28T07:11:14.783Z  INFO 1 --- [cinema-coordinator] [nStateManager-0] c.j.c.coordinator.LeaderCoordinator      : instance=A ZooKeeper state=CONNECTED
+nacos-1          | 2026-11-28 15:01:26,145 INFO Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@5961e92d, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@4fd05028, org.springframework.security.web.context.SecurityContextPersistenceFilter@6dab01d9, org.springframework.security.web.header.HeaderWriterFilter@6cd64b3f, org.springframework.security.web.csrf.CsrfFilter@15eb0ae9, org.springframework.security.web.authentication.logout.LogoutFilter@36327cec, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@869d87c, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@63a28987, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@3a2d3909, org.springframework.security.web.session.SessionManagementFilter@593a6726, org.springframework.security.web.access.ExceptionTranslationFilter@4317850d]
+nacos-1          | 
+nacos-1          | 2026-11-28 15:01:26,541 INFO Adding welcome page: class path resource [static/index.html]
+coordinator-a-1  | 2026-11-28T07:11:14.788Z  INFO 1 --- [cinema-coordinator] [ain-EventThread] o.a.c.framework.imps.EnsembleTracker     : New config event received: {}
+coordinator-b-1  | 2026-11-28T07:11:14.414Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.memory.total=123MB
+coordinator-a-1  | 2026-11-28T07:11:14.788Z  INFO 1 --- [cinema-coordinator] [ain-EventThread] o.a.c.framework.imps.EnsembleTracker     : New config event received: {}
+nacos-1          | 
+coordinator-b-1  | 2026-11-28T07:11:14.416Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Initiating client connection, connectString=zookeeper:2181 sessionTimeout=6000 watcher=org.apache.curator.ConnectionState@29f38091
+nacos-1          | 2026-11-28 15:01:27,332 INFO Exposing 1 endpoint(s) beneath base path '/actuator'
+nacos-1          | 
+coordinator-a-1  | 2026-11-28T07:11:15.397Z  INFO 1 --- [cinema-coordinator] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+nacos-1          | 2026-11-28 15:01:27,354 WARN You are asking Spring Security to ignore Ant [pattern='/**']. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+coordinator-b-1  | 2026-11-28T07:11:14.422Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.common.X509Util     : Setting -D jdk.tls.rejectClientInitiatedRenegotiation=true to disable client-initiated TLS renegotiation
+nacos-1          | 
+nacos-1          | 2026-11-28 15:01:27,355 INFO Will not secure Ant [pattern='/**']
+nacos-1          | 
+coordinator-a-1  | 2026-11-28T07:11:15.456Z  INFO 1 --- [cinema-coordinator] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8083 (http) with context path ''
+nacos-1          | 2026-11-28 15:01:27,355 WARN You are asking Spring Security to ignore Mvc [pattern='/prometheus']. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+coordinator-a-1  | 2026-11-28T07:11:15.475Z  INFO 1 --- [cinema-coordinator] [           main] c.j.c.c.CoordinatorApplication           : Started CoordinatorApplication in 3.384 seconds (process running for 3.967)
+coordinator-a-1  | 2026-11-28T07:11:15.491Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-28T07:11:14.520Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.common.X509Util     : Default TLS protocol is TLSv1.3, supported TLS protocols are [TLSv1.3, TLSv1.2, TLSv1.1, TLSv1, SSLv3, SSLv2Hello]
+coordinator-a-1  | 2026-11-28T07:11:16.602Z  INFO 1 --- [cinema-coordinator] [nio-8083-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+coordinator-b-1  | 2026-11-28T07:11:14.529Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ClientCnxnSocket    : jute.maxbuffer value is 1048575 Bytes
+coordinator-a-1  | 2026-11-28T07:11:16.602Z  INFO 1 --- [cinema-coordinator] [nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+coordinator-a-1  | 2026-11-28T07:11:16.604Z  INFO 1 --- [cinema-coordinator] [nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+coordinator-a-1  | 2026-11-28T07:11:45.492Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-28T07:11:14.539Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ClientCnxn          : zookeeper.request.timeout value is 0. feature enabled=false
+coordinator-b-1  | 2026-11-28T07:11:14.549Z  INFO 1 --- [cinema-coordinator] [zookeeper:2181)] org.apache.zookeeper.ClientCnxn          : Opening socket connection to server zookeeper/192.0.2.6:2181.
+nacos-1          | 
+coordinator-b-1  | 2026-11-28T07:11:14.549Z  INFO 1 --- [cinema-coordinator] [zookeeper:2181)] org.apache.zookeeper.ClientCnxn          : SASL config status: Will not attempt to authenticate using SASL (unknown error)
+nacos-1          | 2026-11-28 15:01:27,355 INFO Will not secure Mvc [pattern='/prometheus']
+coordinator-b-1  | 2026-11-28T07:11:14.550Z  INFO 1 --- [cinema-coordinator] [           main] o.a.c.f.imps.CuratorFrameworkImpl        : Default schema
+coordinator-b-1  | 2026-11-28T07:11:14.553Z  INFO 1 --- [cinema-coordinator] [           main] c.j.c.coordinator.LeaderCoordinator      : instance=B election started; waiting for ZooKeeper
+nacos-1          | 
+coordinator-b-1  | 2026-11-28T07:11:14.558Z  INFO 1 --- [cinema-coordinator] [zookeeper:2181)] org.apache.zookeeper.ClientCnxn          : Socket connection established, initiating session, client: /192.0.2.1:44492, server: zookeeper/192.0.2.6:2181
+coordinator-b-1  | 2026-11-28T07:11:14.568Z  INFO 1 --- [cinema-coordinator] [zookeeper:2181)] org.apache.zookeeper.ClientCnxn          : Session establishment complete on server zookeeper/192.0.2.6:2181, session id = 0x10004ecd050000c, negotiated timeout = 6000
+coordinator-b-1  | 2026-11-28T07:11:14.578Z  INFO 1 --- [cinema-coordinator] [ain-EventThread] o.a.c.f.state.ConnectionStateManager     : State change: CONNECTED
+nacos-1          | 2026-11-28 15:01:27,355 WARN You are asking Spring Security to ignore Mvc [pattern='/prometheus/namespaceId/{namespaceId}']. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+nacos-1          | 
+nacos-1          | 2026-11-28 15:01:27,355 INFO Will not secure Mvc [pattern='/prometheus/namespaceId/{namespaceId}']
+nacos-1          | 
+coordinator-b-1  | 2026-11-28T07:11:14.584Z  INFO 1 --- [cinema-coordinator] [nStateManager-0] c.j.c.coordinator.LeaderCoordinator      : instance=B ZooKeeper state=CONNECTED
+nacos-1          | 2026-11-28 15:01:27,355 WARN You are asking Spring Security to ignore Mvc [pattern='/prometheus/namespaceId/{namespaceId}/service/{service}']. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+coordinator-b-1  | 2026-11-28T07:11:14.588Z  INFO 1 --- [cinema-coordinator] [ain-EventThread] o.a.c.framework.imps.EnsembleTracker     : New config event received: {}
+coordinator-b-1  | 2026-11-28T07:11:14.588Z  INFO 1 --- [cinema-coordinator] [ain-EventThread] o.a.c.framework.imps.EnsembleTracker     : New config event received: {}
+coordinator-b-1  | 2026-11-28T07:11:14.634Z  INFO 1 --- [cinema-coordinator] [ain-EventThread] c.j.c.coordinator.LeaderCoordinator      : instance=B role=LEADER
+nacos-1          | 
+nacos-1          | 2026-11-28 15:01:27,355 INFO Will not secure Mvc [pattern='/prometheus/namespaceId/{namespaceId}/service/{service}']
+nacos-1          | 
+coordinator-b-1  | 2026-11-28T07:11:15.127Z  INFO 1 --- [cinema-coordinator] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+nacos-1          | 2026-11-28 15:01:27,447 INFO Tomcat started on port(s): 8848 (http) with context path '/nacos'
+coordinator-b-1  | 2026-11-28T07:11:15.192Z  INFO 1 --- [cinema-coordinator] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8084 (http) with context path ''
+nacos-1          | 
+coordinator-b-1  | 2026-11-28T07:11:15.210Z  INFO 1 --- [cinema-coordinator] [           main] c.j.c.c.CoordinatorApplication           : Started CoordinatorApplication in 3.332 seconds (process running for 3.882)
+nacos-1          | 2026-11-28 15:01:27,459 INFO No TaskScheduler/ScheduledExecutorService bean found for scheduled processing
+coordinator-b-1  | 2026-11-28T07:11:15.228Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59861662 batchSize=100
+nacos-1          | 
+coordinator-b-1  | 2026-11-28T07:11:15.229Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-59861662 scanned=0 repaired=0 skipped=0
+nacos-1          | 2026-11-28 15:01:27,489 INFO Nacos started successfully in stand alone mode. use embedded storage
+coordinator-b-1  | 2026-11-28T07:11:16.417Z  INFO 1 --- [cinema-coordinator] [nio-8084-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+nacos-1          | 
+coordinator-b-1  | 2026-11-28T07:11:16.418Z  INFO 1 --- [cinema-coordinator] [nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+coordinator-b-1  | 2026-11-28T07:11:16.419Z  INFO 1 --- [cinema-coordinator] [nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+coordinator-b-1  | 2026-11-28T07:11:45.230Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59861663 batchSize=100
+coordinator-b-1  | 2026-11-28T07:11:45.230Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-59861663 scanned=0 repaired=0 skipped=0
+nacos-1          | 2026-11-28 15:01:31,403 INFO Initializing Servlet 'dispatcherServlet'
+nacos-1          | 
+nacos-1          | 2026-11-28 15:01:31,405 INFO Completed initialization in 2 ms
+nacos-1          | 

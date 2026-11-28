@@ -1,0 +1,9 @@
+{
+  "environment": "real Nacos discovery -> HTTP MOCK order simulator; not formal order integration",
+  "serviceName": "cinema-order-service",
+  "mockIp": "192.0.2.2",
+  "status": "FAIL",
+  "error": "400: errCode: 400, errMsg: Current service DEFAULT_GROUP@@cinema-order-service is persistent service, can't register ephemeral instance. ",
+  "heartbeatCount": 0,
+  "deregistration": "ok"
+}

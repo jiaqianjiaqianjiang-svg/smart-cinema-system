@@ -1,0 +1,2 @@
+mysql: [Warning] Using a password on the command line interface can be insecure.
+ERROR 3819 (HY000) at line 1: Check constraint 'ck_hall_bounds' is violated.

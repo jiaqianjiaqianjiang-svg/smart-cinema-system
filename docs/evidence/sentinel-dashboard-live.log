@@ -1,0 +1,27 @@
+INFO: Sentinel log output type is: file
+INFO: Sentinel log charset is: utf-8
+INFO: Sentinel log base directory is: <REDACTED_LOCAL_PATH>
+INFO: Sentinel log name use pid is: false
+INFO: Sentinel log level is: INFO
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::               (v2.5.12)
+
+2026-11-24 16:36:26.331  INFO 4116 --- [           main] c.a.c.s.dashboard.DashboardApplication   : Starting DashboardApplication using Java 17.0.20.1 on DEV-HOST with PID 4116 (<REDACTED_LOCAL_PATH> started by DEV_USER in <REDACTED_LOCAL_PATH>)
+2026-11-24 16:36:26.335  INFO 4116 --- [           main] c.a.c.s.dashboard.DashboardApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-11-24 16:36:28.196  INFO 4116 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8858 (http)
+2026-11-24 16:36:28.214  INFO 4116 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-24 16:36:28.236  INFO 4116 --- [           main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.60]
+2026-11-24 16:36:28.318  INFO 4116 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-11-24 16:36:28.318  INFO 4116 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1884 ms
+2026-11-24 16:36:28.496  INFO 4116 --- [           main] c.a.c.s.dashboard.config.WebConfig       : Sentinel servlet CommonFilter registered
+2026-11-24 16:36:29.564  INFO 4116 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8858 (http) with context path ''
+2026-11-24 16:36:29.575  INFO 4116 --- [           main] c.a.c.s.dashboard.DashboardApplication   : Started DashboardApplication in 3.884 seconds (JVM running for 7.487)
+2026-11-24 16:37:18.634  INFO 4116 --- [nio-8858-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-24 16:37:18.634  INFO 4116 --- [nio-8858-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-24 16:37:18.636  INFO 4116 --- [nio-8858-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms

@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "services": [
+    {
+      "Service": "consumer",
+      "State": "running",
+      "Health": "healthy"
+    },
+    {
+      "Service": "coordinator-a",
+      "State": "running",
+      "Health": "healthy"
+    },
+    {
+      "Service": "coordinator-b",
+      "State": "running",
+      "Health": "healthy"
+    },
+    {
+      "Service": "mysql",
+      "State": "running",
+      "Health": "healthy"
+    },
+    {
+      "Service": "nacos",
+      "State": "running",
+      "Health": "healthy"
+    },
+    {
+      "Service": "schedule",
+      "State": "running",
+      "Health": "healthy"
+    },
+    {
+      "Service": "sentinel-dashboard",
+      "State": "running",
+      "Health": "healthy"
+    },
+    {
+      "Service": "zookeeper",
+      "State": "running",
+      "Health": "healthy"
+    }
+  ],
+  "coordinators": {
+    "coordinator-a": {
+      "instanceId": "A",
+      "role": "FOLLOWER",
+      "lastSuccessfulRequestId": null
+    },
+    "coordinator-b": {
+      "instanceId": "B",
+      "role": "LEADER",
+      "lastSuccessfulRequestId": "reconcile-59861682"
+    }
+  },
+  "defaultInitializeHttp": 503,
+  "uninitializedCurrent": {
+    "id": 32,
+    "movieId": 20,
+    "cinemaId": 1,
+    "hallId": 23,
+    "startTime": "2027-01-02T10:00:00",
+    "endTime": "2027-01-02T12:00:00",
+    "price": 35.0,
+    "status": "SCHEDULED",
+    "createdAt": "2026-11-28T15:12:42.372",
+    "saleStatus": "CLOSED",
+    "version": 1,
+    "initializationMode": "NONE",
+    "initializedVersion": -1,
+    "saleCutoff": "2027-01-02T09:55:00",
+    "operationId": "2c165943-6eaa-4fbd-9e04-b6d2b3416c4f"
+  },
+  "formalCount": "0",
+  "originalSeatCountAndIdSum": "182\t16653",
+  "orderTestRegistration": {
+    "http": 200,
+    "body": {
+      "name": "DEFAULT_GROUP@@cinema-order-service",
+      "groupName": "DEFAULT_GROUP",
+      "clusters": "",
+      "cacheMillis": 10000,
+      "hosts": [],
+      "lastRefTime": 1795850488831,
+      "checksum": "",
+      "allIPs": false,
+      "reachProtectionThreshold": false,
+      "valid": true
+    },
+    "operationId": null
+  },
+  "migrationChecksumsMatch": true
+}

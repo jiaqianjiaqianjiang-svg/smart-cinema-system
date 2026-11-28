@@ -1,0 +1,35 @@
+{
+  "dashboardHealthy": true,
+  "rules": [
+    {
+      "resource": "ticket-entry",
+      "count": 10.0
+    },
+    {
+      "resource": "showtimes-query",
+      "count": 5.0
+    }
+  ],
+  "invalidId": {
+    "http": 400,
+    "body": {
+      "code": 400,
+      "message": "请求参数类型或必填参数不合法"
+    }
+  },
+  "duplicateHall": {
+    "body": {
+      "code": 409,
+      "message": "数据约束冲突，请检查名称是否重复及关联数据是否有效"
+    },
+    "http": 409
+  },
+  "consumerInstances": [
+    {
+      "serviceId": "cinema-schedule-service",
+      "host": "192.0.2.3",
+      "port": 8081,
+      "secure": false
+    }
+  ]
+}

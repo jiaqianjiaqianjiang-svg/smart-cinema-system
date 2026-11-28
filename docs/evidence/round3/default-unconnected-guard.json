@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "defaultAdapter": "unconnected",
+  "created": {
+    "id": 32,
+    "movieId": 20,
+    "cinemaId": 1,
+    "hallId": 23,
+    "startTime": "2027-01-02T10:00:00",
+    "endTime": "2027-01-02T12:00:00",
+    "price": 35.0,
+    "status": "SCHEDULED",
+    "createdAt": "2026-11-28T15:12:42.372",
+    "saleStatus": "NOT_OPEN",
+    "version": 0,
+    "initializationMode": "NONE",
+    "initializedVersion": -1,
+    "saleCutoff": "2027-01-02T09:55:00",
+    "operationId": null
+  },
+  "initialize": {
+    "http": 503,
+    "body": {
+      "code": 503,
+      "message": "订单适配器尚未接入"
+    },
+    "operationId": null
+  },
+  "current": {
+    "id": 32,
+    "movieId": 20,
+    "cinemaId": 1,
+    "hallId": 23,
+    "startTime": "2027-01-02T10:00:00",
+    "endTime": "2027-01-02T12:00:00",
+    "price": 35.0,
+    "status": "SCHEDULED",
+    "createdAt": "2026-11-28T15:12:42.372",
+    "saleStatus": "CLOSED",
+    "version": 1,
+    "initializationMode": "NONE",
+    "initializedVersion": -1,
+    "saleCutoff": "2027-01-02T09:55:00",
+    "operationId": "2c165943-6eaa-4fbd-9e04-b6d2b3416c4f"
+  },
+  "openRejected": {
+    "http": 409,
+    "body": {
+      "code": 409,
+      "message": "未完成有效座位初始化，不得开售"
+    },
+    "operationId": null
+  },
+  "formalInitializationCount": "0",
+  "originalSeatsCountAndIdSum": "182\t16653",
+  "coordinators": {
+    "coordinator-a": {
+      "instanceId": "A",
+      "role": "FOLLOWER",
+      "lastSuccessfulRequestId": null
+    },
+    "coordinator-b": {
+      "instanceId": "B",
+      "role": "LEADER",
+      "lastSuccessfulRequestId": "reconcile-59861664"
+    }
+  }
+}

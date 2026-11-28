@@ -1,0 +1,7 @@
+{
+  "phase": "dashboard",
+  "environment": "Docker Compose / shared MySQL 8.4 / loopback HTTP",
+  "started": "2026-11-28 13:23:12",
+  "status": "FAIL",
+  "error": "'NoneType' object is not iterable"
+}

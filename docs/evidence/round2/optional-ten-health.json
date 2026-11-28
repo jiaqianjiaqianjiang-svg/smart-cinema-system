@@ -1,0 +1,52 @@
+[
+  {
+    "Service": "consumer",
+    "State": "running",
+    "Health": "healthy"
+  },
+  {
+    "Service": "coordinator-a",
+    "State": "running",
+    "Health": "healthy"
+  },
+  {
+    "Service": "coordinator-b",
+    "State": "running",
+    "Health": "healthy"
+  },
+  {
+    "Service": "mock-orders",
+    "State": "running",
+    "Health": "healthy"
+  },
+  {
+    "Service": "mysql",
+    "State": "running",
+    "Health": "healthy"
+  },
+  {
+    "Service": "nacos",
+    "State": "running",
+    "Health": "healthy"
+  },
+  {
+    "Service": "schedule",
+    "State": "running",
+    "Health": "healthy"
+  },
+  {
+    "Service": "schedule-b",
+    "State": "running",
+    "Health": "healthy"
+  },
+  {
+    "Service": "sentinel-dashboard",
+    "State": "running",
+    "Health": "healthy"
+  },
+  {
+    "Service": "zookeeper",
+    "State": "running",
+    "Health": "healthy"
+  }
+]

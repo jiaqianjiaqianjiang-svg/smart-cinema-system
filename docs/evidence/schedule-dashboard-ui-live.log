@@ -1,0 +1,38 @@
+2026-11-26T10:37:51.469+08:00  INFO 47180 --- [cinema-schedule-service] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback12.LogbackNacosLoggingAdapterBuilder
+2026-11-26T10:37:51.482+08:00  INFO 47180 --- [cinema-schedule-service] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapterBuilder
+2026-11-26T10:37:51.485+08:00  INFO 47180 --- [cinema-schedule-service] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapter match ch.qos.logback.classic.Logger success.
+2026-11-26T10:37:51.493+08:00  INFO 47180 --- [cinema-schedule-service] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.log4j2.Log4j2NacosLoggingAdapterBuilder
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.9)
+
+2026-11-26T10:37:51.877+08:00  INFO 47180 --- [cinema-schedule-service] [           main] c.j.cinema.schedule.ScheduleApplication  : Starting ScheduleApplication using Java 17.0.20.1 with PID 47180 (<REDACTED_LOCAL_PATH> started by DEV_USER in <REDACTED_LOCAL_PATH>)
+2026-11-26T10:37:51.881+08:00  INFO 47180 --- [cinema-schedule-service] [           main] c.j.cinema.schedule.ScheduleApplication  : The following 1 profile is active: "demo"
+2026-11-26T10:37:54.517+08:00  INFO 47180 --- [cinema-schedule-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=5f8d85d9-b5a3-313c-b2f3-a477839fdcfa
+2026-11-26T10:37:55.583+08:00  INFO 47180 --- [cinema-schedule-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-11-26T10:37:55.603+08:00  INFO 47180 --- [cinema-schedule-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-26T10:37:55.603+08:00  INFO 47180 --- [cinema-schedule-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.28]
+2026-11-26T10:37:55.654+08:00  INFO 47180 --- [cinema-schedule-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-11-26T10:37:55.656+08:00  INFO 47180 --- [cinema-schedule-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3680 ms
+2026-11-26T10:37:56.006+08:00  INFO 47180 --- [cinema-schedule-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-26T10:37:56.299+08:00  INFO 47180 --- [cinema-schedule-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:cinema-demo user=SA
+2026-11-26T10:37:56.303+08:00  INFO 47180 --- [cinema-schedule-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+INFO: Sentinel log output type is: file
+INFO: Sentinel log charset is: utf-8
+INFO: Sentinel log base directory is: <REDACTED_LOCAL_PATH>
+INFO: Sentinel log name use pid is: false
+INFO: Sentinel log level is: INFO
+2026-11-26T10:37:56.815+08:00  INFO 47180 --- [cinema-schedule-service] [           main] c.a.c.sentinel.SentinelWebMvcConfigurer  : [Sentinel Starter] register SentinelWebInterceptor with urlPatterns: [/**].
+2026-11-26T10:37:57.792+08:00  INFO 47180 --- [cinema-schedule-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+2026-11-26T10:37:57.906+08:00  INFO 47180 --- [cinema-schedule-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path ''
+2026-11-26T10:37:58.045+08:00  INFO 47180 --- [cinema-schedule-service] [           main] c.j.cinema.schedule.ScheduleApplication  : Started ScheduleApplication in 7.45 seconds (process running for 8.197)
+2026-11-26T10:38:10.672+08:00  INFO 47180 --- [cinema-schedule-service] [nio-8081-exec-7] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-26T10:38:10.672+08:00  INFO 47180 --- [cinema-schedule-service] [nio-8081-exec-7] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-26T10:38:10.673+08:00  INFO 47180 --- [cinema-schedule-service] [nio-8081-exec-7] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-11-26T10:38:10.756+08:00  INFO 47180 --- [cinema-schedule-service] [nio-8081-exec-7] c.a.c.s.e.SentinelHealthIndicator        : Find sentinel dashboard server list: [Endpoint{protocol=HTTP, host='localhost, port=8858}]
+2026-11-26T10:38:10.766+08:00  WARN 47180 --- [cinema-schedule-service] [nio-8081-exec-7] c.a.c.s.e.SentinelHealthIndicator        : Sentinel dashboard heartbeat message can't be sent to the dashboard servers [Endpoint{protocol=HTTP, host='localhost, port=8858}] one of them can't be connected

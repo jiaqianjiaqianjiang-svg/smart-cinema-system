@@ -1,0 +1,171 @@
+consumer-1  | 2026-11-27T07:08:06.050Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback12.LogbackNacosLoggingAdapterBuilder
+consumer-1  | 2026-11-27T07:08:06.069Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapterBuilder
+nacos-1     | + export 'CUSTOM_SEARCH_NAMES=application'
+consumer-1  | 2026-11-27T07:08:06.070Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapter match ch.qos.logback.classic.Logger success.
+nacos-1     | + export 'CUSTOM_SEARCH_LOCATIONS=file:/home/nacos/conf/'
+consumer-1  | 2026-11-27T07:08:06.078Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.log4j2.Log4j2NacosLoggingAdapterBuilder
+nacos-1     | + export 'MEMBER_LIST='
+consumer-1  | 
+schedule-1  | 2026-11-27T07:08:06.275Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback12.LogbackNacosLoggingAdapterBuilder
+nacos-1     | + PLUGINS_DIR=/home/nacos/plugins/peer-finder
+schedule-1  | 2026-11-27T07:08:06.282Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapterBuilder
+nacos-1     | + JAVA_OPT=' -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection -XX:CMSInitiatingOccupancyFraction=70 -XX:+CMSParallelRemarkEnabled -XX:SoftRefLRUPolicyMSPerMB=0 -XX:+CMSClassUnloadingEnabled -XX:SurvivorRatio=8 '
+consumer-1  |   .   ____          _            __ _ _
+schedule-1  | 2026-11-27T07:08:06.283Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapter match ch.qos.logback.classic.Logger success.
+nacos-1     | + '[[' standalone '==' standalone ]]
+schedule-1  | 2026-11-27T07:08:06.290Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.log4j2.Log4j2NacosLoggingAdapterBuilder
+schedule-1  | 
+nacos-1     | + JAVA_OPT=' -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection -XX:CMSInitiatingOccupancyFraction=70 -XX:+CMSParallelRemarkEnabled -XX:SoftRefLRUPolicyMSPerMB=0 -XX:+CMSClassUnloadingEnabled -XX:SurvivorRatio=8  -Xms256m -Xmx512m -Xmn512m'
+consumer-1  |  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+nacos-1     | + JAVA_OPT=' -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection -XX:CMSInitiatingOccupancyFraction=70 -XX:+CMSParallelRemarkEnabled -XX:SoftRefLRUPolicyMSPerMB=0 -XX:+CMSClassUnloadingEnabled -XX:SurvivorRatio=8  -Xms256m -Xmx512m -Xmn512m -Dnacos.standalone=true'
+nacos-1     | + '[[' all '==' config ]]
+consumer-1  | ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+schedule-1  |   .   ____          _            __ _ _
+consumer-1  |  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+nacos-1     | + '[[' all '==' naming ]]
+consumer-1  |   '  |____| .__|_| |_|_| |_\__, | / / / /
+nacos-1     | + '[[' '!' -z  ]]
+schedule-1  |  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+consumer-1  |  =========|_|==============|___/=/_/_/_/
+consumer-1  |  :: Spring Boot ::                (v3.2.9)
+nacos-1     | + '[[' '!' -z  ]]
+consumer-1  | 
+nacos-1     | + '[[' '!' -z  ]]
+nacos-1     | + '[[' '!' -z  ]]
+schedule-1  | ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+consumer-1  | 2026-11-27T07:08:06.258Z  INFO 1 --- [cinema-consumer-demo] [           main] c.j.cinema.consumer.ConsumerApplication  : Starting ConsumerApplication using Java 17.0.20.1 with PID 1 (/app/app.jar started by root in /app)
+schedule-1  |  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+consumer-1  | 2026-11-27T07:08:06.259Z  INFO 1 --- [cinema-consumer-demo] [           main] c.j.cinema.consumer.ConsumerApplication  : No active profile set, falling back to 1 default profile: "default"
+nacos-1     | + '[[' '!' -z false ]]
+nacos-1     | + JAVA_OPT=' -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection -XX:CMSInitiatingOccupancyFraction=70 -XX:+CMSParallelRemarkEnabled -XX:SoftRefLRUPolicyMSPerMB=0 -XX:+CMSClassUnloadingEnabled -XX:SurvivorRatio=8  -Xms256m -Xmx512m -Xmn512m -Dnacos.standalone=true -Dnacos.core.auth.enabled=false'
+schedule-1  |   '  |____| .__|_| |_|_| |_\__, | / / / /
+nacos-1     | + '[[' hostname '==' hostname ]]
+consumer-1  | 2026-11-27T07:08:07.138Z  INFO 1 --- [cinema-consumer-demo] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=0b631a6d-97ed-30ed-b3ce-ffaf1185584e
+nacos-1     | + JAVA_OPT=' -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection -XX:CMSInitiatingOccupancyFraction=70 -XX:+CMSParallelRemarkEnabled -XX:SoftRefLRUPolicyMSPerMB=0 -XX:+CMSClassUnloadingEnabled -XX:SurvivorRatio=8  -Xms256m -Xmx512m -Xmn512m -Dnacos.standalone=true -Dnacos.core.auth.enabled=false -Dnacos.preferHostnameOverIp=true'
+nacos-1     | + JAVA_OPT=' -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection -XX:CMSInitiatingOccupancyFraction=70 -XX:+CMSParallelRemarkEnabled -XX:SoftRefLRUPolicyMSPerMB=0 -XX:+CMSClassUnloadingEnabled -XX:SurvivorRatio=8  -Xms256m -Xmx512m -Xmn512m -Dnacos.standalone=true -Dnacos.core.auth.enabled=false -Dnacos.preferHostnameOverIp=true -Dnacos.member.list='
+nacos-1     | + /usr/lib/jvm/java-1.8-openjdk/bin/java -version
+consumer-1  | 2026-11-27T07:08:07.182Z  WARN 1 --- [cinema-consumer-demo] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+consumer-1  | 2026-11-27T07:08:07.184Z  WARN 1 --- [cinema-consumer-demo] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+consumer-1  | 2026-11-27T07:08:07.383Z  INFO 1 --- [cinema-consumer-demo] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8082 (http)
+schedule-1  |  =========|_|==============|___/=/_/_/_/
+consumer-1  | 2026-11-27T07:08:07.392Z  INFO 1 --- [cinema-consumer-demo] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+consumer-1  | 2026-11-27T07:08:07.393Z  INFO 1 --- [cinema-consumer-demo] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.28]
+schedule-1  |  :: Spring Boot ::                (v3.2.9)
+consumer-1  | 2026-11-27T07:08:07.420Z  INFO 1 --- [cinema-consumer-demo] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+consumer-1  | 2026-11-27T07:08:07.421Z  INFO 1 --- [cinema-consumer-demo] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1115 ms
+schedule-1  | 
+consumer-1  | 2026-11-27T07:08:08.140Z  INFO 1 --- [cinema-consumer-demo] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+schedule-1  | 2026-11-27T07:08:06.481Z  INFO 1 --- [cinema-schedule-service] [           main] c.j.cinema.schedule.ScheduleApplication  : Starting ScheduleApplication using Java 17.0.20.1 with PID 1 (/app/app.jar started by root in /app)
+schedule-1  | 2026-11-27T07:08:06.482Z  INFO 1 --- [cinema-schedule-service] [           main] c.j.cinema.schedule.ScheduleApplication  : No active profile set, falling back to 1 default profile: "default"
+schedule-1  | 2026-11-27T07:08:07.598Z  INFO 1 --- [cinema-schedule-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=9076db2c-2046-3dd2-8830-e4955e1cd844
+schedule-1  | 2026-11-27T07:08:08.182Z  INFO 1 --- [cinema-schedule-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+schedule-1  | 2026-11-27T07:08:08.191Z  INFO 1 --- [cinema-schedule-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+nacos-1     | + sed -E -n 's/.* version "([0-9]*).*$/\1/p'
+schedule-1  | 2026-11-27T07:08:08.191Z  INFO 1 --- [cinema-schedule-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.28]
+consumer-1  | 2026-11-27T07:08:08.241Z  INFO 1 --- [cinema-consumer-demo] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8082 (http) with context path ''
+schedule-1  | 2026-11-27T07:08:08.221Z  INFO 1 --- [cinema-schedule-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+consumer-1  | 2026-11-27T07:08:08.275Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.n.p.a.s.c.ClientAuthPluginManager    : [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.impl.NacosClientAuthServiceImpl success.
+schedule-1  | 2026-11-27T07:08:08.222Z  INFO 1 --- [cinema-schedule-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1699 ms
+consumer-1  | 2026-11-27T07:08:08.275Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.n.p.a.s.c.ClientAuthPluginManager    : [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.ram.RamClientAuthServiceImpl success.
+schedule-1  | INFO: Sentinel log output type is: file
+schedule-1  | INFO: Sentinel log charset is: utf-8
+nacos-1     | + JAVA_MAJOR_VERSION=1
+nacos-1     | + '[[' 1 -ge 9 ]]
+nacos-1     | + JAVA_OPT_EXT_FIX='-Djava.ext.dirs=/usr/lib/jvm/java-1.8-openjdk/jre/lib/ext:/usr/lib/jvm/java-1.8-openjdk/lib/ext'
+consumer-1  | 2026-11-27T07:08:08.868Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.n.c.a.AbstractAbilityControlManager  : Ready to get current node abilities...
+nacos-1     | + JAVA_OPT=' -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection -XX:CMSInitiatingOccupancyFraction=70 -XX:+CMSParallelRemarkEnabled -XX:SoftRefLRUPolicyMSPerMB=0 -XX:+CMSClassUnloadingEnabled -XX:SurvivorRatio=8  -Xms256m -Xmx512m -Xmn512m -Dnacos.standalone=true -Dnacos.core.auth.enabled=false -Dnacos.preferHostnameOverIp=true -Dnacos.member.list= -Xloggc:/home/nacos/logs/nacos_gc.log -verbose:gc -XX:+PrintGCDetails -XX:+PrintGCDateStamps -XX:+PrintGCTimeStamps -XX:+UseGCLogFileRotation -XX:NumberOfGCLogFiles=10 -XX:GCLogFileSize=100M'
+schedule-1  | INFO: Sentinel log base directory is: /root/logs/csp/
+consumer-1  | 2026-11-27T07:08:08.870Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.n.c.a.AbstractAbilityControlManager  : Ready to initialize current node abilities, support modes: [SDK_CLIENT]
+nacos-1     | + JAVA_OPT=' -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection -XX:CMSInitiatingOccupancyFraction=70 -XX:+CMSParallelRemarkEnabled -XX:SoftRefLRUPolicyMSPerMB=0 -XX:+CMSClassUnloadingEnabled -XX:SurvivorRatio=8  -Xms256m -Xmx512m -Xmn512m -Dnacos.standalone=true -Dnacos.core.auth.enabled=false -Dnacos.preferHostnameOverIp=true -Dnacos.member.list= -Xloggc:/home/nacos/logs/nacos_gc.log -verbose:gc -XX:+PrintGCDetails -XX:+PrintGCDateStamps -XX:+PrintGCTimeStamps -XX:+UseGCLogFileRotation -XX:NumberOfGCLogFiles=10 -XX:GCLogFileSize=100M -Dloader.path=/home/nacos/plugins,/home/nacos/plugins/health,/home/nacos/plugins/cmdb,/home/nacos/plugins/selector'
+nacos-1     | + JAVA_OPT=' -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection -XX:CMSInitiatingOccupancyFraction=70 -XX:+CMSParallelRemarkEnabled -XX:SoftRefLRUPolicyMSPerMB=0 -XX:+CMSClassUnloadingEnabled -XX:SurvivorRatio=8  -Xms256m -Xmx512m -Xmn512m -Dnacos.standalone=true -Dnacos.core.auth.enabled=false -Dnacos.preferHostnameOverIp=true -Dnacos.member.list= -Xloggc:/home/nacos/logs/nacos_gc.log -verbose:gc -XX:+PrintGCDetails -XX:+PrintGCDateStamps -XX:+PrintGCTimeStamps -XX:+UseGCLogFileRotation -XX:NumberOfGCLogFiles=10 -XX:GCLogFileSize=100M -Dloader.path=/home/nacos/plugins,/home/nacos/plugins/health,/home/nacos/plugins/cmdb,/home/nacos/plugins/selector -Dnacos.home=/home/nacos'
+nacos-1     | + JAVA_OPT=' -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection -XX:CMSInitiatingOccupancyFraction=70 -XX:+CMSParallelRemarkEnabled -XX:SoftRefLRUPolicyMSPerMB=0 -XX:+CMSClassUnloadingEnabled -XX:SurvivorRatio=8  -Xms256m -Xmx512m -Xmn512m -Dnacos.standalone=true -Dnacos.core.auth.enabled=false -Dnacos.preferHostnameOverIp=true -Dnacos.member.list= -Xloggc:/home/nacos/logs/nacos_gc.log -verbose:gc -XX:+PrintGCDetails -XX:+PrintGCDateStamps -XX:+PrintGCTimeStamps -XX:+UseGCLogFileRotation -XX:NumberOfGCLogFiles=10 -XX:GCLogFileSize=100M -Dloader.path=/home/nacos/plugins,/home/nacos/plugins/health,/home/nacos/plugins/cmdb,/home/nacos/plugins/selector -Dnacos.home=/home/nacos -jar /home/nacos/target/nacos-server.jar'
+schedule-1  | INFO: Sentinel log name use pid is: false
+nacos-1     | + JAVA_OPT=' -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection -XX:CMSInitiatingOccupancyFraction=70 -XX:+CMSParallelRemarkEnabled -XX:SoftRefLRUPolicyMSPerMB=0 -XX:+CMSClassUnloadingEnabled -XX:SurvivorRatio=8  -Xms256m -Xmx512m -Xmn512m -Dnacos.standalone=true -Dnacos.core.auth.enabled=false -Dnacos.preferHostnameOverIp=true -Dnacos.member.list= -Xloggc:/home/nacos/logs/nacos_gc.log -verbose:gc -XX:+PrintGCDetails -XX:+PrintGCDateStamps -XX:+PrintGCTimeStamps -XX:+UseGCLogFileRotation -XX:NumberOfGCLogFiles=10 -XX:GCLogFileSize=100M -Dloader.path=/home/nacos/plugins,/home/nacos/plugins/health,/home/nacos/plugins/cmdb,/home/nacos/plugins/selector -Dnacos.home=/home/nacos -jar /home/nacos/target/nacos-server.jar '
+schedule-1  | INFO: Sentinel log level is: INFO
+nacos-1     | + JAVA_OPT=' -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection -XX:CMSInitiatingOccupancyFraction=70 -XX:+CMSParallelRemarkEnabled -XX:SoftRefLRUPolicyMSPerMB=0 -XX:+CMSClassUnloadingEnabled -XX:SurvivorRatio=8  -Xms256m -Xmx512m -Xmn512m -Dnacos.standalone=true -Dnacos.core.auth.enabled=false -Dnacos.preferHostnameOverIp=true -Dnacos.member.list= -Xloggc:/home/nacos/logs/nacos_gc.log -verbose:gc -XX:+PrintGCDetails -XX:+PrintGCDateStamps -XX:+PrintGCTimeStamps -XX:+UseGCLogFileRotation -XX:NumberOfGCLogFiles=10 -XX:GCLogFileSize=100M -Dloader.path=/home/nacos/plugins,/home/nacos/plugins/health,/home/nacos/plugins/cmdb,/home/nacos/plugins/selector -Dnacos.home=/home/nacos -jar /home/nacos/target/nacos-server.jar  --spring.config.additional-location=file:/home/nacos/conf/'
+nacos-1     | + JAVA_OPT=' -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection -XX:CMSInitiatingOccupancyFraction=70 -XX:+CMSParallelRemarkEnabled -XX:SoftRefLRUPolicyMSPerMB=0 -XX:+CMSClassUnloadingEnabled -XX:SurvivorRatio=8  -Xms256m -Xmx512m -Xmn512m -Dnacos.standalone=true -Dnacos.core.auth.enabled=false -Dnacos.preferHostnameOverIp=true -Dnacos.member.list= -Xloggc:/home/nacos/logs/nacos_gc.log -verbose:gc -XX:+PrintGCDetails -XX:+PrintGCDateStamps -XX:+PrintGCTimeStamps -XX:+UseGCLogFileRotation -XX:NumberOfGCLogFiles=10 -XX:GCLogFileSize=100M -Dloader.path=/home/nacos/plugins,/home/nacos/plugins/health,/home/nacos/plugins/cmdb,/home/nacos/plugins/selector -Dnacos.home=/home/nacos -jar /home/nacos/target/nacos-server.jar  --spring.config.additional-location=file:/home/nacos/conf/ --spring.config.name=application'
+nacos-1     | + JAVA_OPT=' -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection -XX:CMSInitiatingOccupancyFraction=70 -XX:+CMSParallelRemarkEnabled -XX:SoftRefLRUPolicyMSPerMB=0 -XX:+CMSClassUnloadingEnabled -XX:SurvivorRatio=8  -Xms256m -Xmx512m -Xmn512m -Dnacos.standalone=true -Dnacos.core.auth.enabled=false -Dnacos.preferHostnameOverIp=true -Dnacos.member.list= -Xloggc:/home/nacos/logs/nacos_gc.log -verbose:gc -XX:+PrintGCDetails -XX:+PrintGCDateStamps -XX:+PrintGCTimeStamps -XX:+UseGCLogFileRotation -XX:NumberOfGCLogFiles=10 -XX:GCLogFileSize=100M -Dloader.path=/home/nacos/plugins,/home/nacos/plugins/health,/home/nacos/plugins/cmdb,/home/nacos/plugins/selector -Dnacos.home=/home/nacos -jar /home/nacos/target/nacos-server.jar  --spring.config.additional-location=file:/home/nacos/conf/ --spring.config.name=application --logging.config=/home/nacos/conf/nacos-logback.xml'
+schedule-1  | 2026-11-27T07:08:08.812Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.c.sentinel.SentinelWebMvcConfigurer  : [Sentinel Starter] register SentinelWebInterceptor with urlPatterns: [/**].
+nacos-1     | + JAVA_OPT=' -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection -XX:CMSInitiatingOccupancyFraction=70 -XX:+CMSParallelRemarkEnabled -XX:SoftRefLRUPolicyMSPerMB=0 -XX:+CMSClassUnloadingEnabled -XX:SurvivorRatio=8  -Xms256m -Xmx512m -Xmn512m -Dnacos.standalone=true -Dnacos.core.auth.enabled=false -Dnacos.preferHostnameOverIp=true -Dnacos.member.list= -Xloggc:/home/nacos/logs/nacos_gc.log -verbose:gc -XX:+PrintGCDetails -XX:+PrintGCDateStamps -XX:+PrintGCTimeStamps -XX:+UseGCLogFileRotation -XX:NumberOfGCLogFiles=10 -XX:GCLogFileSize=100M -Dloader.path=/home/nacos/plugins,/home/nacos/plugins/health,/home/nacos/plugins/cmdb,/home/nacos/plugins/selector -Dnacos.home=/home/nacos -jar /home/nacos/target/nacos-server.jar  --spring.config.additional-location=file:/home/nacos/conf/ --spring.config.name=application --logging.config=/home/nacos/conf/nacos-logback.xml --server.max-http-header-size=524288'
+schedule-1  | 2026-11-27T07:08:09.595Z  INFO 1 --- [cinema-schedule-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+schedule-1  | 2026-11-27T07:08:09.651Z  INFO 1 --- [cinema-schedule-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path ''
+schedule-1  | 2026-11-27T07:08:09.686Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.n.p.a.s.c.ClientAuthPluginManager    : [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.impl.NacosClientAuthServiceImpl success.
+schedule-1  | 2026-11-27T07:08:09.686Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.n.p.a.s.c.ClientAuthPluginManager    : [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.ram.RamClientAuthServiceImpl success.
+schedule-1  | 2026-11-27T07:08:10.289Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.n.c.a.AbstractAbilityControlManager  : Ready to get current node abilities...
+schedule-1  | 2026-11-27T07:08:10.290Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.n.c.a.AbstractAbilityControlManager  : Ready to initialize current node abilities, support modes: [SDK_CLIENT]
+schedule-1  | 2026-11-27T07:08:10.291Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.n.c.a.AbstractAbilityControlManager  : Initialize current abilities finish...
+schedule-1  | 2026-11-27T07:08:10.291Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.n.c.a.d.NacosAbilityManagerHolder    : [AbilityControlManager] Successfully initialize AbilityControlManager
+schedule-1  | 2026-11-27T07:08:10.333Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP cinema-schedule-service 192.0.2.3:8081 register finished
+consumer-1  | 2026-11-27T07:08:08.871Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.n.c.a.AbstractAbilityControlManager  : Initialize current abilities finish...
+consumer-1  | 2026-11-27T07:08:08.872Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.n.c.a.d.NacosAbilityManagerHolder    : [AbilityControlManager] Successfully initialize AbilityControlManager
+schedule-1  | 2026-11-27T07:08:10.353Z  INFO 1 --- [cinema-schedule-service] [           main] c.j.cinema.schedule.ScheduleApplication  : Started ScheduleApplication in 4.478 seconds (process running for 5.034)
+consumer-1  | 2026-11-27T07:08:09.033Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP cinema-consumer-demo 192.0.2.4:8082 register finished
+consumer-1  | 2026-11-27T07:08:09.058Z  INFO 1 --- [cinema-consumer-demo] [           main] c.j.cinema.consumer.ConsumerApplication  : Started ConsumerApplication in 3.402 seconds (process running for 3.91)
+schedule-1  | 2026-11-27T07:08:35.396Z  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+consumer-1  | 2026-11-27T07:08:35.828Z  INFO 1 --- [cinema-consumer-demo] [nio-8082-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+consumer-1  | 2026-11-27T07:08:35.828Z  INFO 1 --- [cinema-consumer-demo] [nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+consumer-1  | 2026-11-27T07:08:35.829Z  INFO 1 --- [cinema-consumer-demo] [nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+nacos-1     | + echo 'Nacos is starting, you can docker logs your container'
+schedule-1  | 2026-11-27T07:08:35.396Z  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+schedule-1  | 2026-11-27T07:08:35.397Z  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+schedule-1  | 2026-11-27T07:08:35.476Z  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-2] c.a.c.s.e.SentinelHealthIndicator        : Find sentinel dashboard server list: [Endpoint{protocol=HTTP, host='sentinel-dashboard, port=8858}]
+schedule-1  | 2026-11-27T07:08:35.480Z  WARN 1 --- [cinema-schedule-service] [nio-8081-exec-2] c.a.c.s.e.SentinelHealthIndicator        : Sentinel dashboard heartbeat message can't be sent to the dashboard servers [Endpoint{protocol=HTTP, host='sentinel-dashboard, port=8858}] one of them can't be connected
+nacos-1     | + exec /usr/lib/jvm/java-1.8-openjdk/bin/java -XX:+UseConcMarkSweepGC -XX:+UseCMSCompactAtFullCollection '-XX:CMSInitiatingOccupancyFraction=70' -XX:+CMSParallelRemarkEnabled '-XX:SoftRefLRUPolicyMSPerMB=0' -XX:+CMSClassUnloadingEnabled '-XX:SurvivorRatio=8' -Xms256m -Xmx512m -Xmn512m '-Dnacos.standalone=true' '-Dnacos.core.auth.enabled=false' '-Dnacos.preferHostnameOverIp=true' '-Dnacos.member.list=' -Xloggc:/home/nacos/logs/nacos_gc.log -verbose:gc -XX:+PrintGCDetails -XX:+PrintGCDateStamps -XX:+PrintGCTimeStamps -XX:+UseGCLogFileRotation '-XX:NumberOfGCLogFiles=10' '-XX:GCLogFileSize=100M' '-Dloader.path=/home/nacos/plugins,/home/nacos/plugins/health,/home/nacos/plugins/cmdb,/home/nacos/plugins/selector' '-Dnacos.home=/home/nacos' -jar /home/nacos/target/nacos-server.jar '--spring.config.additional-location=file:/home/nacos/conf/' '--spring.config.name=application' '--logging.config=/home/nacos/conf/nacos-logback.xml' '--server.max-http-header-size=524288'
+schedule-1  | 2026-11-27T07:08:35.484Z  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-2] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+nacos-1     | Nacos is starting, you can docker logs your container
+nacos-1     | OpenJDK 64-Bit Server VM warning: UseCMSCompactAtFullCollection is deprecated and will likely be removed in a future release.
+schedule-1  | 2026-11-27T07:08:35.705Z  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-2] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@468493b3
+schedule-1  | 2026-11-27T07:08:35.707Z  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-2] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+nacos-1     | OpenJDK 64-Bit Server VM warning: MaxNewSize (524288k) is equal to or greater than the entire heap (524288k).  A new max generation size of 524224k will be used.
+nacos-1     | 
+nacos-1     |          ,--.
+nacos-1     |        ,--.'|
+nacos-1     |    ,--,:  : |                                           Nacos 2.4.3
+nacos-1     | ,`--.'`|  ' :                       ,---.               Running in stand alone mode, All function modules
+nacos-1     | |   :  :  | |                      '   ,'\   .--.--.    Port: 8848
+nacos-1     | :   |   \ | :  ,--.--.     ,---.  /   /   | /  /    '   Pid: 1
+nacos-1     | |   : '  '; | /       \   /     \.   ; ,. :|  :  /`./   Console: http://f424f3cf6ba7:8848/nacos/index.html
+nacos-1     | '   ' ;.    ;.--.  .-. | /    / ''   | |: :|  :  ;_
+nacos-1     | |   | | \   | \__\/: . ..    ' / '   | .; : \  \    `.      https://nacos.io
+nacos-1     | '   : |  ; .' ," .--.; |'   ; :__|   :    |  `----.   \
+nacos-1     | |   | '`--'  /  /  ,.  |'   | '.'|\   \  /  /  /`--'  /
+nacos-1     | '   : |     ;  :   .'   \   :    : `----'  '--'.     /
+nacos-1     | ;   |.'     |  ,     .-./\   \  /            `--'---'
+nacos-1     | '---'        `--`---'     `----'
+nacos-1     | 
+nacos-1     | 2026-11-27 15:07:56,271 INFO Tomcat initialized with port(s): 8848 (http)
+nacos-1     | 
+nacos-1     | 2026-11-27 15:07:56,372 INFO Root WebApplicationContext: initialization completed in 4312 ms
+nacos-1     | 
+nacos-1     | 2026-11-27 15:08:01,069 INFO Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@5d96bdf8, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@6f76c2cc, org.springframework.security.web.context.SecurityContextPersistenceFilter@70972170, org.springframework.security.web.header.HeaderWriterFilter@5634d0f4, org.springframework.security.web.csrf.CsrfFilter@378cfecf, org.springframework.security.web.authentication.logout.LogoutFilter@cda6019, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@4e1a46fb, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@20ab3e3a, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@306f6f1d, org.springframework.security.web.session.SessionManagementFilter@3d4e405e, org.springframework.security.web.access.ExceptionTranslationFilter@642f9a77]
+nacos-1     | 
+nacos-1     | 2026-11-27 15:08:01,349 INFO Adding welcome page: class path resource [static/index.html]
+nacos-1     | 
+nacos-1     | 2026-11-27 15:08:01,995 INFO Exposing 1 endpoint(s) beneath base path '/actuator'
+nacos-1     | 
+nacos-1     | 2026-11-27 15:08:02,016 WARN You are asking Spring Security to ignore Ant [pattern='/**']. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+nacos-1     | 
+nacos-1     | 2026-11-27 15:08:02,017 INFO Will not secure Ant [pattern='/**']
+nacos-1     | 
+nacos-1     | 2026-11-27 15:08:02,017 WARN You are asking Spring Security to ignore Mvc [pattern='/prometheus']. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+nacos-1     | 
+nacos-1     | 2026-11-27 15:08:02,017 INFO Will not secure Mvc [pattern='/prometheus']
+nacos-1     | 
+nacos-1     | 2026-11-27 15:08:02,017 WARN You are asking Spring Security to ignore Mvc [pattern='/prometheus/namespaceId/{namespaceId}']. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+nacos-1     | 
+nacos-1     | 2026-11-27 15:08:02,017 INFO Will not secure Mvc [pattern='/prometheus/namespaceId/{namespaceId}']
+nacos-1     | 
+nacos-1     | 2026-11-27 15:08:02,018 WARN You are asking Spring Security to ignore Mvc [pattern='/prometheus/namespaceId/{namespaceId}/service/{service}']. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+nacos-1     | 
+nacos-1     | 2026-11-27 15:08:02,018 INFO Will not secure Mvc [pattern='/prometheus/namespaceId/{namespaceId}/service/{service}']
+nacos-1     | 
+nacos-1     | 2026-11-27 15:08:02,087 INFO Tomcat started on port(s): 8848 (http) with context path '/nacos'
+nacos-1     | 
+nacos-1     | 2026-11-27 15:08:02,102 INFO No TaskScheduler/ScheduledExecutorService bean found for scheduled processing
+nacos-1     | 
+nacos-1     | 2026-11-27 15:08:02,127 INFO Nacos started successfully in stand alone mode. use embedded storage
+nacos-1     | 
+nacos-1     | 2026-11-27 15:08:04,638 INFO Initializing Servlet 'dispatcherServlet'
+nacos-1     | 
+nacos-1     | 2026-11-27 15:08:04,640 INFO Completed initialization in 2 ms
+nacos-1     | 

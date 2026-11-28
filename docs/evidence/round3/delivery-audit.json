@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "tests": [
+    {
+      "suite": "cn.jjq.cinema.consumer.CallCircuitTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "suite": "cn.jjq.cinema.consumer.ConsumerFailureTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "suite": "cn.jjq.cinema.coordinator.CancellationCompensatorTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "suite": "cn.jjq.cinema.coordinator.CoordinatorReadinessTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "suite": "cn.jjq.cinema.coordinator.LeaderCoordinatorTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "suite": "cn.jjq.cinema.coordinator.Round2CoordinatorTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "suite": "cn.jjq.cinema.coordinator.Round3MockTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "suite": "cn.jjq.cinema.schedule.Round3BusinessTest",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "suite": "cn.jjq.cinema.schedule.ScheduleServiceTest",
+      "tests": 15,
+      "failures": 0,
+      "errors": 0
+    }
+  ],
+  "testTotal": 36,
+  "credentials": "no private .env password/token values found in source/docs/evidence",
+  "links": "PASS",
+  "originalEvidencePreserved": true,
+  "envPreserved": true,
+  "mockSeatIdsMatchPhysicalSeatIds": true
+}

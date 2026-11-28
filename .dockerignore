@@ -1,0 +1,13 @@
+.env
+.git
+.scratch
+docs/
+scripts/
+database/
+**/src/
+**/target/classes/
+**/target/test-classes/
+**/target/surefire-reports/
+**/target/maven-archiver/
+**/target/maven-status/
+**/*.log

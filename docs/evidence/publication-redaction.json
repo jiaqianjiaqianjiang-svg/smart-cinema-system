@@ -1,0 +1,293 @@
+{
+  "origin": "verified third-round personal baseline; publication authorized by project owner",
+  "policy": "paths/usernames/emails/session identifiers/private network addresses redacted; loopback and dependency versions retained; test outcomes not changed",
+  "redactedFiles": [
+    {
+      "path": "docs/database-migration.md",
+      "sourceSha256": "ca73198cb2387d36ef731ebf2f5d67aedd77f70161b93a47e159954060303c08",
+      "publishedSha256": "0b3862041cc35ecdef38e54a623a8c63d298022c0d689771b72ee5648c21c645"
+    },
+    {
+      "path": "docs/evidence/app-compose-live.log",
+      "sourceSha256": "ff0c8e491dd35737805141d44438965f1c451beeb747051038d3b6e91c990b8c",
+      "publishedSha256": "2d7041d096ee530311b4f58fb32f277094d61d7c375e340e8fd8fa53e6af4f1b"
+    },
+    {
+      "path": "docs/evidence/check-mysql-script-h2-live.log",
+      "sourceSha256": "afb569ba13247ceedbd4d32f5f42644c8f70a7bd4e4b11bffe4f5d2bfb191bc2",
+      "publishedSha256": "5d3ac1b842e0c66f2158a1d4b73acd5086e7ded3b29151964f5a9cba45f0c2cb"
+    },
+    {
+      "path": "docs/evidence/compose-cold-start.log",
+      "sourceSha256": "b20d0108edd135625f175f35907af73f5e733b4d12dd6d9df9f5d3c75baa7171",
+      "publishedSha256": "a62301f5792db872ee5b07811a5ab5bfe1a49f04d354ba1fd0d196bee85594ab"
+    },
+    {
+      "path": "docs/evidence/coordinator-a-live.log",
+      "sourceSha256": "f11eccf454b128dfbefc7a8f1e648f3e0e7b4aab5cc00fd2e2265935f1635ba9",
+      "publishedSha256": "b3cab9b3c3b504e9a16714f78a304aa94d175f948b9dbf81f155d2bd6e86a7e5"
+    },
+    {
+      "path": "docs/evidence/coordinator-a-return-live.log",
+      "sourceSha256": "970c8dc757bb08942b0e22d9094971d6d2b7237d553f1067e0ce5cd7c572317c",
+      "publishedSha256": "d94d04885a4bb69192dace91879b84909dd542664c4fd3eeb04c94dd3584bd99"
+    },
+    {
+      "path": "docs/evidence/coordinator-b-live.log",
+      "sourceSha256": "33c403d3d6b073262c59eb4e10e6caa1f5ca73c1267ea0de90b6489bf1bb18c6",
+      "publishedSha256": "46ce2b37b1bbc2c2a59123be717eb435332e03bdd6533d4b54b17d9e2afddc10"
+    },
+    {
+      "path": "docs/evidence/coordinator-compose-live.log",
+      "sourceSha256": "36eb2dc11dbf1d4914756abb4de50ebea5646bf48521d2687d1d627ab0b9f7d1",
+      "publishedSha256": "25abb80c4911573ff1a3197092a919d53f2b9f15db04becf136bc4ef4e4403dc"
+    },
+    {
+      "path": "docs/evidence/mysql-8.4-local-live.log",
+      "sourceSha256": "b9081f0bf6f2e15c33ba787fb207affe6a4e6052c966e618cde95508e2bc9a0a",
+      "publishedSha256": "f257667a29a4f6cbd0c9039336970dc80e92a1c06424079a089585f83174aa2d"
+    },
+    {
+      "path": "docs/evidence/recheck-api-dashboard.json",
+      "sourceSha256": "4c460f9f1dcb199c82f67ce57b42b52806380f7466bb55be8eed2c9ff7139faf",
+      "publishedSha256": "979ea104d28d45b2a65a1be89c483b698f78d7fe24021f7c81ebbd53e80d9520"
+    },
+    {
+      "path": "docs/evidence/recheck-final-app.log",
+      "sourceSha256": "8e71bd1b1fca402d48d1e01c4fb316b09c055f2c7b16a93262a26dd3f99df56a",
+      "publishedSha256": "a46821132c85299fcfbc898d3cfd2ab6e51c84f05101344ae80eec82265f99c4"
+    },
+    {
+      "path": "docs/evidence/recheck-maven.log",
+      "sourceSha256": "4c5d99937ba771b9f9c61892ddf294ce8dd439ce368c539a3aaf5f48beeb046a",
+      "publishedSha256": "fcbc1bb74c6cb42847b64e0b0c99d39348e091816a622a0465791f68d6762eb9"
+    },
+    {
+      "path": "docs/evidence/round2/clean-verify-delivery.log",
+      "sourceSha256": "21b0b1d9f57c9e0bda9a043793cc8ed6db4539a217bffb5966bf25c70ac00ece",
+      "publishedSha256": "f31b526e3748062cd6cac59a3d09eb5d53c090d4506cc2c4353613a6defdc440"
+    },
+    {
+      "path": "docs/evidence/round2/clean-verify-final.log",
+      "sourceSha256": "3d91362d7ba1d1af50ca8d9a5fbc2f37b9b9a8015fc748f6693bbc2e7dcaf6a5",
+      "publishedSha256": "f729df0b95bc337d75d9252e0079553ddaac986d2200997ff67dd2d8bb1be693"
+    },
+    {
+      "path": "docs/evidence/round2/clean-verify.log",
+      "sourceSha256": "3d3a97215862bdc517e04d9c74f7df2f3577a8cbec6973944b8f3d9276faec34",
+      "publishedSha256": "4afe58a96b3cf278387cf98c411affbc8a650b314c343141520a1360c474e67c"
+    },
+    {
+      "path": "docs/evidence/round2/dashboard-132421.json",
+      "sourceSha256": "b4c779d6d2d196f94ced2565e3676c556e7a8ec7de5a95dbb9db647d4b71cbce",
+      "publishedSha256": "d4d461d93f93aeff7a6616065161f7ae6e8ae2a7d9290032a45a03c214293146"
+    },
+    {
+      "path": "docs/evidence/round2/final-baseline-health.json",
+      "sourceSha256": "49c1920e9c0012c5081bd524f1c6c73d31b1986f5dddccaf2ed1fd562c2739f8",
+      "publishedSha256": "2f713c66e1736af5b0f371c2015417d9d3ba1bda6a907dbfaefe5bf311416e2d"
+    },
+    {
+      "path": "docs/evidence/round2/final-dry-run.log",
+      "sourceSha256": "13d9ccf07f3b217d784285a6956cd45dfad84bcef487777d5382376670dcc05d",
+      "publishedSha256": "986e40cc66661eda5db85b7ab10e82a167d2e5d2cc4bf7b1242a33458f1690ed"
+    },
+    {
+      "path": "docs/evidence/round2/full-maven-1.log",
+      "sourceSha256": "09bf76489183205b654aac89a6f21742f78b72077b80710b428232b6c9ece4d1",
+      "publishedSha256": "a7b87ce4428b5667bf9f8ca9c10dee18012fa960a7cc300f607916f9258a9d0d"
+    },
+    {
+      "path": "docs/evidence/round2/full-maven-2.log",
+      "sourceSha256": "2f936e8bfa4970d225ff4bc13b2a74ad8135baa5e3962854c56c63f903203093",
+      "publishedSha256": "0769c3303b16271c3a8971804fc3408c895eb86ef9d62f71332749cabc055d74"
+    },
+    {
+      "path": "docs/evidence/round2/nacos-131828.json",
+      "sourceSha256": "a054767834d7461fe56425725053f02d0c5979fe880f9c43060a9728bf48fd95",
+      "publishedSha256": "b973575e9e974d16f08183e851007548f7141ae5c84542d0bdf0282cad096857"
+    },
+    {
+      "path": "docs/evidence/round2/runtime-acceptance.log",
+      "sourceSha256": "2eee32775895eaf5a30010fc8b52e6322e0e975c937e930d45b091e0f2c74dc5",
+      "publishedSha256": "83f803a69c2fb8682f72d3299b0bec051dfe51f75b738dc07884a3c87946b103"
+    },
+    {
+      "path": "docs/evidence/round2/source-manifest-final.json",
+      "sourceSha256": "a6a6774317c27aece5163cbdc95dcee733edc20ecd7f8742868ac425fa371b26",
+      "publishedSha256": "3ad7fc38917242d4d61512446fd63829904d7aad56a54866ff03710c7ee4e71a"
+    },
+    {
+      "path": "docs/evidence/round2/source-manifest.json",
+      "sourceSha256": "61c2747eb55a3d25445d7fa75cf13cb86e6fd56e22b8de4e14e23ea340fa44c5",
+      "publishedSha256": "c0d164f7b69dc7ccb04745bf003dcadd78c12d56f3874ecb7f422f45fb98a292"
+    },
+    {
+      "path": "docs/evidence/round2/stage1-maven.log",
+      "sourceSha256": "382c577aea1d5ebbc0e5bd3741c254f3c2276a23149b944c92274711dc7b195b",
+      "publishedSha256": "dda5e0978087e55a6a6749ff000704d2c0654f8fd58273df895472cf661bf783"
+    },
+    {
+      "path": "docs/evidence/round3/clean-verify-delivery.log",
+      "sourceSha256": "33d24d82804498db6c74d242e4b48b0d473e61460d298cc9010e132049c9402c",
+      "publishedSha256": "015192c361daae2dd4d7d37cad98f763b3200e76a7c2e330c5fa93e2004a98a6"
+    },
+    {
+      "path": "docs/evidence/round3/clean-verify-final.log",
+      "sourceSha256": "8122805a0bf6ab81a647cc606ab71f97749b0d5ed0daa8f1c6347eb8d436d276",
+      "publishedSha256": "ed0671ee8be935aa21d195294c837e3857a884c5bee82d2fc5efd3496f9aff58"
+    },
+    {
+      "path": "docs/evidence/round3/clean-verify-idempotency.log",
+      "sourceSha256": "a4a57cdc5ca0edd62f921972d7f9e22f5ce72954e2d41122866e4c1031761204",
+      "publishedSha256": "1be0280169a08709efb725238256dbdf07f5208b06e6cf4ad8d139dd2697a857"
+    },
+    {
+      "path": "docs/evidence/round3/clean-verify-terminal-race.log",
+      "sourceSha256": "54a8db808bf8a838889b9dc561c14826155ca74b952858bae247c16073eaa2ac",
+      "publishedSha256": "efd5dd028fdd26124381ec1b616693690cff47332afd7b2303bfee419cb5820e"
+    },
+    {
+      "path": "docs/evidence/round3/final-baseline.log",
+      "sourceSha256": "cc77acfa0ad196ab87691533aa83270d10d08cde5b1cd3f8765565d69a5855e9",
+      "publishedSha256": "9d9872d999f5e66c760ef67dd304699fe83b5f14c6f6056af04160db118ff9ff"
+    },
+    {
+      "path": "docs/evidence/round3/final-delivery.log",
+      "sourceSha256": "7109a8b28937deb2656db6dcd7ac1e15183ae251732ef4355269c7957d4197dc",
+      "publishedSha256": "1d61575a851ce26827bae7db58f917bd54e18da3563bf90e0973439363b8fe86"
+    },
+    {
+      "path": "docs/evidence/round3/nacos-ephemeral-run.log",
+      "sourceSha256": "a26141e5519ff148b0457b2e3bc3ca4d7aee63fafb8a26e269f9e01f31c3c2d4",
+      "publishedSha256": "191f6b8f716cd6ddca68c486c0cf79885d162f55a948abaeeae01bf0f621c78b"
+    },
+    {
+      "path": "docs/evidence/round3/nacos-first-failure.log",
+      "sourceSha256": "8e21d277dda21f545e4559b3f294a69c017a3f182fb43fed972bdda83632bb58",
+      "publishedSha256": "c394f9357b59bac0287bbf2201b74f21372f7a41bb6d961dfa9fed0b8a962d1d"
+    },
+    {
+      "path": "docs/evidence/round3/nacos-orders-145809.json",
+      "sourceSha256": "9a31753123fc8cf613e7affd37761709076976a401440052c7c0ef3c15068f2a",
+      "publishedSha256": "2a3dcb125432d3c476f8be9fae1f1d456eabda465375a3515812e1e313cece07"
+    },
+    {
+      "path": "docs/evidence/round3/nacos-orders-145840.json",
+      "sourceSha256": "50cdd9a2167df20858e0f465b97167f503c174913c201b68cee529c9b8fe6234",
+      "publishedSha256": "cd5daef7ccb4528e0f6479f45e98f4effa49ed8cf8fec3465edadf60be2f2cfc"
+    },
+    {
+      "path": "docs/evidence/round3/nacos-orders-150259.json",
+      "sourceSha256": "1fd8cc714cad786aec9faf90bc21ab1d8f1e8e980315d96388fe2b78bc114495",
+      "publishedSha256": "bcacd13bf0140c9d47a2f05ae9230ad1815864d853ac69278520bd3db9f41d04"
+    },
+    {
+      "path": "docs/evidence/round3/nacos-peer-recovery.json",
+      "sourceSha256": "234ca012dbffcaf02c8eaee5f7f3dca8e3516cf3a45abb989f434cefca326d1a",
+      "publishedSha256": "de796345780782559dee61d0b3f74760294da8595bbae66fce6a55e4ec8c215e"
+    },
+    {
+      "path": "docs/evidence/round3/preflight-backup.json",
+      "sourceSha256": "4a8f25f25bdba5141161c4de85fb7447d8cc0ef7d969fcb56e1a571d85acb105",
+      "publishedSha256": "5fb264935dbec94eaeec3e83530e860370c6bb4b6f3e940bd179a1c76808d511"
+    },
+    {
+      "path": "docs/evidence/round3/runtime-final.log",
+      "sourceSha256": "4830bb337c60fca880ae2ebcae61d496c728b43bd6ffb403c63499c419ea1027",
+      "publishedSha256": "ebbb0c9e0c543d70d220533a73c2f9eff51fff8fc2a97804f8b80075639cf8fa"
+    },
+    {
+      "path": "docs/evidence/round3/source-manifest.json",
+      "sourceSha256": "4c3255c2812625e6793e1f798824ef2090416bace44e59ee8e8cd62a0420eeb3",
+      "publishedSha256": "e4296d61279eed55c8a164062785282be9eeca7d9fe0f6151a3b9ef2a83e6e66"
+    },
+    {
+      "path": "docs/evidence/round3/verify-1.log",
+      "sourceSha256": "00657af5a049a6f7db6fac5ac439e6859ad0f4eae5dd7b72bd67fd14e04e0e75",
+      "publishedSha256": "b4927b20ee26ce171af05d575111623363e0006a23b76abb897ae5d80a6bad61"
+    },
+    {
+      "path": "docs/evidence/round3/verify-2.log",
+      "sourceSha256": "c1e41fe08129736c8af8acd0b55917516cff92b47396523b7fa257ab0e1e82a5",
+      "publishedSha256": "5dd6e477539136ccb399b0bf639e1e08fb42a7b8a5389ee7bd20b25bc88681c5"
+    },
+    {
+      "path": "docs/evidence/round3/verify-3.log",
+      "sourceSha256": "f49a3f602e5f54cadc1cad34b5c7844b91ed0659cc0a7e48bec23211fb1c089d",
+      "publishedSha256": "5fad3834c4eadd621ba7090cf6b5becd9363b57a967030f1987b2e963ae31eb8"
+    },
+    {
+      "path": "docs/evidence/schedule-dashboard-ui-live.log",
+      "sourceSha256": "a8ffa325259afc9efc9720a5316588da5bea5dba44d8de839efdef1218c3fedf",
+      "publishedSha256": "8f4dacc494f9cf1af4a269724c6575eb20ce96fede51d2abe6d52460aaaf4342"
+    },
+    {
+      "path": "docs/evidence/schedule-docker-mysql-live.log",
+      "sourceSha256": "241b8eaccb391fba158af35e4be514a1287559a8a0e60adc3420a24833ee2288",
+      "publishedSha256": "648bcfd259c42f537cb62b1cb29e919c9d58e36ec65ed87f9f135b14f61c6021"
+    },
+    {
+      "path": "docs/evidence/schedule-mysql-live.log",
+      "sourceSha256": "e1fccb3e65fad19692d08f10cbfe9abc3eb1f140d442fb5fd78f5b48d704aa7f",
+      "publishedSha256": "79d52647810f7ab6e302c9fda3356b4589b8700cd68ecf44933620e32ac894eb"
+    },
+    {
+      "path": "docs/evidence/schedule-sentinel-live.log",
+      "sourceSha256": "095382ce96cba470aa931df6be5da868e33ec66d8830f82d67fe9ef9630e5ce4",
+      "publishedSha256": "eef6750cdabcf24ab0b7d7b1edf92bdf36554eff73b3d89e78d6a72003d127ff"
+    },
+    {
+      "path": "docs/evidence/sentinel-dashboard-clean-live.log",
+      "sourceSha256": "5926b2945fc1f4eadd699ed7c20fdede73386c421e852a3bccac37743c3ba92c",
+      "publishedSha256": "f58621ab75888985151b222ab0bcb4930e5a59e4fcbff6ba743f4c148d261ab6"
+    },
+    {
+      "path": "docs/evidence/sentinel-dashboard-live.log",
+      "sourceSha256": "16814dc2bd87ba50ede820ea19091d22e0bd07f24f391ac19015e6d33556ddc2",
+      "publishedSha256": "2947ddb758479ad4a1d9477b74b3134102bc72da8d06c9ddd6d142cf91bd543d"
+    },
+    {
+      "path": "docs/evidence/sentinel-dashboard-ui-live.log",
+      "sourceSha256": "77e8d71bccb6d071196216093f5ca6a49ae63fa1322b6fdfdcc281325e138ad6",
+      "publishedSha256": "4de3c8473c9aba02b8057dcd8c1e5076a2b7f208dde4179b8e8913e152efc647"
+    },
+    {
+      "path": "docs/round2-delivery.md",
+      "sourceSha256": "ce0b83eb01b98a7f327b37de68f634f6adb66cba78344a25111d48897b434b92",
+      "publishedSha256": "fe3c757a659ed2a7260ef56a0312ef5376340fdd4d41435d687dfae26f5a8ff2"
+    },
+    {
+      "path": "docs/round3-delivery.md",
+      "sourceSha256": "e2dd2cc9137f934732b25f720198e5e8bb08da0edac49651c1a440ff43c4dccd",
+      "publishedSha256": "84a70106e942b5dda026c3834d8715eb3be821001772279a8de189effe00d875"
+    },
+    {
+      "path": "docs/sentinel.md",
+      "sourceSha256": "4210146fd64aab32579b5396b8f471e9d516177218fa82b43cc6bebc37f79056",
+      "publishedSha256": "17d747ea644e14314cb5167e2ba983c7ccf7caf165b77a6526e57a808febeb03"
+    },
+    {
+      "path": "docs/test-record.md",
+      "sourceSha256": "5eb99de773ab8ec2ff5b65d2eb9f7980533960661ad6b138001e75477be83d5b",
+      "publishedSha256": "5940084139a2baf333ed5f75cc9bdf325c355870e9f60befdf6a2b806e9ccce0"
+    },
+    {
+      "path": "docs/项目详细说明.md",
+      "sourceSha256": "792ad7cd19d8162723eddd1f292f11d7a762763d9e0e2ae1bf3b42f11fcfe7e5",
+      "publishedSha256": "7c5aaa9f47594e60319159e04e010011c71cb87822aea96584ff46c9e197d437"
+    }
+  ],
+  "excluded": [
+    {
+      "path": "docs/evidence/sentinel-dashboard-rules-ui.png",
+      "reason": "private network address in screenshot; untouched original retained in private personal project; public text/JSON rule evidence retained"
+    }
+  ],
+  "reviewedScreenshots": [
+    "sentinel-dashboard-app-ui.png",
+    "sentinel-dashboard-ui.png"
+  ],
+  "rawEvidenceLocation": "retained privately in original cinema-jjq project; not committed",
+  "thirdPartyContributions": "not yet received; permission required before public import"
+}

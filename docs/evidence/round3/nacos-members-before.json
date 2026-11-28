@@ -1,0 +1,31 @@
+{
+  "code": 200,
+  "message": null,
+  "data": [
+    {
+      "ip": "f424f3cf6ba7",
+      "port": 8848,
+      "state": "UP",
+      "extendInfo": {
+        "raftPort": "7848",
+        "readyToUpgrade": true,
+        "version": "2.4.3"
+      },
+      "address": "f424f3cf6ba7:8848",
+      "failAccessCnt": 0,
+      "abilities": {
+        "remoteAbility": {
+          "supportRemoteConnection": true,
+          "grpcReportEnabled": true
+        },
+        "configAbility": {
+          "supportRemoteMetrics": false
+        },
+        "namingAbility": {
+          "supportJraft": true
+        }
+      },
+      "grpcReportEnabled": true
+    }
+  ]
+}

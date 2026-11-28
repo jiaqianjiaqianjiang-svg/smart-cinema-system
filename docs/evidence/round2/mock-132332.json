@@ -1,0 +1,422 @@
+{
+  "phase": "mock",
+  "environment": "Docker Compose / shared MySQL 8.4 / loopback HTTP",
+  "started": "2026-11-28 13:22:38",
+  "result": {
+    "initial": {
+      "audit": [
+        {
+          "duplicate": false,
+          "caller": "B",
+          "at": "2026-11-28T05:21:46.885124313Z",
+          "requestId": "reconcile-598614435"
+        },
+        {
+          "duplicate": false,
+          "caller": "B",
+          "at": "2026-11-28T05:21:50.083638700Z",
+          "requestId": "reconcile-598614436"
+        },
+        {
+          "duplicate": false,
+          "caller": "B",
+          "at": "2026-11-28T05:21:53.092094390Z",
+          "requestId": "reconcile-598614437"
+        },
+        {
+          "duplicate": false,
+          "caller": "B",
+          "at": "2026-11-28T05:21:56.098404360Z",
+          "requestId": "reconcile-598614438"
+        },
+        {
+          "duplicate": false,
+          "caller": "B",
+          "at": "2026-11-28T05:21:59.107332599Z",
+          "requestId": "reconcile-598614439"
+        },
+        {
+          "duplicate": false,
+          "caller": "B",
+          "at": "2026-11-28T05:22:02.116520498Z",
+          "requestId": "reconcile-598614440"
+        },
+        {
+          "duplicate": false,
+          "caller": "B",
+          "at": "2026-11-28T05:22:05.124901913Z",
+          "requestId": "reconcile-598614441"
+        },
+        {
+          "duplicate": false,
+          "caller": "B",
+          "at": "2026-11-28T05:22:08.137313681Z",
+          "requestId": "reconcile-598614442"
+        },
+        {
+          "duplicate": true,
+          "caller": "manual",
+          "at": "2026-11-28T05:22:09.862312747Z",
+          "requestId": "reconcile-598614435"
+        },
+        {
+          "duplicate": false,
+          "caller": "A",
+          "at": "2026-11-28T05:22:11.023925056Z",
+          "requestId": "reconcile-598614443"
+        },
+        {
+          "duplicate": false,
+          "caller": "A",
+          "at": "2026-11-28T05:22:14.059854838Z",
+          "requestId": "reconcile-598614444"
+        },
+        {
+          "duplicate": false,
+          "caller": "A",
+          "at": "2026-11-28T05:22:17.068217179Z",
+          "requestId": "reconcile-598614445"
+        },
+        {
+          "duplicate": false,
+          "caller": "A",
+          "at": "2026-11-28T05:22:20.074448050Z",
+          "requestId": "reconcile-598614446"
+        },
+        {
+          "duplicate": false,
+          "caller": "A",
+          "at": "2026-11-28T05:22:23.080977677Z",
+          "requestId": "reconcile-598614447"
+        },
+        {
+          "duplicate": false,
+          "caller": "A",
+          "at": "2026-11-28T05:22:26.086998459Z",
+          "requestId": "reconcile-598614448"
+        },
+        {
+          "duplicate": false,
+          "caller": "A",
+          "at": "2026-11-28T05:22:29.093220648Z",
+          "requestId": "reconcile-598614449"
+        },
+        {
+          "duplicate": false,
+          "caller": "A",
+          "at": "2026-11-28T05:22:32.100533727Z",
+          "requestId": "reconcile-598614450"
+        },
+        {
+          "duplicate": false,
+          "caller": "A",
+          "at": "2026-11-28T05:22:35.106424397Z",
+          "requestId": "reconcile-598614451"
+        },
+        {
+          "duplicate": false,
+          "caller": "A",
+          "at": "2026-11-28T05:22:38.111876283Z",
+          "requestId": "reconcile-598614452"
+        }
+      ],
+      "mode": "mock-only-volatile",
+      "repairEffects": 3,
+      "dedupCount": 18,
+      "orders": [
+        {
+          "id": "expired-held",
+          "orderStatus": "CANCELLED",
+          "expiresAt": "1970-01-01T00:00:00Z",
+          "seatStatus": "AVAILABLE"
+        },
+        {
+          "id": "paid-wrong",
+          "orderStatus": "PAID",
+          "expiresAt": null,
+          "seatStatus": "SOLD"
+        },
+        {
+          "id": "cancelled-held",
+          "orderStatus": "CANCELLED",
+          "expiresAt": null,
+          "seatStatus": "AVAILABLE"
+        },
+        {
+          "id": "normal-paid",
+          "orderStatus": "PAID",
+          "expiresAt": null,
+          "seatStatus": "SOLD"
+        }
+      ]
+    },
+    "stableLeaderCalls": [
+      {
+        "duplicate": false,
+        "caller": "A",
+        "at": "2026-11-28T05:22:41.118017758Z",
+        "requestId": "reconcile-598614453"
+      },
+      {
+        "duplicate": false,
+        "caller": "A",
+        "at": "2026-11-28T05:22:44.125126929Z",
+        "requestId": "reconcile-598614454"
+      }
+    ],
+    "replay": {
+      "http": 200,
+      "body": {
+        "scanned": 4,
+        "repaired": 3,
+        "skipped": 1
+      },
+      "instance": null,
+      "blocked": null
+    },
+    "transitions": [
+      {
+        "action": "stop",
+        "oldLeader": "coordinator-a",
+        "newLeader": "coordinator-b"
+      },
+      {
+        "action": "kill",
+        "oldLeader": "coordinator-b",
+        "newLeader": "coordinator-a"
+      }
+    ],
+    "disconnectedAuditCount": 28,
+    "afterWaitingAuditCount": 28,
+    "disconnectedReadiness": {
+      "8083": 503,
+      "8084": 503
+    },
+    "restoredRoles": {
+      "coordinator-a": {
+        "instanceId": "A",
+        "role": "LEADER",
+        "lastSuccessfulRequestId": "reconcile-598614470"
+      },
+      "coordinator-b": {
+        "instanceId": "B",
+        "role": "FOLLOWER",
+        "lastSuccessfulRequestId": null
+      }
+    },
+    "final": {
+      "audit": [
+        {
+          "duplicate": false,
+          "caller": "B",
+          "at": "2026-11-28T05:21:46.885124313Z",
+          "requestId": "reconcile-598614435"
+        },
+        {
+          "duplicate": false,
+          "caller": "B",
+          "at": "2026-11-28T05:21:50.083638700Z",
+          "requestId": "reconcile-598614436"
+        },
+        {
+          "duplicate": false,
+          "caller": "B",
+          "at": "2026-11-28T05:21:53.092094390Z",
+          "requestId": "reconcile-598614437"
+        },
+        {
+          "duplicate": false,
+          "caller": "B",
+          "at": "2026-11-28T05:21:56.098404360Z",
+          "requestId": "reconcile-598614438"
+        },
+        {
+          "duplicate": false,
+          "caller": "B",
+          "at": "2026-11-28T05:21:59.107332599Z",
+          "requestId": "reconcile-598614439"
+        },
+        {
+          "duplicate": false,
+          "caller": "B",
+          "at": "2026-11-28T05:22:02.116520498Z",
+          "requestId": "reconcile-598614440"
+        },
+        {
+          "duplicate": false,
+          "caller": "B",
+          "at": "2026-11-28T05:22:05.124901913Z",
+          "requestId": "reconcile-598614441"
+        },
+        {
+          "duplicate": false,
+          "caller": "B",
+          "at": "2026-11-28T05:22:08.137313681Z",
+          "requestId": "reconcile-598614442"
+        },
+        {
+          "duplicate": true,
+          "caller": "manual",
+          "at": "2026-11-28T05:22:09.862312747Z",
+          "requestId": "reconcile-598614435"
+        },
+        {
+          "duplicate": false,
+          "caller": "A",
+          "at": "2026-11-28T05:22:11.023925056Z",
+          "requestId": "reconcile-598614443"
+        },
+        {
+          "duplicate": false,
+          "caller": "A",
+          "at": "2026-11-28T05:22:14.059854838Z",
+          "requestId": "reconcile-598614444"
+        },
+        {
+          "duplicate": false,
+          "caller": "A",
+          "at": "2026-11-28T05:22:17.068217179Z",
+          "requestId": "reconcile-598614445"
+        },
+        {
+          "duplicate": false,
+          "caller": "A",
+          "at": "2026-11-28T05:22:20.074448050Z",
+          "requestId": "reconcile-598614446"
+        },
+        {
+          "duplicate": false,
+          "caller": "A",
+          "at": "2026-11-28T05:22:23.080977677Z",
+          "requestId": "reconcile-598614447"
+        },
+        {
+          "duplicate": false,
+          "caller": "A",
+          "at": "2026-11-28T05:22:26.086998459Z",
+          "requestId": "reconcile-598614448"
+        },
+        {
+          "duplicate": false,
+          "caller": "A",
+          "at": "2026-11-28T05:22:29.093220648Z",
+          "requestId": "reconcile-598614449"
+        },
+        {
+          "duplicate": false,
+          "caller": "A",
+          "at": "2026-11-28T05:22:32.100533727Z",
+          "requestId": "reconcile-598614450"
+        },
+        {
+          "duplicate": false,
+          "caller": "A",
+          "at": "2026-11-28T05:22:35.106424397Z",
+          "requestId": "reconcile-598614451"
+        },
+        {
+          "duplicate": false,
+          "caller": "A",
+          "at": "2026-11-28T05:22:38.111876283Z",
+          "requestId": "reconcile-598614452"
+        },
+        {
+          "duplicate": false,
+          "caller": "A",
+          "at": "2026-11-28T05:22:41.118017758Z",
+          "requestId": "reconcile-598614453"
+        },
+        {
+          "duplicate": false,
+          "caller": "A",
+          "at": "2026-11-28T05:22:44.125126929Z",
+          "requestId": "reconcile-598614454"
+        },
+        {
+          "duplicate": true,
+          "caller": "manual",
+          "at": "2026-11-28T05:22:45.483209844Z",
+          "requestId": "reconcile-598614435"
+        },
+        {
+          "duplicate": false,
+          "caller": "B",
+          "at": "2026-11-28T05:22:47.207927932Z",
+          "requestId": "reconcile-598614455"
+        },
+        {
+          "duplicate": false,
+          "caller": "B",
+          "at": "2026-11-28T05:22:50.239467732Z",
+          "requestId": "reconcile-598614456"
+        },
+        {
+          "duplicate": false,
+          "caller": "B",
+          "at": "2026-11-28T05:22:53.250476790Z",
+          "requestId": "reconcile-598614457"
+        },
+        {
+          "duplicate": false,
+          "caller": "A",
+          "at": "2026-11-28T05:23:04.711709038Z",
+          "requestId": "reconcile-598614461"
+        },
+        {
+          "duplicate": false,
+          "caller": "A",
+          "at": "2026-11-28T05:23:07.737915364Z",
+          "requestId": "reconcile-598614462"
+        },
+        {
+          "duplicate": false,
+          "caller": "A",
+          "at": "2026-11-28T05:23:10.745227366Z",
+          "requestId": "reconcile-598614463"
+        },
+        {
+          "duplicate": false,
+          "caller": "A",
+          "at": "2026-11-28T05:23:28.761266860Z",
+          "requestId": "reconcile-598614469"
+        },
+        {
+          "duplicate": false,
+          "caller": "A",
+          "at": "2026-11-28T05:23:31.768891255Z",
+          "requestId": "reconcile-598614470"
+        }
+      ],
+      "mode": "mock-only-volatile",
+      "repairEffects": 3,
+      "dedupCount": 28,
+      "orders": [
+        {
+          "id": "expired-held",
+          "orderStatus": "CANCELLED",
+          "expiresAt": "1970-01-01T00:00:00Z",
+          "seatStatus": "AVAILABLE"
+        },
+        {
+          "id": "paid-wrong",
+          "orderStatus": "PAID",
+          "expiresAt": null,
+          "seatStatus": "SOLD"
+        },
+        {
+          "id": "cancelled-held",
+          "orderStatus": "CANCELLED",
+          "expiresAt": null,
+          "seatStatus": "AVAILABLE"
+        },
+        {
+          "id": "normal-paid",
+          "orderStatus": "PAID",
+          "expiresAt": null,
+          "seatStatus": "SOLD"
+        }
+      ]
+    }
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,7 @@
+{
+  "phase": "mock",
+  "environment": "Docker Compose / shared MySQL 8.4 / loopback HTTP",
+  "started": "2026-11-28 13:22:09",
+  "status": "FAIL",
+  "error": "Remote end closed connection without response"
+}

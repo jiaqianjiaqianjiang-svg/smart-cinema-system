@@ -1,0 +1,61 @@
+{
+  "timestamp": "2026-11-27T21:54:33",
+  "containers": [
+    {
+      "Service": "consumer",
+      "State": "running",
+      "Health": ""
+    },
+    {
+      "Service": "coordinator-a",
+      "State": "running",
+      "Health": ""
+    },
+    {
+      "Service": "coordinator-b",
+      "State": "running",
+      "Health": ""
+    },
+    {
+      "Service": "mysql",
+      "State": "running",
+      "Health": "healthy"
+    },
+    {
+      "Service": "nacos",
+      "State": "running",
+      "Health": "healthy"
+    },
+    {
+      "Service": "schedule",
+      "State": "running",
+      "Health": ""
+    },
+    {
+      "Service": "sentinel-dashboard",
+      "State": "running",
+      "Health": ""
+    },
+    {
+      "Service": "zookeeper",
+      "State": "running",
+      "Health": ""
+    }
+  ],
+  "schedule": "UP",
+  "consumer": "UP",
+  "leaderCount": 1,
+  "coordinatorA": {
+    "instanceId": "A",
+    "role": "FOLLOWER",
+    "lastSuccessfulRequestId": null
+  },
+  "coordinatorB": {
+    "instanceId": "B",
+    "role": "LEADER",
+    "lastSuccessfulRequestId": "reconcile-59859588"
+  },
+  "openApiPathCount": 16,
+  "swaggerHttp": 200,
+  "consumerShowtimeCount": 12
+}

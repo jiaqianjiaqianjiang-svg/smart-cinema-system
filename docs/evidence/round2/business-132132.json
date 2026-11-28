@@ -1,0 +1,113 @@
+{
+  "phase": "business",
+  "environment": "Docker Compose / shared MySQL 8.4 / loopback HTTP",
+  "started": "2026-11-28 13:21:32",
+  "result": {
+    "invalidInputs": [
+      {
+        "http": 400,
+        "body": {
+          "code": 400,
+          "message": "请求参数不合法"
+        },
+        "instance": "schedule-a",
+        "blocked": null
+      },
+      {
+        "http": 400,
+        "body": {
+          "code": 400,
+          "message": "请求参数不合法"
+        },
+        "instance": "schedule-a",
+        "blocked": null
+      },
+      {
+        "http": 400,
+        "body": {
+          "code": 400,
+          "message": "请求参数不合法"
+        },
+        "instance": "schedule-a",
+        "blocked": null
+      },
+      {
+        "http": 400,
+        "body": {
+          "code": 400,
+          "message": "请求参数不合法"
+        },
+        "instance": "schedule-a",
+        "blocked": null
+      },
+      {
+        "http": 400,
+        "body": {
+          "code": 400,
+          "message": "请求参数不合法"
+        },
+        "instance": "schedule-a",
+        "blocked": null
+      },
+      {
+        "http": 400,
+        "body": {
+          "code": 400,
+          "message": "请求参数不合法"
+        },
+        "instance": "schedule-a",
+        "blocked": null
+      }
+    ],
+    "orderUpdateBlocked": {
+      "http": 503,
+      "body": {
+        "code": 503,
+        "message": "订单协调接口尚未接入，禁止修改场次关键字段"
+      },
+      "instance": "schedule-a",
+      "blocked": null
+    },
+    "unchanged": {
+      "id": 13,
+      "movieId": 8,
+      "cinemaId": 1,
+      "hallId": 9,
+      "startTime": "2026-12-18T13:21:32",
+      "endTime": "2026-12-18T15:21:32",
+      "price": 35.0,
+      "status": "SCHEDULED",
+      "createdAt": "2026-11-28T13:21:32.817"
+    },
+    "publicMovie": {
+      "http": 404,
+      "body": {
+        "code": 404,
+        "message": "电影暂不展示"
+      },
+      "instance": "schedule-a",
+      "blocked": null
+    },
+    "publicShowtime": {
+      "http": 404,
+      "body": {
+        "code": 404,
+        "message": "电影暂不展示"
+      },
+      "instance": "schedule-a",
+      "blocked": null
+    },
+    "adminPreserves": {
+      "id": 13,
+      "movieId": 8,
+      "cinemaId": 1,
+      "hallId": 9,
+      "startTime": "2026-12-18T13:21:32",
+      "endTime": "2026-12-18T15:21:32",
+      "price": 35.0,
+      "status": "SCHEDULED",
+      "createdAt": "2026-11-28T13:21:32.817"
+    }
+  },
+  "status": "PASS"
+}

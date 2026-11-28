@@ -1,0 +1,66 @@
+{
+  "timestamp": "2026-11-28T13:30:23",
+  "services": [
+    {
+      "Service": "consumer",
+      "State": "running",
+      "Health": "healthy"
+    },
+    {
+      "Service": "coordinator-a",
+      "State": "running",
+      "Health": "healthy"
+    },
+    {
+      "Service": "coordinator-b",
+      "State": "running",
+      "Health": "healthy"
+    },
+    {
+      "Service": "mysql",
+      "State": "running",
+      "Health": "healthy"
+    },
+    {
+      "Service": "nacos",
+      "State": "running",
+      "Health": "healthy"
+    },
+    {
+      "Service": "schedule",
+      "State": "running",
+      "Health": "healthy"
+    },
+    {
+      "Service": "sentinel-dashboard",
+      "State": "running",
+      "Health": "healthy"
+    },
+    {
+      "Service": "zookeeper",
+      "State": "running",
+      "Health": "healthy"
+    }
+  ],
+  "schedule": "UP",
+  "consumer": "UP",
+  "coordinatorA": {
+    "instanceId": "A",
+    "role": "FOLLOWER",
+    "lastSuccessfulRequestId": null
+  },
+  "coordinatorB": {
+    "instanceId": "B",
+    "role": "LEADER",
+    "lastSuccessfulRequestId": "reconcile-59861459"
+  },
+  "nacosInstances": [
+    {
+      "serviceId": "cinema-schedule-service",
+      "host": "192.0.2.4",
+      "port": 8081,
+      "secure": false
+    }
+  ],
+  "experimentDisabledHttp": 404
+}

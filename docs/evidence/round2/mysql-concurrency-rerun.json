@@ -1,0 +1,18 @@
+{
+  "result": "PASS",
+  "movieId": 10,
+  "concurrentMovieIds": [
+    9,
+    10
+  ],
+  "hallIds": [
+    10,
+    11
+  ],
+  "sameHallConcurrentHttpStatuses": [
+    201,
+    409
+  ],
+  "showtimesCreated": 3,
+  "database": "verify service DB_URL points to MySQL before reporting this as a MySQL test"
+}

@@ -1,0 +1,56 @@
+ Image cinema-jjq-schedule Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 702B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile.app
+#2 transferring dockerfile: 199B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/eclipse-temurin:17.0.20.1_1-jre
+#3 DONE 0.1s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 224B done
+#4 DONE 0.0s
+
+#5 [1/3] FROM docker.io/library/eclipse-temurin:17.0.20.1_1-jre@sha256:33de5586014f156ad310ac8e15a671f94b3b57b7699ccfda90bf12e66841e29a
+#5 resolve docker.io/library/eclipse-temurin:17.0.20.1_1-jre@sha256:33de5586014f156ad310ac8e15a671f94b3b57b7699ccfda90bf12e66841e29a 0.0s done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 53.03MB 3.9s done
+#6 DONE 3.9s
+
+#7 [2/3] WORKDIR /app
+#7 CACHED
+
+#8 [3/3] COPY cinema-schedule-service/target/cinema-schedule-service-0.1.0-SNAPSHOT.jar app.jar
+#8 DONE 0.2s
+
+#9 exporting to image
+#9 exporting layers
+#9 exporting layers 1.4s done
+#9 exporting manifest sha256:5d2f2c437fc41d6cbc0aa66cc0ffaa39725a59bd176896ba6ebe56e49f853242 0.0s done
+#9 exporting config sha256:6df12c93db9de31abd2ba5b5118c408ea332cf8894b7da3743e2853c5c5ed462 0.0s done
+#9 exporting attestation manifest sha256:a2901baac967b2f82a51f8b83e90ae61c94982a504f7ca1ee3f322fba8495576 0.0s done
+#9 exporting manifest list sha256:92420969c7267b2368cd0c6c682d5509e937bdf9a3a2b952f06dd4badca4c671 0.0s done
+#9 naming to docker.io/library/cinema-jjq-schedule:latest
+#9 naming to docker.io/library/cinema-jjq-schedule:latest done
+#9 unpacking to docker.io/library/cinema-jjq-schedule:latest
+#9 unpacking to docker.io/library/cinema-jjq-schedule:latest 0.3s done
+#9 DONE 1.8s
+
+#10 resolving provenance for metadata file
+#10 DONE 0.0s
+ Image cinema-jjq-schedule Built 
+ Container cinema-jjq-nacos-1 Running 
+ Container cinema-jjq-mysql-1 Running 
+ Container cinema-jjq-schedule-1 Recreate 
+ Container cinema-jjq-schedule-1 Recreated 
+ Container cinema-jjq-nacos-1 Waiting 
+ Container cinema-jjq-mysql-1 Waiting 
+ Container cinema-jjq-nacos-1 Healthy 
+ Container cinema-jjq-mysql-1 Healthy 
+ Container cinema-jjq-schedule-1 Starting 
+ Container cinema-jjq-schedule-1 Started 

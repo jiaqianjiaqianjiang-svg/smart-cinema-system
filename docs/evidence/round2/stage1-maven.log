@@ -1,0 +1,373 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] cinema-jjq                                                         [pom]
+[INFO] cinema-schedule-service                                            [jar]
+[INFO] cinema-consumer-demo                                               [jar]
+[INFO] cinema-coordinator                                                 [jar]
+[INFO] 
+[INFO] ----------------------< cn.jjq.cinema:cinema-jjq >----------------------
+[INFO] Building cinema-jjq 0.1.0-SNAPSHOT                                 [1/4]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ cinema-jjq ---
+[INFO] 
+[INFO] ---------------< cn.jjq.cinema:cinema-schedule-service >----------------
+[INFO] Building cinema-schedule-service 0.1.0-SNAPSHOT                    [2/4]
+[INFO]   from cinema-schedule-service\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ cinema-schedule-service ---
+[INFO] Deleting <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ cinema-schedule-service ---
+[INFO] Copying 3 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ cinema-schedule-service ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 12 source files with javac [debug parameters release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ cinema-schedule-service ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ cinema-schedule-service ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ cinema-schedule-service ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running cn.jjq.cinema.schedule.ScheduleServiceTest
+13:08:40.862 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [cn.jjq.cinema.schedule.ScheduleServiceTest]: ScheduleServiceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+13:08:41.043 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration cn.jjq.cinema.schedule.ScheduleApplication for test class cn.jjq.cinema.schedule.ScheduleServiceTest
+2026-11-28T13:08:41.983+08:00  INFO 20380 --- [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback12.LogbackNacosLoggingAdapterBuilder
+2026-11-28T13:08:42.004+08:00  INFO 20380 --- [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapterBuilder
+2026-11-28T13:08:42.004+08:00  INFO 20380 --- [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapter match ch.qos.logback.classic.Logger success.
+2026-11-28T13:08:42.013+08:00  INFO 20380 --- [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.log4j2.Log4j2NacosLoggingAdapterBuilder
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.9)
+
+2026-11-28T13:08:42.497+08:00  INFO 20380 --- [           main] c.j.cinema.schedule.ScheduleServiceTest  : Starting ScheduleServiceTest using Java 17.0.20.1 with PID 20380 (started by DEV_USER in <REDACTED_LOCAL_PATH>)
+2026-11-28T13:08:42.498+08:00  INFO 20380 --- [           main] c.j.cinema.schedule.ScheduleServiceTest  : No active profile set, falling back to 1 default profile: "default"
+2026-11-28T13:08:44.855+08:00  INFO 20380 --- [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=4b827287-ce1a-3b91-b2c7-f4bc83dd2859
+2026-11-28T13:08:45.535+08:00  INFO 20380 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-28T13:08:45.832+08:00  INFO 20380 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:cinema user=SA
+2026-11-28T13:08:45.835+08:00  INFO 20380 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+INFO: Sentinel log output type is: file
+INFO: Sentinel log charset is: utf-8
+INFO: Sentinel log base directory is: <REDACTED_LOCAL_PATH>
+INFO: Sentinel log name use pid is: false
+INFO: Sentinel log level is: INFO
+2026-11-28T13:08:46.670+08:00  INFO 20380 --- [           main] c.a.c.sentinel.SentinelWebMvcConfigurer  : [Sentinel Starter] register SentinelWebInterceptor with urlPatterns: [/**].
+2026-11-28T13:08:47.940+08:00  INFO 20380 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-28T13:08:47.940+08:00  INFO 20380 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-28T13:08:47.950+08:00  INFO 20380 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-11-28T13:08:47.970+08:00  INFO 20380 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 29 ms
+2026-11-28T13:08:48.229+08:00  INFO 20380 --- [           main] c.j.cinema.schedule.ScheduleServiceTest  : Started ScheduleServiceTest in 6.887 seconds (process running for 8.631)
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+2026-11-28T13:08:49.897+08:00  WARN 20380 --- [           main] c.j.c.schedule.api.PublicController      : Sentinel blocked showtimes-query movieId=null cinemaId=null hallId=null
+2026-11-28T13:08:50.227+08:00  WARN 20380 --- [           main] c.j.c.s.i.UnconnectedOrderAdapter        : DEV MODE: update showtime=3 without order check
+2026-11-28T13:08:51.146+08:00  INFO 20380 --- [           main] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 514 ms
+2026-11-28T13:08:51.229+08:00  WARN 20380 --- [           main] c.j.c.s.i.UnconnectedOrderAdapter        : DEV MODE: cancel showtime=9 without order check
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.73 s -- in cn.jjq.cinema.schedule.ScheduleServiceTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ cinema-schedule-service ---
+[INFO] Building jar: <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] --- spring-boot:3.2.9:repackage (default) @ cinema-schedule-service ---
+[INFO] Replacing main artifact <REDACTED_LOCAL_PATH> with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] -----------------< cn.jjq.cinema:cinema-consumer-demo >-----------------
+[INFO] Building cinema-consumer-demo 0.1.0-SNAPSHOT                       [3/4]
+[INFO]   from cinema-consumer-demo\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ cinema-consumer-demo ---
+[INFO] Deleting <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ cinema-consumer-demo ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ cinema-consumer-demo ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 3 source files with javac [debug parameters release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ cinema-consumer-demo ---
+[INFO] skip non existing resourceDirectory <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ cinema-consumer-demo ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ cinema-consumer-demo ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running cn.jjq.cinema.consumer.ConsumerFailureTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+13:08:59.520 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+13:08:59.523 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+13:08:59.529 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 3 ms
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.700 s -- in cn.jjq.cinema.consumer.ConsumerFailureTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ cinema-consumer-demo ---
+[INFO] Building jar: <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] --- spring-boot:3.2.9:repackage (default) @ cinema-consumer-demo ---
+[INFO] Replacing main artifact <REDACTED_LOCAL_PATH> with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] ------------------< cn.jjq.cinema:cinema-coordinator >------------------
+[INFO] Building cinema-coordinator 0.1.0-SNAPSHOT                         [4/4]
+[INFO]   from cinema-coordinator\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] 2 problems were encountered while building the effective model for org.apache.yetus:audience-annotations:jar:0.5.0 during dependency collection step for project (use -X to see details)
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ cinema-coordinator ---
+[INFO] Deleting <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ cinema-coordinator ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ cinema-coordinator ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 6 source files with javac [debug parameters release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ cinema-coordinator ---
+[INFO] skip non existing resourceDirectory <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ cinema-coordinator ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ cinema-coordinator ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running cn.jjq.cinema.coordinator.LeaderCoordinatorTest
+13:09:03.383 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- Current configuration is at <REDACTED_LOCAL_PATH>
+13:09:03.394 [main] INFO org.apache.zookeeper.server.quorum.QuorumPeerConfig -- Reading configuration from: <REDACTED_LOCAL_PATH>
+13:09:03.403 [main] INFO org.apache.zookeeper.server.quorum.QuorumPeerConfig -- clientPortAddress is 0.0.0.0:0
+13:09:03.403 [main] INFO org.apache.zookeeper.server.quorum.QuorumPeerConfig -- secureClientPort is not set
+13:09:03.404 [main] INFO org.apache.zookeeper.server.quorum.QuorumPeerConfig -- observerMasterPort is not set
+13:09:03.404 [main] INFO org.apache.zookeeper.server.quorum.QuorumPeerConfig -- metricsProvider.className is org.apache.zookeeper.metrics.impl.DefaultMetricsProvider
+13:09:03.405 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- ServerID:-1
+13:09:03.405 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- DataDir:<REDACTED_LOCAL_PATH>
+13:09:03.405 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- Servers:{}
+13:09:03.405 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- ElectionPort:2182
+13:09:03.405 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- SyncLimit:5
+13:09:03.405 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- PeerType:PARTICIPANT
+13:09:03.405 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- Distributed:false
+13:09:03.405 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- SyncEnabled:true
+13:09:03.405 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- MetricsProviderClassName:org.apache.zookeeper.metrics.impl.DefaultMetricsProvider
+13:09:03.405 [main] INFO org.apache.curator.test.ZooKeeperServerEmbeddedAdapter -- Configure ZooKeeperServerEmbeddedAdapter with properties: {localSessionsUpgradingEnabled=false, admin.enableServer=false, dataDir=<REDACTED_LOCAL_PATH>, localSessionsEnabled=false, initLimit=10, clientPort=0, tickTime=1000, 4lw.commands.whitelist=*, syncLimit=5, minSessionTimeout=1000}
+13:09:03.407 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- Running ZK Server in single STANDALONE MODE
+13:09:03.408 [main] INFO org.apache.zookeeper.server.DatadirCleanupManager -- autopurge.snapRetainCount set to 3
+13:09:03.408 [main] INFO org.apache.zookeeper.server.DatadirCleanupManager -- autopurge.purgeInterval set to 0
+13:09:03.408 [main] INFO org.apache.zookeeper.server.DatadirCleanupManager -- Purge task is not scheduled.
+13:09:03.412 [zkservermainrunner] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- ZK server starting
+13:09:03.412 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServerMain -- Starting server
+13:09:03.437 [zkservermainrunner] INFO org.apache.zookeeper.server.ServerMetrics -- ServerMetrics initialized with provider org.apache.zookeeper.metrics.impl.DefaultMetricsProvider@16361b50
+13:09:03.439 [zkservermainrunner] INFO org.apache.zookeeper.server.auth.DigestAuthenticationProvider -- ACL digest algorithm is: SHA1
+13:09:03.440 [zkservermainrunner] INFO org.apache.zookeeper.server.auth.DigestAuthenticationProvider -- zookeeper.DigestAuthenticationProvider.enabled = true
+13:09:03.442 [zkservermainrunner] INFO org.apache.zookeeper.server.persistence.FileTxnSnapLog -- zookeeper.snapshot.trust.empty : false
+13:09:03.489 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- 
+13:09:03.489 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer --   ______                  _                                          
+13:09:03.489 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer --  |___  /                 | |                                         
+13:09:03.491 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer --     / /    ___     ___   | | __   ___    ___   _ __     ___   _ __   
+13:09:03.491 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer --    / /    / _ \   / _ \  | |/ /  / _ \  / _ \ | '_ \   / _ \ | '__|
+13:09:03.491 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer --   / /__  | (_) | | (_) | |   <  |  __/ |  __/ | |_) | |  __/ | |    
+13:09:03.491 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer --  /_____|  \___/   \___/  |_|\_\  \___|  \___| | .__/   \___| |_|
+13:09:03.491 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer --                                               | |                     
+13:09:03.491 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer --                                               |_|                     
+13:09:03.491 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- 
+13:09:03.500 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:zookeeper.version=3.9.2-e454e8c7283100c7caec6dcae2bc82aaecb63023, built on 2024-02-12 20:59 UTC
+13:09:03.500 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:host.name=win-4j40j1ofmqc.tailf7f1bf.ts.net.
+13:09:03.500 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:java.version=17.0.20.1
+13:09:03.500 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:java.vendor=Eclipse Adoptium
+13:09:03.500 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:java.home=<REDACTED_LOCAL_PATH>
+13:09:03.500 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:java.class.path=<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;
+13:09:03.502 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:java.library.path=<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\powershell;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\powershell;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\libheif\libheif\bin;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\jxrlib\jxrlib\bin;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\poppler\Library\bin;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\tectonic;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\bin\override;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> Files\Git\cmd;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> Files\Tailscale\;<REDACTED_LOCAL_PATH> Files\nodejs\;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> Files\WSL\;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> VS Code\bin;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\bin\fallback;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\node\bin;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\git\cmd;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.Codex_26.1120.6357.0_x64__2p2nqsd0c76g0\app\resources;.
+13:09:03.503 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:java.io.tmpdir=<REDACTED_LOCAL_PATH>
+13:09:03.503 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:java.compiler=<NA>
+13:09:03.503 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:os.name=Windows 11
+13:09:03.503 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:os.arch=amd64
+13:09:03.503 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:os.version=10.0
+13:09:03.503 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:user.name=DEV_USER
+13:09:03.503 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:user.home=<REDACTED_LOCAL_PATH>
+13:09:03.503 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:user.dir=<REDACTED_LOCAL_PATH>
+13:09:03.503 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:os.memory.free=230MB
+13:09:03.503 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:os.memory.max=4036MB
+13:09:03.503 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:os.memory.total=254MB
+13:09:03.503 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- zookeeper.enableEagerACLCheck = false
+13:09:03.503 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- zookeeper.digest.enabled = true
+13:09:03.503 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- zookeeper.closeSessionTxn.enabled = true
+13:09:03.503 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- zookeeper.serializeLastProcessedZxid.enabled = true
+13:09:03.503 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- zookeeper.flushDelay = 0 ms
+13:09:03.503 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- zookeeper.maxWriteQueuePollTime = 0 ms
+13:09:03.503 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- zookeeper.maxBatchSize=1000
+13:09:03.503 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- zookeeper.intBufferStartingSizeBytes = 1024
+13:09:03.504 [zkservermainrunner] INFO org.apache.zookeeper.server.BlueThrottle -- Weighed connection throttling is disabled
+13:09:03.504 [zkservermainrunner] INFO org.apache.zookeeper.server.AuthenticationHelper -- zookeeper.enforce.auth.enabled = false
+13:09:03.504 [zkservermainrunner] INFO org.apache.zookeeper.server.AuthenticationHelper -- zookeeper.enforce.auth.schemes = []
+13:09:03.506 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- minSessionTimeout set to 1000 ms
+13:09:03.506 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- maxSessionTimeout set to 20000 ms
+13:09:03.508 [zkservermainrunner] INFO org.apache.zookeeper.server.ResponseCache -- getData response cache size is initialized with value 400.
+13:09:03.509 [zkservermainrunner] INFO org.apache.zookeeper.server.ResponseCache -- getChildren response cache size is initialized with value 400.
+13:09:03.510 [zkservermainrunner] INFO org.apache.zookeeper.server.util.RequestPathMetricsCollector -- zookeeper.pathStats.slotCapacity = 60
+13:09:03.510 [zkservermainrunner] INFO org.apache.zookeeper.server.util.RequestPathMetricsCollector -- zookeeper.pathStats.slotDuration = 15
+13:09:03.510 [zkservermainrunner] INFO org.apache.zookeeper.server.util.RequestPathMetricsCollector -- zookeeper.pathStats.maxDepth = 6
+13:09:03.510 [zkservermainrunner] INFO org.apache.zookeeper.server.util.RequestPathMetricsCollector -- zookeeper.pathStats.initialDelay = 5
+13:09:03.510 [zkservermainrunner] INFO org.apache.zookeeper.server.util.RequestPathMetricsCollector -- zookeeper.pathStats.delay = 5
+13:09:03.510 [zkservermainrunner] INFO org.apache.zookeeper.server.util.RequestPathMetricsCollector -- zookeeper.pathStats.enabled = false
+13:09:03.512 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- The max bytes for all large requests are set to 104857600
+13:09:03.512 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- The large request threshold is set to -1
+13:09:03.512 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Created server with tickTime 1000 ms minSessionTimeout 1000 ms maxSessionTimeout 20000 ms clientPortListenBacklog -1 dataLogdir <REDACTED_LOCAL_PATH> snapdir <REDACTED_LOCAL_PATH>
+13:09:03.519 [zkservermainrunner] INFO org.apache.zookeeper.server.ServerCnxnFactory -- Using org.apache.zookeeper.server.NIOServerCnxnFactory as server connection factory
+13:09:03.540 [zkservermainrunner] WARN org.apache.zookeeper.server.ServerCnxnFactory -- maxCnxns is not configured, using default value 0.
+13:09:03.542 [zkservermainrunner] INFO org.apache.zookeeper.server.NIOServerCnxnFactory -- Configuring NIO connection handler with 10s sessionless connection timeout, 2 selector thread(s), 24 worker threads, and 64 kB direct buffers.
+13:09:03.601 [zkservermainrunner] INFO org.apache.zookeeper.server.NIOServerCnxnFactory -- binding to port 0.0.0.0/0.0.0.0:0
+13:09:03.603 [zkservermainrunner] INFO org.apache.zookeeper.server.NIOServerCnxnFactory -- bound to port /[0:0:0:0:0:0:0:0]:53475
+13:09:03.628 [zkservermainrunner] INFO org.apache.zookeeper.server.watch.WatchManagerFactory -- Using org.apache.zookeeper.server.watch.WatchManager as watch manager
+13:09:03.628 [zkservermainrunner] INFO org.apache.zookeeper.server.watch.WatchManagerFactory -- Using org.apache.zookeeper.server.watch.WatchManager as watch manager
+13:09:03.628 [zkservermainrunner] INFO org.apache.zookeeper.server.ZKDatabase -- zookeeper.snapshotSizeFactor = 0.33
+13:09:03.628 [zkservermainrunner] INFO org.apache.zookeeper.server.ZKDatabase -- zookeeper.commitLogCount=500
+13:09:03.635 [zkservermainrunner] INFO org.apache.zookeeper.server.persistence.SnapStream -- zookeeper.snapshot.compression.method = CHECKED
+13:09:03.637 [zkservermainrunner] INFO org.apache.zookeeper.server.persistence.FileTxnSnapLog -- Snapshotting: 0x0 to <REDACTED_LOCAL_PATH>
+13:09:03.640 [zkservermainrunner] INFO org.apache.zookeeper.server.ZKDatabase -- Snapshot loaded in 11 ms, highest zxid is 0x0, digest is 1371985504
+13:09:03.640 [zkservermainrunner] INFO org.apache.zookeeper.server.persistence.FileTxnSnapLog -- Snapshotting: 0x0 to <REDACTED_LOCAL_PATH>
+13:09:03.642 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Snapshot taken in 1 ms
+13:09:03.653 [zkservermainrunner] INFO org.apache.zookeeper.server.RequestThrottler -- zookeeper.request_throttler.shutdownTimeout = 10000 ms
+13:09:03.653 [ProcessThread(sid:0 cport:53475):] INFO org.apache.zookeeper.server.PrepRequestProcessor -- PrepRequestProcessor (sid:0) started, reconfigEnabled=false
+13:09:03.716 [zkservermainrunner] INFO org.apache.zookeeper.server.ContainerManager -- Using checkIntervalMs=60000 maxPerMinute=10000 maxNeverUsedIntervalMs=0
+13:09:03.716 [zkservermainrunner] INFO org.apache.zookeeper.audit.ZKAuditProvider -- ZooKeeper audit is disabled.
+13:09:03.716 [zkservermainrunner] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- ZK Server started
+13:09:03.824 [main] INFO org.apache.curator.framework.imps.CuratorFrameworkImpl -- Starting
+13:09:03.827 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:zookeeper.version=3.9.2-e454e8c7283100c7caec6dcae2bc82aaecb63023, built on 2024-02-12 20:59 UTC
+13:09:03.827 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:host.name=win-4j40j1ofmqc.tailf7f1bf.ts.net.
+13:09:03.827 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:java.version=17.0.20.1
+13:09:03.827 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:java.vendor=Eclipse Adoptium
+13:09:03.827 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:java.home=<REDACTED_LOCAL_PATH>
+13:09:03.827 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:java.class.path=<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;
+13:09:03.829 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:java.library.path=<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\powershell;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\powershell;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\libheif\libheif\bin;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\jxrlib\jxrlib\bin;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\poppler\Library\bin;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\tectonic;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\bin\override;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> Files\Git\cmd;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> Files\Tailscale\;<REDACTED_LOCAL_PATH> Files\nodejs\;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> Files\WSL\;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> VS Code\bin;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\bin\fallback;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\node\bin;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\git\cmd;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.Codex_26.1120.6357.0_x64__2p2nqsd0c76g0\app\resources;.
+13:09:03.829 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:java.io.tmpdir=<REDACTED_LOCAL_PATH>
+13:09:03.829 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:java.compiler=<NA>
+13:09:03.829 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:os.name=Windows 11
+13:09:03.829 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:os.arch=amd64
+13:09:03.829 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:os.version=10.0
+13:09:03.829 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:user.name=DEV_USER
+13:09:03.829 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:user.home=<REDACTED_LOCAL_PATH>
+13:09:03.829 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:user.dir=<REDACTED_LOCAL_PATH>
+13:09:03.829 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:os.memory.free=231MB
+13:09:03.829 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:os.memory.max=4036MB
+13:09:03.829 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:os.memory.total=254MB
+13:09:03.832 [main] INFO org.apache.zookeeper.ZooKeeper -- Initiating client connection, connectString=127.0.0.1:53475 sessionTimeout=6000 watcher=org.apache.curator.ConnectionState@6a47b187
+13:09:03.848 [main] INFO org.apache.zookeeper.common.X509Util -- Setting -D jdk.tls.rejectClientInitiatedRenegotiation=true to disable client-initiated TLS renegotiation
+13:09:04.138 [main] INFO org.apache.zookeeper.common.X509Util -- Default TLS protocol is TLSv1.3, supported TLS protocols are [TLSv1.3, TLSv1.2, TLSv1.1, TLSv1, SSLv3, SSLv2Hello]
+13:09:04.140 [main] INFO org.apache.zookeeper.ClientCnxnSocket -- jute.maxbuffer value is 1048575 Bytes
+13:09:04.146 [main] INFO org.apache.zookeeper.ClientCnxn -- zookeeper.request.timeout value is 0. feature enabled=false
+13:09:04.149 [main-SendThread(127.0.0.1:53475)] INFO org.apache.zookeeper.ClientCnxn -- Opening socket connection to server 127.0.0.1/127.0.0.1:53475.
+13:09:04.149 [main-SendThread(127.0.0.1:53475)] INFO org.apache.zookeeper.ClientCnxn -- SASL config status: Will not attempt to authenticate using SASL (unknown error)
+13:09:04.152 [main-SendThread(127.0.0.1:53475)] INFO org.apache.zookeeper.ClientCnxn -- Socket connection established, initiating session, client: /127.0.0.1:53476, server: 127.0.0.1/127.0.0.1:53475
+13:09:04.154 [main] INFO org.apache.curator.framework.imps.CuratorFrameworkImpl -- Default schema
+13:09:04.154 [main] INFO cn.jjq.cinema.coordinator.LeaderCoordinator -- instance=test-A election started; waiting for ZooKeeper
+13:09:04.154 [main] INFO org.apache.curator.framework.imps.CuratorFrameworkImpl -- Starting
+13:09:04.155 [main] INFO org.apache.zookeeper.ZooKeeper -- Initiating client connection, connectString=127.0.0.1:53475 sessionTimeout=6000 watcher=org.apache.curator.ConnectionState@22875539
+13:09:04.155 [main] INFO org.apache.zookeeper.ClientCnxnSocket -- jute.maxbuffer value is 1048575 Bytes
+13:09:04.157 [main] INFO org.apache.zookeeper.ClientCnxn -- zookeeper.request.timeout value is 0. feature enabled=false
+13:09:04.157 [main] INFO org.apache.curator.framework.imps.CuratorFrameworkImpl -- Default schema
+13:09:04.158 [main] INFO cn.jjq.cinema.coordinator.LeaderCoordinator -- instance=test-B election started; waiting for ZooKeeper
+13:09:04.158 [main-SendThread(127.0.0.1:53475)] INFO org.apache.zookeeper.ClientCnxn -- Opening socket connection to server 127.0.0.1/127.0.0.1:53475.
+13:09:04.158 [main-SendThread(127.0.0.1:53475)] INFO org.apache.zookeeper.ClientCnxn -- SASL config status: Will not attempt to authenticate using SASL (unknown error)
+13:09:04.158 [main-SendThread(127.0.0.1:53475)] INFO org.apache.zookeeper.ClientCnxn -- Socket connection established, initiating session, client: /127.0.0.1:53477, server: 127.0.0.1/127.0.0.1:53475
+13:09:04.159 [SyncThread:0] INFO org.apache.zookeeper.server.persistence.FileTxnLog -- Creating new log file: log.1
+13:09:04.171 [main-SendThread(127.0.0.1:53475)] INFO org.apache.zookeeper.ClientCnxn -- Session establishment complete on server 127.0.0.1/127.0.0.1:53475, session id = 0x10008dc0b370000, negotiated timeout = 6000
+13:09:04.171 [main-SendThread(127.0.0.1:53475)] INFO org.apache.zookeeper.ClientCnxn -- Session establishment complete on server 127.0.0.1/127.0.0.1:53475, session id = 0x10008dc0b370001, negotiated timeout = 6000
+13:09:04.174 [main-EventThread] INFO org.apache.curator.framework.state.ConnectionStateManager -- State change: CONNECTED
+13:09:04.174 [main-EventThread] INFO org.apache.curator.framework.state.ConnectionStateManager -- State change: CONNECTED
+13:09:04.177 [Curator-ConnectionStateManager-0] INFO cn.jjq.cinema.coordinator.LeaderCoordinator -- instance=test-A ZooKeeper state=CONNECTED
+13:09:04.177 [Curator-ConnectionStateManager-0] INFO cn.jjq.cinema.coordinator.LeaderCoordinator -- instance=test-B ZooKeeper state=CONNECTED
+13:09:04.187 [main-EventThread] INFO org.apache.curator.framework.imps.EnsembleTracker -- New config event received: {}
+13:09:04.187 [main-EventThread] INFO org.apache.curator.framework.imps.EnsembleTracker -- New config event received: {}
+13:09:04.187 [main-EventThread] INFO org.apache.curator.framework.imps.EnsembleTracker -- New config event received: {}
+13:09:04.187 [main-EventThread] INFO org.apache.curator.framework.imps.EnsembleTracker -- New config event received: {}
+13:09:04.228 [main-EventThread] INFO cn.jjq.cinema.coordinator.LeaderCoordinator -- instance=test-B role=LEADER
+13:09:04.259 [main] INFO cn.jjq.cinema.coordinator.ReconciliationScheduler -- instance=test-A role=FOLLOWER scan=skipped
+13:09:04.261 [main] INFO cn.jjq.cinema.coordinator.ReconciliationScheduler -- instance=test-B role=LEADER requestId=reconcile-1795842544 scanned=0 repaired=0 skipped=0
+13:09:04.265 [Curator-Framework-0] INFO org.apache.curator.framework.imps.CuratorFrameworkImpl -- backgroundOperationsLoop exiting
+13:09:04.274 [main-EventThread] INFO cn.jjq.cinema.coordinator.LeaderCoordinator -- instance=test-A role=LEADER
+13:09:04.376 [main] INFO org.apache.zookeeper.ZooKeeper -- Session: 0x10008dc0b370001 closed
+13:09:04.376 [main-EventThread] INFO org.apache.zookeeper.ClientCnxn -- EventThread shut down for session: 0x10008dc0b370001
+13:09:04.376 [main] INFO cn.jjq.cinema.coordinator.ReconciliationScheduler -- instance=test-A role=LEADER requestId=reconcile-1795842544 scanned=0 repaired=0 skipped=0
+13:09:04.376 [Curator-Framework-0] INFO org.apache.curator.framework.imps.CuratorFrameworkImpl -- backgroundOperationsLoop exiting
+13:09:04.482 [main] INFO org.apache.zookeeper.ZooKeeper -- Session: 0x10008dc0b370000 closed
+13:09:04.482 [main-EventThread] INFO org.apache.zookeeper.ClientCnxn -- EventThread shut down for session: 0x10008dc0b370000
+13:09:04.483 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- Stopping ZK Server
+13:09:04.483 [ConnnectionExpirer] INFO org.apache.zookeeper.server.NIOServerCnxnFactory -- ConnnectionExpirerThread interrupted
+13:09:04.483 [NIOServerCxnFactory.AcceptThread:0.0.0.0/0.0.0.0:0] INFO org.apache.zookeeper.server.NIOServerCnxnFactory -- accept thread exitted run method
+13:09:04.483 [NIOServerCxnFactory.SelectorThread-1] INFO org.apache.zookeeper.server.NIOServerCnxnFactory -- selector thread exitted run method
+13:09:04.484 [NIOServerCxnFactory.SelectorThread-0] INFO org.apache.zookeeper.server.NIOServerCnxnFactory -- selector thread exitted run method
+13:09:04.484 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- shutting down
+13:09:04.484 [zkservermainrunner] INFO org.apache.zookeeper.server.RequestThrottler -- Shutting down
+13:09:04.484 [RequestThrottler] INFO org.apache.zookeeper.server.RequestThrottler -- Draining request throttler queue
+13:09:04.484 [RequestThrottler] INFO org.apache.zookeeper.server.RequestThrottler -- RequestThrottler shutdown. Dropped 0 requests
+13:09:04.484 [zkservermainrunner] INFO org.apache.zookeeper.server.SessionTrackerImpl -- Shutting down
+13:09:04.484 [zkservermainrunner] INFO org.apache.zookeeper.server.PrepRequestProcessor -- Shutting down
+13:09:04.484 [zkservermainrunner] INFO org.apache.zookeeper.server.SyncRequestProcessor -- Shutting down
+13:09:04.486 [SyncThread:0] INFO org.apache.zookeeper.server.SyncRequestProcessor -- SyncRequestProcessor exited!
+13:09:04.486 [ProcessThread(sid:0 cport:53475):] INFO org.apache.zookeeper.server.PrepRequestProcessor -- PrepRequestProcessor exited loop!
+13:09:04.486 [zkservermainrunner] INFO org.apache.zookeeper.server.FinalRequestProcessor -- shutdown of request processor complete
+13:09:04.499 [zkservermainrunner] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- ZK server died. Requesting stop on JVM
+13:09:04.662 [main] INFO cn.jjq.cinema.coordinator.OrderReconciliationClient -- dry-run reconcile requestId=reconcile-demo-001 batchSize=100
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.498 s -- in cn.jjq.cinema.coordinator.LeaderCoordinatorTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ cinema-coordinator ---
+[INFO] Building jar: <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] --- spring-boot:3.2.9:repackage (default) @ cinema-coordinator ---
+[INFO] Replacing main artifact <REDACTED_LOCAL_PATH> with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to <REDACTED_LOCAL_PATH>
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for cinema-jjq 0.1.0-SNAPSHOT:
+[INFO] 
+[INFO] cinema-jjq ......................................... SUCCESS [  0.565 s]
+[INFO] cinema-schedule-service ............................ SUCCESS [ 34.368 s]
+[INFO] cinema-consumer-demo ............................... SUCCESS [  4.220 s]
+[INFO] cinema-coordinator ................................. SUCCESS [  4.957 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  45.750 s
+[INFO] Finished at: 2026-11-28T13:09:05+08:00
+[INFO] ------------------------------------------------------------------------

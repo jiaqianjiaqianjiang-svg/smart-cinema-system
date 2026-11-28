@@ -1,0 +1,7 @@
+{
+  "backupPath": "<WORKSPACE>\\_local_tools\\cinema-backups\\round3-before-20261128-142732.sql",
+  "bytes": 8827,
+  "sha256": "d69e4a0869ee01e6b060052373e86267a98ec32b1590525a3ee582cda8cabf67",
+  "preflight": "counts\t(SELECT COUNT(*) FROM movie)\t(SELECT COUNT(*) FROM hall)\t(SELECT COUNT(*) FROM showtime)\ncounts\t10\t10\t16\nclearance_conflict\tid\tid\thall_id\nclearance_conflict\t1\t2\t1\nclearance_conflict\t4\t5\t1\nclearance_conflict\t7\t8\t3\nclearance_conflict\t10\t11\t5\nclearance_conflict\t14\t15\t10\n",
+  "policy": "preserve historical rows; grandfather any existing bounds/clearance conflicts; enforce new rules for new writes"
+}

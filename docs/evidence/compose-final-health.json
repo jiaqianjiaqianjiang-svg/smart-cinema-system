@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-11-27T15:09:27",
+  "containerCount": 8,
+  "allRunning": true,
+  "mysql": "healthy",
+  "nacos": "healthy",
+  "schedule": "UP",
+  "consumer": "UP",
+  "discoveredSchedulePort": 8081,
+  "coordinatorA": {
+    "instanceId": "A",
+    "role": "LEADER",
+    "lastSuccessfulRequestId": "reconcile-59858778"
+  },
+  "coordinatorB": {
+    "instanceId": "B",
+    "role": "FOLLOWER",
+    "lastSuccessfulRequestId": null
+  }
+}

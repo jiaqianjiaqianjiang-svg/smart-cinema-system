@@ -1,0 +1,83 @@
+schedule-1  | 2026-11-27T06:52:47.916Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback12.LogbackNacosLoggingAdapterBuilder
+schedule-1  | 2026-11-27T06:52:47.926Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapterBuilder
+schedule-1  | 2026-11-27T06:52:47.927Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapter match ch.qos.logback.classic.Logger success.
+schedule-1  | 2026-11-27T06:52:47.937Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.log4j2.Log4j2NacosLoggingAdapterBuilder
+schedule-1  | 
+schedule-1  |   .   ____          _            __ _ _
+schedule-1  |  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+schedule-1  | ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+schedule-1  |  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+schedule-1  |   '  |____| .__|_| |_|_| |_\__, | / / / /
+schedule-1  |  =========|_|==============|___/=/_/_/_/
+schedule-1  |  :: Spring Boot ::                (v3.2.9)
+schedule-1  | 
+schedule-1  | 2026-11-27T06:52:48.158Z  INFO 1 --- [cinema-schedule-service] [           main] c.j.cinema.schedule.ScheduleApplication  : Starting ScheduleApplication using Java 17.0.20.1 with PID 1 (/app/app.jar started by root in /app)
+schedule-1  | 2026-11-27T06:52:48.159Z  INFO 1 --- [cinema-schedule-service] [           main] c.j.cinema.schedule.ScheduleApplication  : No active profile set, falling back to 1 default profile: "default"
+schedule-1  | 2026-11-27T06:52:49.252Z  INFO 1 --- [cinema-schedule-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=9076db2c-2046-3dd2-8830-e4955e1cd844
+schedule-1  | 2026-11-27T06:52:49.764Z  INFO 1 --- [cinema-schedule-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+schedule-1  | 2026-11-27T06:52:49.776Z  INFO 1 --- [cinema-schedule-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+consumer-1  | 2026-11-27T06:52:47.713Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback12.LogbackNacosLoggingAdapterBuilder
+schedule-1  | 2026-11-27T06:52:49.777Z  INFO 1 --- [cinema-schedule-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.28]
+consumer-1  | 2026-11-27T06:52:47.733Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapterBuilder
+schedule-1  | 2026-11-27T06:52:49.859Z  INFO 1 --- [cinema-schedule-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+consumer-1  | 2026-11-27T06:52:47.734Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapter match ch.qos.logback.classic.Logger success.
+schedule-1  | 2026-11-27T06:52:49.860Z  INFO 1 --- [cinema-schedule-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1658 ms
+consumer-1  | 2026-11-27T06:52:47.741Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.log4j2.Log4j2NacosLoggingAdapterBuilder
+consumer-1  | 
+consumer-1  |   .   ____          _            __ _ _
+consumer-1  |  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+consumer-1  | ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+consumer-1  |  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+schedule-1  | INFO: Sentinel log output type is: file
+schedule-1  | INFO: Sentinel log charset is: utf-8
+schedule-1  | INFO: Sentinel log base directory is: /root/logs/csp/
+schedule-1  | INFO: Sentinel log name use pid is: false
+consumer-1  |   '  |____| .__|_| |_|_| |_\__, | / / / /
+schedule-1  | INFO: Sentinel log level is: INFO
+consumer-1  |  =========|_|==============|___/=/_/_/_/
+consumer-1  |  :: Spring Boot ::                (v3.2.9)
+consumer-1  | 
+consumer-1  | 2026-11-27T06:52:47.922Z  INFO 1 --- [cinema-consumer-demo] [           main] c.j.cinema.consumer.ConsumerApplication  : Starting ConsumerApplication using Java 17.0.20.1 with PID 1 (/app/app.jar started by root in /app)
+schedule-1  | 2026-11-27T06:52:50.382Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.c.sentinel.SentinelWebMvcConfigurer  : [Sentinel Starter] register SentinelWebInterceptor with urlPatterns: [/**].
+consumer-1  | 2026-11-27T06:52:47.923Z  INFO 1 --- [cinema-consumer-demo] [           main] c.j.cinema.consumer.ConsumerApplication  : No active profile set, falling back to 1 default profile: "default"
+consumer-1  | 2026-11-27T06:52:48.924Z  INFO 1 --- [cinema-consumer-demo] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=0b631a6d-97ed-30ed-b3ce-ffaf1185584e
+schedule-1  | 2026-11-27T06:52:51.262Z  INFO 1 --- [cinema-schedule-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+consumer-1  | 2026-11-27T06:52:48.969Z  WARN 1 --- [cinema-consumer-demo] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+consumer-1  | 2026-11-27T06:52:48.971Z  WARN 1 --- [cinema-consumer-demo] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+consumer-1  | 2026-11-27T06:52:49.158Z  INFO 1 --- [cinema-consumer-demo] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8082 (http)
+consumer-1  | 2026-11-27T06:52:49.169Z  INFO 1 --- [cinema-consumer-demo] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+schedule-1  | 2026-11-27T06:52:51.324Z  INFO 1 --- [cinema-schedule-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path ''
+schedule-1  | 2026-11-27T06:52:51.358Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.n.p.a.s.c.ClientAuthPluginManager    : [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.impl.NacosClientAuthServiceImpl success.
+consumer-1  | 2026-11-27T06:52:49.169Z  INFO 1 --- [cinema-consumer-demo] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.28]
+schedule-1  | 2026-11-27T06:52:51.359Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.n.p.a.s.c.ClientAuthPluginManager    : [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.ram.RamClientAuthServiceImpl success.
+consumer-1  | 2026-11-27T06:52:49.198Z  INFO 1 --- [cinema-consumer-demo] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+schedule-1  | 2026-11-27T06:52:51.875Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.n.c.a.AbstractAbilityControlManager  : Ready to get current node abilities...
+schedule-1  | 2026-11-27T06:52:51.876Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.n.c.a.AbstractAbilityControlManager  : Ready to initialize current node abilities, support modes: [SDK_CLIENT]
+schedule-1  | 2026-11-27T06:52:51.877Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.n.c.a.AbstractAbilityControlManager  : Initialize current abilities finish...
+schedule-1  | 2026-11-27T06:52:51.877Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.n.c.a.d.NacosAbilityManagerHolder    : [AbilityControlManager] Successfully initialize AbilityControlManager
+consumer-1  | 2026-11-27T06:52:49.199Z  INFO 1 --- [cinema-consumer-demo] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1205 ms
+consumer-1  | 2026-11-27T06:52:49.879Z  INFO 1 --- [cinema-consumer-demo] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+schedule-1  | 2026-11-27T06:52:51.916Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP cinema-schedule-service 192.0.2.1:8081 register finished
+consumer-1  | 2026-11-27T06:52:49.978Z  INFO 1 --- [cinema-consumer-demo] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8082 (http) with context path ''
+schedule-1  | 2026-11-27T06:52:51.932Z  INFO 1 --- [cinema-schedule-service] [           main] c.j.cinema.schedule.ScheduleApplication  : Started ScheduleApplication in 4.363 seconds (process running for 4.859)
+schedule-1  | 2026-11-27T06:53:35.237Z  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+consumer-1  | 2026-11-27T06:52:50.014Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.n.p.a.s.c.ClientAuthPluginManager    : [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.impl.NacosClientAuthServiceImpl success.
+schedule-1  | 2026-11-27T06:53:35.237Z  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+consumer-1  | 2026-11-27T06:52:50.015Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.n.p.a.s.c.ClientAuthPluginManager    : [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.ram.RamClientAuthServiceImpl success.
+consumer-1  | 2026-11-27T06:52:50.956Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.n.c.a.AbstractAbilityControlManager  : Ready to get current node abilities...
+consumer-1  | 2026-11-27T06:52:50.958Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.n.c.a.AbstractAbilityControlManager  : Ready to initialize current node abilities, support modes: [SDK_CLIENT]
+consumer-1  | 2026-11-27T06:52:50.959Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.n.c.a.AbstractAbilityControlManager  : Initialize current abilities finish...
+consumer-1  | 2026-11-27T06:52:50.960Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.n.c.a.d.NacosAbilityManagerHolder    : [AbilityControlManager] Successfully initialize AbilityControlManager
+schedule-1  | 2026-11-27T06:53:35.239Z  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+consumer-1  | 2026-11-27T06:52:51.108Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP cinema-consumer-demo 192.0.2.2:8082 register finished
+consumer-1  | 2026-11-27T06:52:51.122Z  INFO 1 --- [cinema-consumer-demo] [           main] c.j.cinema.consumer.ConsumerApplication  : Started ConsumerApplication in 3.724 seconds (process running for 4.224)
+consumer-1  | 2026-11-27T06:53:35.686Z  INFO 1 --- [cinema-consumer-demo] [nio-8082-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+consumer-1  | 2026-11-27T06:53:35.687Z  INFO 1 --- [cinema-consumer-demo] [nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+schedule-1  | 2026-11-27T06:53:35.279Z  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-1] c.a.c.s.e.SentinelHealthIndicator        : Find sentinel dashboard server list: [Endpoint{protocol=HTTP, host='sentinel-dashboard, port=8858}]
+consumer-1  | 2026-11-27T06:53:35.688Z  INFO 1 --- [cinema-consumer-demo] [nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+schedule-1  | 2026-11-27T06:53:35.284Z  WARN 1 --- [cinema-schedule-service] [nio-8081-exec-1] c.a.c.s.e.SentinelHealthIndicator        : Sentinel dashboard heartbeat message can't be sent to the dashboard servers [Endpoint{protocol=HTTP, host='sentinel-dashboard, port=8858}] one of them can't be connected
+schedule-1  | 2026-11-27T06:53:35.289Z  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+consumer-1  | 2026-11-27T06:53:35.869Z  WARN 1 --- [cinema-consumer-demo] [nio-8082-exec-5] c.l.c.ServiceInstanceListSupplierBuilder : LoadBalancerCacheManager not available, returning delegate without caching.
+schedule-1  | 2026-11-27T06:53:35.548Z  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-1] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@37b93092
+schedule-1  | 2026-11-27T06:53:35.550Z  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+schedule-1  | 2026-11-27T06:53:42.125Z  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-4] c.a.c.s.e.SentinelHealthIndicator        : Find sentinel dashboard server list: [Endpoint{protocol=HTTP, host='sentinel-dashboard, port=8858}]

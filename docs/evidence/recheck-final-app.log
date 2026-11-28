@@ -1,0 +1,453 @@
+coordinator-b-1  | 2026-11-27T12:44:56.052Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T12:45:26.053Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T12:45:56.053Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T12:46:26.054Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+consumer-1       | 2026-11-27T13:49:03.573Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback12.LogbackNacosLoggingAdapterBuilder
+coordinator-a-1  | 2026-11-27T13:29:55.964Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859539 batchSize=100
+consumer-1       | 2026-11-27T13:49:03.594Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapterBuilder
+coordinator-a-1  | 2026-11-27T13:29:55.964Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859539 scanned=0 repaired=0 skipped=0
+coordinator-a-1  | 2026-11-27T13:30:25.965Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859540 batchSize=100
+coordinator-a-1  | 2026-11-27T13:30:25.965Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859540 scanned=0 repaired=0 skipped=0
+schedule-1       | 2026-11-27T13:49:03.761Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback12.LogbackNacosLoggingAdapterBuilder
+coordinator-a-1  | 2026-11-27T13:30:55.966Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859541 batchSize=100
+schedule-1       | 2026-11-27T13:49:03.768Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapterBuilder
+consumer-1       | 2026-11-27T13:49:03.594Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapter match ch.qos.logback.classic.Logger success.
+schedule-1       | 2026-11-27T13:49:03.769Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapter match ch.qos.logback.classic.Logger success.
+consumer-1       | 2026-11-27T13:49:03.601Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.log4j2.Log4j2NacosLoggingAdapterBuilder
+schedule-1       | 2026-11-27T13:49:03.776Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.log4j2.Log4j2NacosLoggingAdapterBuilder
+coordinator-b-1  | 2026-11-27T12:46:56.054Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+consumer-1       | 
+coordinator-b-1  | 2026-11-27T12:47:26.055Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 
+coordinator-a-1  | 2026-11-27T13:30:55.966Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859541 scanned=0 repaired=0 skipped=0
+coordinator-a-1  | 2026-11-27T13:31:25.966Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859542 batchSize=100
+coordinator-a-1  | 2026-11-27T13:31:25.966Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859542 scanned=0 repaired=0 skipped=0
+coordinator-a-1  | 2026-11-27T13:31:55.967Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859543 batchSize=100
+coordinator-a-1  | 2026-11-27T13:31:55.967Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859543 scanned=0 repaired=0 skipped=0
+coordinator-a-1  | 2026-11-27T13:32:25.968Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859544 batchSize=100
+coordinator-a-1  | 2026-11-27T13:32:25.968Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859544 scanned=0 repaired=0 skipped=0
+consumer-1       |   .   ____          _            __ _ _
+consumer-1       |  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+consumer-1       | ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+consumer-1       |  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+coordinator-b-1  | 2026-11-27T12:47:56.055Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+consumer-1       |   '  |____| .__|_| |_|_| |_\__, | / / / /
+consumer-1       |  =========|_|==============|___/=/_/_/_/
+consumer-1       |  :: Spring Boot ::                (v3.2.9)
+coordinator-b-1  | 2026-11-27T12:48:26.056Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+consumer-1       | 
+coordinator-b-1  | 2026-11-27T12:48:56.057Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T12:49:26.057Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+consumer-1       | 2026-11-27T13:49:03.825Z  INFO 1 --- [cinema-consumer-demo] [           main] c.j.cinema.consumer.ConsumerApplication  : Starting ConsumerApplication using Java 17.0.20.1 with PID 1 (/app/app.jar started by root in /app)
+consumer-1       | 2026-11-27T13:49:03.826Z  INFO 1 --- [cinema-consumer-demo] [           main] c.j.cinema.consumer.ConsumerApplication  : No active profile set, falling back to 1 default profile: "default"
+consumer-1       | 2026-11-27T13:49:04.868Z  INFO 1 --- [cinema-consumer-demo] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=a6259087-a485-3bb8-b8c4-c8ec620380fb
+schedule-1       |   .   ____          _            __ _ _
+consumer-1       | 2026-11-27T13:49:04.924Z  WARN 1 --- [cinema-consumer-demo] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+coordinator-b-1  | 2026-11-27T12:49:56.058Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:32:55.969Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859545 batchSize=100
+coordinator-a-1  | 2026-11-27T13:32:55.969Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859545 scanned=0 repaired=0 skipped=0
+coordinator-a-1  | 2026-11-27T13:33:25.970Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859546 batchSize=100
+schedule-1       |  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+coordinator-a-1  | 2026-11-27T13:33:25.970Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859546 scanned=0 repaired=0 skipped=0
+coordinator-a-1  | 2026-11-27T13:33:55.971Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859547 batchSize=100
+coordinator-b-1  | 2026-11-27T12:50:26.058Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+consumer-1       | 2026-11-27T13:49:04.927Z  WARN 1 --- [cinema-consumer-demo] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+consumer-1       | 2026-11-27T13:49:05.124Z  INFO 1 --- [cinema-consumer-demo] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8082 (http)
+schedule-1       | ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+coordinator-b-1  | 2026-11-27T12:50:56.059Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       |  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+schedule-1       |   '  |____| .__|_| |_|_| |_\__, | / / / /
+coordinator-b-1  | 2026-11-27T12:51:26.059Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       |  =========|_|==============|___/=/_/_/_/
+coordinator-b-1  | 2026-11-27T12:51:56.060Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       |  :: Spring Boot ::                (v3.2.9)
+schedule-1       | 
+coordinator-a-1  | 2026-11-27T13:33:55.971Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859547 scanned=0 repaired=0 skipped=0
+consumer-1       | 2026-11-27T13:49:05.135Z  INFO 1 --- [cinema-consumer-demo] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+coordinator-a-1  | 2026-11-27T13:34:25.971Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859548 batchSize=100
+coordinator-a-1  | 2026-11-27T13:34:25.972Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859548 scanned=0 repaired=0 skipped=0
+coordinator-b-1  | 2026-11-27T12:52:26.060Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:34:55.972Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859549 batchSize=100
+coordinator-a-1  | 2026-11-27T13:34:55.973Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859549 scanned=0 repaired=0 skipped=0
+coordinator-a-1  | 2026-11-27T13:35:25.974Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859550 batchSize=100
+coordinator-b-1  | 2026-11-27T12:52:56.061Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:49:03.981Z  INFO 1 --- [cinema-schedule-service] [           main] c.j.cinema.schedule.ScheduleApplication  : Starting ScheduleApplication using Java 17.0.20.1 with PID 1 (/app/app.jar started by root in /app)
+coordinator-b-1  | 2026-11-27T12:53:26.062Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T12:53:56.062Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:49:03.982Z  INFO 1 --- [cinema-schedule-service] [           main] c.j.cinema.schedule.ScheduleApplication  : No active profile set, falling back to 1 default profile: "default"
+consumer-1       | 2026-11-27T13:49:05.135Z  INFO 1 --- [cinema-consumer-demo] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.28]
+coordinator-a-1  | 2026-11-27T13:35:25.974Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859550 scanned=0 repaired=0 skipped=0
+coordinator-a-1  | 2026-11-27T13:35:55.975Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859551 batchSize=100
+coordinator-a-1  | 2026-11-27T13:35:55.975Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859551 scanned=0 repaired=0 skipped=0
+schedule-1       | 2026-11-27T13:49:05.213Z  INFO 1 --- [cinema-schedule-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=9076db2c-2046-3dd2-8830-e4955e1cd844
+coordinator-a-1  | 2026-11-27T13:36:25.975Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859552 batchSize=100
+schedule-1       | 2026-11-27T13:49:05.922Z  INFO 1 --- [cinema-schedule-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+coordinator-a-1  | 2026-11-27T13:36:25.976Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859552 scanned=0 repaired=0 skipped=0
+schedule-1       | 2026-11-27T13:49:05.933Z  INFO 1 --- [cinema-schedule-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+coordinator-a-1  | 2026-11-27T13:36:55.976Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859553 batchSize=100
+schedule-1       | 2026-11-27T13:49:05.933Z  INFO 1 --- [cinema-schedule-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.28]
+coordinator-b-1  | 2026-11-27T12:54:26.063Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:36:55.976Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859553 scanned=0 repaired=0 skipped=0
+coordinator-b-1  | 2026-11-27T12:54:56.064Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T12:55:26.065Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T12:55:56.065Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T12:56:26.066Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:49:05.974Z  INFO 1 --- [cinema-schedule-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+schedule-1       | 2026-11-27T13:49:05.976Z  INFO 1 --- [cinema-schedule-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1947 ms
+coordinator-b-1  | 2026-11-27T12:56:56.067Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:37:25.977Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859554 batchSize=100
+coordinator-a-1  | 2026-11-27T13:37:25.977Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859554 scanned=0 repaired=0 skipped=0
+schedule-1       | INFO: Sentinel log output type is: file
+schedule-1       | INFO: Sentinel log charset is: utf-8
+coordinator-b-1  | 2026-11-27T12:57:26.067Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+consumer-1       | 2026-11-27T13:49:05.168Z  INFO 1 --- [cinema-consumer-demo] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+coordinator-b-1  | 2026-11-27T12:57:56.067Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | INFO: Sentinel log base directory is: /root/logs/csp/
+consumer-1       | 2026-11-27T13:49:05.169Z  INFO 1 --- [cinema-consumer-demo] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1295 ms
+coordinator-b-1  | 2026-11-27T12:58:26.068Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+consumer-1       | 2026-11-27T13:49:06.053Z  INFO 1 --- [cinema-consumer-demo] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+schedule-1       | INFO: Sentinel log name use pid is: false
+coordinator-b-1  | 2026-11-27T12:58:56.068Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+consumer-1       | 2026-11-27T13:49:06.119Z  INFO 1 --- [cinema-consumer-demo] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8082 (http) with context path ''
+consumer-1       | 2026-11-27T13:49:06.160Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.n.p.a.s.c.ClientAuthPluginManager    : [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.impl.NacosClientAuthServiceImpl success.
+consumer-1       | 2026-11-27T13:49:06.160Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.n.p.a.s.c.ClientAuthPluginManager    : [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.ram.RamClientAuthServiceImpl success.
+consumer-1       | 2026-11-27T13:49:06.758Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.n.c.a.AbstractAbilityControlManager  : Ready to get current node abilities...
+consumer-1       | 2026-11-27T13:49:06.759Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.n.c.a.AbstractAbilityControlManager  : Ready to initialize current node abilities, support modes: [SDK_CLIENT]
+consumer-1       | 2026-11-27T13:49:06.760Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.n.c.a.AbstractAbilityControlManager  : Initialize current abilities finish...
+coordinator-a-1  | 2026-11-27T13:37:55.978Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859555 batchSize=100
+consumer-1       | 2026-11-27T13:49:06.760Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.n.c.a.d.NacosAbilityManagerHolder    : [AbilityControlManager] Successfully initialize AbilityControlManager
+coordinator-a-1  | 2026-11-27T13:37:55.978Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859555 scanned=0 repaired=0 skipped=0
+consumer-1       | 2026-11-27T13:49:06.812Z  INFO 1 --- [cinema-consumer-demo] [           main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP cinema-consumer-demo 192.0.2.4:8082 register finished
+coordinator-a-1  | 2026-11-27T13:38:25.978Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859556 batchSize=100
+schedule-1       | INFO: Sentinel log level is: INFO
+coordinator-a-1  | 2026-11-27T13:38:25.979Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859556 scanned=0 repaired=0 skipped=0
+schedule-1       | 2026-11-27T13:49:06.585Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.c.sentinel.SentinelWebMvcConfigurer  : [Sentinel Starter] register SentinelWebInterceptor with urlPatterns: [/**].
+coordinator-a-1  | 2026-11-27T13:38:55.979Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859557 batchSize=100
+schedule-1       | 2026-11-27T13:49:07.397Z  INFO 1 --- [cinema-schedule-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+consumer-1       | 2026-11-27T13:49:06.830Z  INFO 1 --- [cinema-consumer-demo] [           main] c.j.cinema.consumer.ConsumerApplication  : Started ConsumerApplication in 3.672 seconds (process running for 4.405)
+coordinator-a-1  | 2026-11-27T13:38:55.979Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859557 scanned=0 repaired=0 skipped=0
+consumer-1       | 2026-11-27T13:51:12.777Z  INFO 1 --- [cinema-consumer-demo] [nio-8082-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+schedule-1       | 2026-11-27T13:49:07.489Z  INFO 1 --- [cinema-schedule-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path ''
+consumer-1       | 2026-11-27T13:51:12.778Z  INFO 1 --- [cinema-consumer-demo] [nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+coordinator-b-1  | 2026-11-27T12:59:26.068Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:49:07.534Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.n.p.a.s.c.ClientAuthPluginManager    : [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.impl.NacosClientAuthServiceImpl success.
+coordinator-b-1  | 2026-11-27T12:59:56.069Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:49:07.534Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.n.p.a.s.c.ClientAuthPluginManager    : [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.ram.RamClientAuthServiceImpl success.
+schedule-1       | 2026-11-27T13:49:08.148Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.n.c.a.AbstractAbilityControlManager  : Ready to get current node abilities...
+schedule-1       | 2026-11-27T13:49:08.150Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.n.c.a.AbstractAbilityControlManager  : Ready to initialize current node abilities, support modes: [SDK_CLIENT]
+schedule-1       | 2026-11-27T13:49:08.151Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.n.c.a.AbstractAbilityControlManager  : Initialize current abilities finish...
+coordinator-b-1  | 2026-11-27T13:00:26.069Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:49:08.151Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.n.c.a.d.NacosAbilityManagerHolder    : [AbilityControlManager] Successfully initialize AbilityControlManager
+schedule-1       | 2026-11-27T13:49:08.197Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP cinema-schedule-service 192.0.2.3:8081 register finished
+coordinator-b-1  | 2026-11-27T13:00:56.070Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:49:08.212Z  INFO 1 --- [cinema-schedule-service] [           main] c.j.cinema.schedule.ScheduleApplication  : Started ScheduleApplication in 4.869 seconds (process running for 5.614)
+coordinator-b-1  | 2026-11-27T13:01:26.070Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:49:49.643Z  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+coordinator-a-1  | 2026-11-27T13:39:25.980Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859558 batchSize=100
+consumer-1       | 2026-11-27T13:51:12.780Z  INFO 1 --- [cinema-consumer-demo] [nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+coordinator-a-1  | 2026-11-27T13:39:25.980Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859558 scanned=0 repaired=0 skipped=0
+coordinator-a-1  | 2026-11-27T13:39:55.980Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859559 batchSize=100
+schedule-1       | 2026-11-27T13:49:49.644Z  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+coordinator-b-1  | 2026-11-27T13:01:56.071Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:49:49.647Z  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+schedule-1       | 2026-11-27T13:49:49.758Z  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-2] c.a.c.s.e.SentinelHealthIndicator        : Find sentinel dashboard server list: [Endpoint{protocol=HTTP, host='sentinel-dashboard, port=8858}]
+coordinator-b-1  | 2026-11-27T13:02:26.072Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+consumer-1       | 2026-11-27T13:52:58.781Z  WARN 1 --- [cinema-consumer-demo] [nio-8082-exec-3] c.l.c.ServiceInstanceListSupplierBuilder : LoadBalancerCacheManager not available, returning delegate without caching.
+coordinator-b-1  | 2026-11-27T13:02:56.073Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T13:03:26.074Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:39:55.981Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859559 scanned=0 repaired=0 skipped=0
+coordinator-a-1  | 2026-11-27T13:40:25.982Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859560 batchSize=100
+consumer-1       | 2026-11-27T13:52:58.793Z  WARN 1 --- [cinema-consumer-demo] [nio-8082-exec-3] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: cinema-schedule-service
+schedule-1       | 2026-11-27T13:49:49.762Z  WARN 1 --- [cinema-schedule-service] [nio-8081-exec-2] c.a.c.s.e.SentinelHealthIndicator        : Sentinel dashboard heartbeat message can't be sent to the dashboard servers [Endpoint{protocol=HTTP, host='sentinel-dashboard, port=8858}] one of them can't be connected
+schedule-1       | 2026-11-27T13:49:49.767Z  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-2] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+coordinator-b-1  | 2026-11-27T13:03:56.075Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T13:04:26.076Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T13:04:56.077Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T13:05:26.078Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T13:05:56.079Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T13:06:26.079Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:49:50.015Z  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-2] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@54ed7521
+coordinator-b-1  | 2026-11-27T13:06:56.080Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T13:07:26.080Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T13:07:56.081Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T13:08:26.082Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T13:08:56.083Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T13:09:26.084Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T13:09:56.085Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:49:50.019Z  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-2] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+coordinator-b-1  | 2026-11-27T13:10:26.086Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T13:10:56.087Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T13:11:26.088Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T13:11:56.088Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T13:12:26.090Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T13:12:56.091Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T13:13:26.092Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:50:19.207Z  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-5] c.a.c.s.e.SentinelHealthIndicator        : Find sentinel dashboard server list: [Endpoint{protocol=HTTP, host='sentinel-dashboard, port=8858}]
+schedule-1       | 2026-11-27T13:50:56.551Z  WARN 1 --- [cinema-schedule-service] [io-8081-exec-11] c.j.c.schedule.api.PublicController      : Sentinel blocked showtimes-query movieId=null cinemaId=null hallId=null
+schedule-1       | 2026-11-27T13:50:56.551Z  WARN 1 --- [cinema-schedule-service] [io-8081-exec-13] c.j.c.schedule.api.PublicController      : Sentinel blocked showtimes-query movieId=null cinemaId=null hallId=null
+coordinator-a-1  | 2026-11-27T13:40:25.982Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859560 scanned=0 repaired=0 skipped=0
+coordinator-a-1  | 2026-11-27T13:40:55.982Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859561 batchSize=100
+coordinator-a-1  | 2026-11-27T13:40:55.983Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859561 scanned=0 repaired=0 skipped=0
+coordinator-a-1  | 2026-11-27T13:41:25.983Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859562 batchSize=100
+schedule-1       | 2026-11-27T13:50:56.552Z  WARN 1 --- [cinema-schedule-service] [nio-8081-exec-4] c.j.c.schedule.api.PublicController      : Sentinel blocked showtimes-query movieId=null cinemaId=null hallId=null
+coordinator-b-1  | 2026-11-27T13:13:56.093Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T13:14:26.093Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T13:14:56.094Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T13:15:26.095Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:41:25.983Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859562 scanned=0 repaired=0 skipped=0
+coordinator-b-1  | 2026-11-27T13:15:56.096Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:50:56.551Z  WARN 1 --- [cinema-schedule-service] [nio-8081-exec-8] c.j.c.schedule.api.PublicController      : Sentinel blocked showtimes-query movieId=null cinemaId=null hallId=null
+schedule-1       | 2026-11-27T13:50:56.552Z  WARN 1 --- [cinema-schedule-service] [nio-8081-exec-7] c.j.c.schedule.api.PublicController      : Sentinel blocked showtimes-query movieId=null cinemaId=null hallId=null
+coordinator-a-1  | 2026-11-27T13:41:55.983Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859563 batchSize=100
+schedule-1       | 2026-11-27T13:50:56.552Z  WARN 1 --- [cinema-schedule-service] [nio-8081-exec-1] c.j.c.schedule.api.PublicController      : Sentinel blocked showtimes-query movieId=null cinemaId=null hallId=null
+coordinator-a-1  | 2026-11-27T13:41:55.983Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859563 scanned=0 repaired=0 skipped=0
+schedule-1       | 2026-11-27T13:50:56.551Z  WARN 1 --- [cinema-schedule-service] [io-8081-exec-15] c.j.c.schedule.api.PublicController      : Sentinel blocked showtimes-query movieId=null cinemaId=null hallId=null
+coordinator-b-1  | 2026-11-27T13:16:26.096Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T13:16:56.097Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:42:25.984Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859564 batchSize=100
+coordinator-a-1  | 2026-11-27T13:42:25.984Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859564 scanned=0 repaired=0 skipped=0
+coordinator-a-1  | 2026-11-27T13:42:55.984Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859565 batchSize=100
+coordinator-a-1  | 2026-11-27T13:42:55.984Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859565 scanned=0 repaired=0 skipped=0
+coordinator-b-1  | 2026-11-27T13:17:26.098Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:50:56.552Z  WARN 1 --- [cinema-schedule-service] [nio-8081-exec-5] c.j.c.schedule.api.PublicController      : Sentinel blocked showtimes-query movieId=null cinemaId=null hallId=null
+coordinator-b-1  | 2026-11-27T13:17:56.099Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:50:56.551Z  WARN 1 --- [cinema-schedule-service] [io-8081-exec-14] c.j.c.schedule.api.PublicController      : Sentinel blocked showtimes-query movieId=null cinemaId=null hallId=null
+coordinator-b-1  | 2026-11-27T13:18:26.099Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:50:56.552Z  WARN 1 --- [cinema-schedule-service] [nio-8081-exec-3] c.j.c.schedule.api.PublicController      : Sentinel blocked showtimes-query movieId=null cinemaId=null hallId=null
+coordinator-b-1  | 2026-11-27T13:18:56.100Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T13:19:26.101Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:43:25.985Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859566 batchSize=100
+schedule-1       | 2026-11-27T13:50:56.551Z  WARN 1 --- [cinema-schedule-service] [io-8081-exec-12] c.j.c.schedule.api.PublicController      : Sentinel blocked showtimes-query movieId=null cinemaId=null hallId=null
+coordinator-b-1  | 2026-11-27T13:19:56.102Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:50:56.552Z  WARN 1 --- [cinema-schedule-service] [nio-8081-exec-2] c.j.c.schedule.api.PublicController      : Sentinel blocked showtimes-query movieId=null cinemaId=null hallId=null
+coordinator-b-1  | 2026-11-27T13:20:26.103Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:43:25.985Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859566 scanned=0 repaired=0 skipped=0
+coordinator-b-1  | 2026-11-27T13:20:56.104Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T13:21:26.105Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:50:56.552Z  WARN 1 --- [cinema-schedule-service] [nio-8081-exec-9] c.j.c.schedule.api.PublicController      : Sentinel blocked showtimes-query movieId=null cinemaId=null hallId=null
+coordinator-a-1  | 2026-11-27T13:43:55.986Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859567 batchSize=100
+coordinator-b-1  | 2026-11-27T13:21:56.106Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:43:55.986Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859567 scanned=0 repaired=0 skipped=0
+coordinator-a-1  | 2026-11-27T13:44:25.986Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859568 batchSize=100
+coordinator-b-1  | 2026-11-27T13:22:26.107Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:44:25.987Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859568 scanned=0 repaired=0 skipped=0
+schedule-1       | 2026-11-27T13:50:56.551Z  WARN 1 --- [cinema-schedule-service] [io-8081-exec-10] c.j.c.schedule.api.PublicController      : Sentinel blocked showtimes-query movieId=null cinemaId=null hallId=null
+coordinator-b-1  | 2026-11-27T13:22:56.107Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:50:56.551Z  WARN 1 --- [cinema-schedule-service] [nio-8081-exec-6] c.j.c.schedule.api.PublicController      : Sentinel blocked showtimes-query movieId=null cinemaId=null hallId=null
+schedule-1       | 2026-11-27T13:52:52.294Z  WARN 1 --- [cinema-schedule-service] [      Thread-12] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+coordinator-b-1  | 2026-11-27T13:23:26.108Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:52:52.294Z  WARN 1 --- [cinema-schedule-service] [      Thread-14] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+schedule-1       | 2026-11-27T13:52:52.295Z  WARN 1 --- [cinema-schedule-service] [      Thread-12] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+coordinator-b-1  | 2026-11-27T13:23:56.108Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:44:55.987Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859569 batchSize=100
+coordinator-b-1  | 2026-11-27T13:24:26.109Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:52:52.295Z  WARN 1 --- [cinema-schedule-service] [       Thread-2] c.a.n.common.executor.ThreadPoolManager  : [ThreadPoolManager] Start destroying ThreadPool
+schedule-1       | 2026-11-27T13:52:52.295Z  WARN 1 --- [cinema-schedule-service] [       Thread-2] c.a.n.common.executor.ThreadPoolManager  : [ThreadPoolManager] Destruction of the end
+coordinator-b-1  | 2026-11-27T13:24:56.110Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:52:52.296Z  WARN 1 --- [cinema-schedule-service] [      Thread-14] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+schedule-1       | 2026-11-27T13:52:52.297Z  INFO 1 --- [cinema-schedule-service] [ionShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+schedule-1       | 2026-11-27T13:52:52.305Z  INFO 1 --- [cinema-schedule-service] [ionShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+coordinator-b-1  | 2026-11-27T13:25:26.111Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T13:25:56.112Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:44:55.987Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859569 scanned=0 repaired=0 skipped=0
+schedule-1       | 2026-11-27T13:52:59.865Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback12.LogbackNacosLoggingAdapterBuilder
+coordinator-b-1  | 2026-11-27T13:26:26.113Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:52:59.872Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapterBuilder
+coordinator-b-1  | 2026-11-27T13:26:56.114Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:52:59.873Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapter match ch.qos.logback.classic.Logger success.
+schedule-1       | 2026-11-27T13:52:59.878Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.log4j2.Log4j2NacosLoggingAdapterBuilder
+coordinator-a-1  | 2026-11-27T13:45:25.988Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859570 batchSize=100
+coordinator-a-1  | 2026-11-27T13:45:25.988Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859570 scanned=0 repaired=0 skipped=0
+schedule-1       | 
+coordinator-a-1  | 2026-11-27T13:45:55.988Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859571 batchSize=100
+coordinator-b-1  | 2026-11-27T13:27:26.115Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       |   .   ____          _            __ _ _
+coordinator-a-1  | 2026-11-27T13:45:55.988Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859571 scanned=0 repaired=0 skipped=0
+schedule-1       |  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+coordinator-a-1  | 2026-11-27T13:46:25.989Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859572 batchSize=100
+schedule-1       | ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+coordinator-b-1  | 2026-11-27T13:27:56.115Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T13:28:26.116Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:46:25.990Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859572 scanned=0 repaired=0 skipped=0
+schedule-1       |  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+coordinator-b-1  | 2026-11-27T13:28:56.117Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:46:55.991Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859573 batchSize=100
+coordinator-b-1  | 2026-11-27T13:29:26.118Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T13:29:56.119Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:46:55.991Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859573 scanned=0 repaired=0 skipped=0
+coordinator-b-1  | 2026-11-27T13:30:26.120Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:47:25.992Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859574 batchSize=100
+schedule-1       |   '  |____| .__|_| |_|_| |_\__, | / / / /
+coordinator-a-1  | 2026-11-27T13:47:25.992Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859574 scanned=0 repaired=0 skipped=0
+coordinator-b-1  | 2026-11-27T13:30:56.122Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T13:31:26.123Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:47:55.992Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859575 batchSize=100
+schedule-1       |  =========|_|==============|___/=/_/_/_/
+schedule-1       |  :: Spring Boot ::                (v3.2.9)
+coordinator-b-1  | 2026-11-27T13:31:56.123Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T13:32:26.124Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 
+coordinator-b-1  | 2026-11-27T13:32:56.125Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:53:00.072Z  INFO 1 --- [cinema-schedule-service] [           main] c.j.cinema.schedule.ScheduleApplication  : Starting ScheduleApplication using Java 17.0.20.1 with PID 1 (/app/app.jar started by root in /app)
+coordinator-a-1  | 2026-11-27T13:47:55.992Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859575 scanned=0 repaired=0 skipped=0
+coordinator-a-1  | 2026-11-27T13:48:25.993Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859576 batchSize=100
+coordinator-b-1  | 2026-11-27T13:33:26.126Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:48:25.993Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859576 scanned=0 repaired=0 skipped=0
+coordinator-b-1  | 2026-11-27T13:33:56.127Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:48:55.993Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859577 batchSize=100
+coordinator-b-1  | 2026-11-27T13:34:26.128Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:53:00.074Z  INFO 1 --- [cinema-schedule-service] [           main] c.j.cinema.schedule.ScheduleApplication  : No active profile set, falling back to 1 default profile: "default"
+schedule-1       | 2026-11-27T13:53:01.018Z  INFO 1 --- [cinema-schedule-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=9076db2c-2046-3dd2-8830-e4955e1cd844
+coordinator-b-1  | 2026-11-27T13:34:56.129Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T13:35:26.130Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:48:55.993Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859577 scanned=0 repaired=0 skipped=0
+coordinator-b-1  | 2026-11-27T13:35:56.131Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:49:25.994Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859578 batchSize=100
+coordinator-b-1  | 2026-11-27T13:36:26.132Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:49:25.994Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859578 scanned=0 repaired=0 skipped=0
+schedule-1       | 2026-11-27T13:53:01.509Z  INFO 1 --- [cinema-schedule-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+coordinator-b-1  | 2026-11-27T13:36:56.132Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:53:01.518Z  INFO 1 --- [cinema-schedule-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+coordinator-b-1  | 2026-11-27T13:37:26.133Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:53:01.518Z  INFO 1 --- [cinema-schedule-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.28]
+coordinator-a-1  | 2026-11-27T13:49:55.995Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859579 batchSize=100
+schedule-1       | 2026-11-27T13:53:01.549Z  INFO 1 --- [cinema-schedule-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+schedule-1       | 2026-11-27T13:53:01.550Z  INFO 1 --- [cinema-schedule-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1425 ms
+coordinator-a-1  | 2026-11-27T13:49:55.995Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=LEADER requestId=reconcile-59859579 scanned=0 repaired=0 skipped=0
+coordinator-b-1  | 2026-11-27T13:37:56.134Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:50:22.626Z  INFO 1 --- [cinema-coordinator] [tor-Framework-0] o.a.c.f.imps.CuratorFrameworkImpl        : backgroundOperationsLoop exiting
+coordinator-a-1  | 2026-11-27T13:50:22.754Z  INFO 1 --- [cinema-coordinator] [ionShutdownHook] org.apache.zookeeper.ZooKeeper           : Session: 0x100002620780000 closed
+schedule-1       | INFO: Sentinel log output type is: file
+schedule-1       | INFO: Sentinel log charset is: utf-8
+coordinator-b-1  | 2026-11-27T13:38:26.134Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | INFO: Sentinel log base directory is: /root/logs/csp/
+coordinator-b-1  | 2026-11-27T13:38:56.135Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | INFO: Sentinel log name use pid is: false
+schedule-1       | INFO: Sentinel log level is: INFO
+coordinator-a-1  | 2026-11-27T13:50:22.754Z  INFO 1 --- [cinema-coordinator] [ain-EventThread] org.apache.zookeeper.ClientCnxn          : EventThread shut down for session: 0x100002620780000
+coordinator-a-1  | 
+coordinator-a-1  |   .   ____          _            __ _ _
+coordinator-b-1  | 2026-11-27T13:39:26.136Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  |  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+coordinator-b-1  | 2026-11-27T13:39:56.136Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:53:01.996Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.c.sentinel.SentinelWebMvcConfigurer  : [Sentinel Starter] register SentinelWebInterceptor with urlPatterns: [/**].
+coordinator-b-1  | 2026-11-27T13:40:26.137Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+schedule-1       | 2026-11-27T13:53:02.651Z  INFO 1 --- [cinema-schedule-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+coordinator-a-1  |  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+coordinator-a-1  |   '  |____| .__|_| |_|_| |_\__, | / / / /
+schedule-1       | 2026-11-27T13:53:02.707Z  INFO 1 --- [cinema-schedule-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path ''
+coordinator-a-1  |  =========|_|==============|___/=/_/_/_/
+schedule-1       | 2026-11-27T13:53:02.737Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.n.p.a.s.c.ClientAuthPluginManager    : [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.impl.NacosClientAuthServiceImpl success.
+coordinator-a-1  |  :: Spring Boot ::                (v3.2.9)
+coordinator-a-1  | 
+schedule-1       | 2026-11-27T13:53:02.737Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.n.p.a.s.c.ClientAuthPluginManager    : [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.ram.RamClientAuthServiceImpl success.
+coordinator-a-1  | 2026-11-27T13:50:31.319Z  INFO 1 --- [cinema-coordinator] [           main] c.j.c.c.CoordinatorApplication           : Starting CoordinatorApplication using Java 17.0.20.1 with PID 1 (/app/app.jar started by root in /app)
+coordinator-a-1  | 2026-11-27T13:50:31.321Z  INFO 1 --- [cinema-coordinator] [           main] c.j.c.c.CoordinatorApplication           : No active profile set, falling back to 1 default profile: "default"
+coordinator-a-1  | 2026-11-27T13:50:32.243Z  INFO 1 --- [cinema-coordinator] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8083 (http)
+coordinator-a-1  | 2026-11-27T13:50:32.254Z  INFO 1 --- [cinema-coordinator] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+coordinator-b-1  | 2026-11-27T13:40:56.137Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:50:32.254Z  INFO 1 --- [cinema-coordinator] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.28]
+coordinator-b-1  | 2026-11-27T13:41:26.138Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:50:32.287Z  INFO 1 --- [cinema-coordinator] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+coordinator-a-1  | 2026-11-27T13:50:32.288Z  INFO 1 --- [cinema-coordinator] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 926 ms
+coordinator-b-1  | 2026-11-27T13:41:56.139Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:53:03.243Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.n.c.a.AbstractAbilityControlManager  : Ready to get current node abilities...
+schedule-1       | 2026-11-27T13:53:03.244Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.n.c.a.AbstractAbilityControlManager  : Ready to initialize current node abilities, support modes: [SDK_CLIENT]
+schedule-1       | 2026-11-27T13:53:03.245Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.n.c.a.AbstractAbilityControlManager  : Initialize current abilities finish...
+coordinator-b-1  | 2026-11-27T13:42:26.139Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:50:32.467Z  INFO 1 --- [cinema-coordinator] [           main] o.a.c.f.imps.CuratorFrameworkImpl        : Starting
+coordinator-a-1  | 2026-11-27T13:50:32.472Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:zookeeper.version=3.9.2-e454e8c7283100c7caec6dcae2bc82aaecb63023, built on 2024-02-12 20:59 UTC
+schedule-1       | 2026-11-27T13:53:03.246Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.n.c.a.d.NacosAbilityManagerHolder    : [AbilityControlManager] Successfully initialize AbilityControlManager
+coordinator-b-1  | 2026-11-27T13:42:56.140Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:50:32.472Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:host.name=5a9b05d2a725
+coordinator-b-1  | 2026-11-27T13:43:26.140Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:53:03.357Z  INFO 1 --- [cinema-schedule-service] [           main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP cinema-schedule-service 192.0.2.3:8081 register finished
+schedule-1       | 2026-11-27T13:53:03.375Z  INFO 1 --- [cinema-schedule-service] [           main] c.j.cinema.schedule.ScheduleApplication  : Started ScheduleApplication in 3.806 seconds (process running for 4.232)
+schedule-1       | 2026-11-27T13:54:32.288Z  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+coordinator-b-1  | 2026-11-27T13:43:56.141Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-b-1  | 2026-11-27T13:44:26.143Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:54:32.288Z  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+coordinator-b-1  | 2026-11-27T13:44:56.143Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:54:32.289Z  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+coordinator-b-1  | 2026-11-27T13:45:26.143Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:50:32.472Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.version=17.0.20.1
+schedule-1       | 2026-11-27T13:54:32.325Z  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-1] c.a.c.s.e.SentinelHealthIndicator        : Find sentinel dashboard server list: [Endpoint{protocol=HTTP, host='sentinel-dashboard, port=8858}]
+coordinator-a-1  | 2026-11-27T13:50:32.472Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.vendor=Eclipse Adoptium
+coordinator-a-1  | 2026-11-27T13:50:32.472Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.home=/opt/java/openjdk
+coordinator-a-1  | 2026-11-27T13:50:32.472Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.class.path=/app/app.jar
+schedule-1       | 2026-11-27T13:54:32.330Z  WARN 1 --- [cinema-schedule-service] [nio-8081-exec-1] c.a.c.s.e.SentinelHealthIndicator        : Sentinel dashboard heartbeat message can't be sent to the dashboard servers [Endpoint{protocol=HTTP, host='sentinel-dashboard, port=8858}] one of them can't be connected
+coordinator-a-1  | 2026-11-27T13:50:32.472Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.library.path=/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib
+coordinator-b-1  | 2026-11-27T13:45:56.144Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:54:32.335Z  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+coordinator-b-1  | 2026-11-27T13:46:26.145Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:50:32.472Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.io.tmpdir=/tmp
+schedule-1       | 2026-11-27T13:54:32.559Z  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-1] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@74bebc7
+coordinator-a-1  | 2026-11-27T13:50:32.472Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.compiler=<NA>
+schedule-1       | 2026-11-27T13:54:32.561Z  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+coordinator-b-1  | 2026-11-27T13:46:56.146Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+schedule-1       | 2026-11-27T13:54:33.141Z  INFO 1 --- [cinema-schedule-service] [nio-8081-exec-3] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 361 ms
+coordinator-a-1  | 2026-11-27T13:50:32.472Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.name=Linux
+coordinator-a-1  | 2026-11-27T13:50:32.472Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.arch=amd64
+coordinator-a-1  | 2026-11-27T13:50:32.472Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.version=6.18.58.1-microsoft-standard-WSL2
+coordinator-b-1  | 2026-11-27T13:47:26.148Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:50:32.472Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:user.name=root
+coordinator-b-1  | 2026-11-27T13:47:56.149Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:50:32.472Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:user.home=/root
+coordinator-b-1  | 2026-11-27T13:48:26.149Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:50:32.473Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:user.dir=/app
+coordinator-b-1  | 2026-11-27T13:48:56.150Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:50:32.473Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.memory.free=93MB
+coordinator-b-1  | 2026-11-27T13:49:26.151Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:50:32.473Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.memory.max=371MB
+coordinator-b-1  | 2026-11-27T13:49:56.152Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:50:32.473Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.memory.total=123MB
+coordinator-a-1  | 2026-11-27T13:50:32.474Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Initiating client connection, connectString=zookeeper:2181 sessionTimeout=6000 watcher=org.apache.curator.ConnectionState@1ec22831
+coordinator-a-1  | 2026-11-27T13:50:32.479Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.common.X509Util     : Setting -D jdk.tls.rejectClientInitiatedRenegotiation=true to disable client-initiated TLS renegotiation
+coordinator-b-1  | 2026-11-27T13:50:22.659Z  INFO 1 --- [cinema-coordinator] [ain-EventThread] c.j.c.coordinator.LeaderCoordinator      : instance=B role=LEADER
+coordinator-b-1  | 2026-11-27T13:50:26.153Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859580 batchSize=100
+coordinator-a-1  | 2026-11-27T13:50:32.549Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.common.X509Util     : Default TLS protocol is TLSv1.3, supported TLS protocols are [TLSv1.3, TLSv1.2, TLSv1.1, TLSv1, SSLv3, SSLv2Hello]
+coordinator-b-1  | 2026-11-27T13:50:26.154Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-59859580 scanned=0 repaired=0 skipped=0
+coordinator-a-1  | 2026-11-27T13:50:32.554Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ClientCnxnSocket    : jute.maxbuffer value is 1048575 Bytes
+coordinator-b-1  | 2026-11-27T13:50:56.154Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859581 batchSize=100
+coordinator-a-1  | 2026-11-27T13:50:32.560Z  INFO 1 --- [cinema-coordinator] [           main] org.apache.zookeeper.ClientCnxn          : zookeeper.request.timeout value is 0. feature enabled=false
+coordinator-b-1  | 2026-11-27T13:50:56.155Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-59859581 scanned=0 repaired=0 skipped=0
+coordinator-a-1  | 2026-11-27T13:50:32.564Z  INFO 1 --- [cinema-coordinator] [zookeeper:2181)] org.apache.zookeeper.ClientCnxn          : Opening socket connection to server zookeeper/192.0.2.2:2181.
+coordinator-b-1  | 2026-11-27T13:51:26.155Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859582 batchSize=100
+coordinator-b-1  | 2026-11-27T13:51:26.155Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-59859582 scanned=0 repaired=0 skipped=0
+coordinator-b-1  | 2026-11-27T13:51:56.156Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859583 batchSize=100
+coordinator-b-1  | 2026-11-27T13:51:56.156Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-59859583 scanned=0 repaired=0 skipped=0
+coordinator-a-1  | 2026-11-27T13:50:32.564Z  INFO 1 --- [cinema-coordinator] [zookeeper:2181)] org.apache.zookeeper.ClientCnxn          : SASL config status: Will not attempt to authenticate using SASL (unknown error)
+coordinator-b-1  | 2026-11-27T13:52:26.157Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859584 batchSize=100
+coordinator-b-1  | 2026-11-27T13:52:26.157Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-59859584 scanned=0 repaired=0 skipped=0
+coordinator-b-1  | 2026-11-27T13:52:56.158Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859585 batchSize=100
+coordinator-b-1  | 2026-11-27T13:52:56.158Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-59859585 scanned=0 repaired=0 skipped=0
+coordinator-a-1  | 2026-11-27T13:50:32.568Z  INFO 1 --- [cinema-coordinator] [           main] o.a.c.f.imps.CuratorFrameworkImpl        : Default schema
+coordinator-b-1  | 2026-11-27T13:53:26.158Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859586 batchSize=100
+coordinator-b-1  | 2026-11-27T13:53:26.159Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-59859586 scanned=0 repaired=0 skipped=0
+coordinator-a-1  | 2026-11-27T13:50:32.569Z  INFO 1 --- [cinema-coordinator] [zookeeper:2181)] org.apache.zookeeper.ClientCnxn          : Socket connection established, initiating session, client: /192.0.2.1:39022, server: zookeeper/192.0.2.2:2181
+coordinator-b-1  | 2026-11-27T13:53:56.159Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859587 batchSize=100
+coordinator-b-1  | 2026-11-27T13:53:56.160Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-59859587 scanned=0 repaired=0 skipped=0
+coordinator-a-1  | 2026-11-27T13:50:32.570Z  INFO 1 --- [cinema-coordinator] [           main] c.j.c.coordinator.LeaderCoordinator      : instance=A election started; waiting for ZooKeeper
+coordinator-b-1  | 2026-11-27T13:54:26.160Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-59859588 batchSize=100
+coordinator-a-1  | 2026-11-27T13:50:32.604Z  INFO 1 --- [cinema-coordinator] [zookeeper:2181)] org.apache.zookeeper.ClientCnxn          : Session establishment complete on server zookeeper/192.0.2.2:2181, session id = 0x100002620780002, negotiated timeout = 6000
+coordinator-a-1  | 2026-11-27T13:50:32.608Z  INFO 1 --- [cinema-coordinator] [ain-EventThread] o.a.c.f.state.ConnectionStateManager     : State change: CONNECTED
+coordinator-b-1  | 2026-11-27T13:54:26.160Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=B role=LEADER requestId=reconcile-59859588 scanned=0 repaired=0 skipped=0
+coordinator-a-1  | 2026-11-27T13:50:32.610Z  INFO 1 --- [cinema-coordinator] [nStateManager-0] c.j.c.coordinator.LeaderCoordinator      : instance=A ZooKeeper state=CONNECTED
+coordinator-a-1  | 2026-11-27T13:50:32.613Z  INFO 1 --- [cinema-coordinator] [ain-EventThread] o.a.c.framework.imps.EnsembleTracker     : New config event received: {}
+coordinator-a-1  | 2026-11-27T13:50:32.613Z  INFO 1 --- [cinema-coordinator] [ain-EventThread] o.a.c.framework.imps.EnsembleTracker     : New config event received: {}
+coordinator-a-1  | 2026-11-27T13:50:32.926Z  INFO 1 --- [cinema-coordinator] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+coordinator-a-1  | 2026-11-27T13:50:32.968Z  INFO 1 --- [cinema-coordinator] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8083 (http) with context path ''
+coordinator-a-1  | 2026-11-27T13:50:32.981Z  INFO 1 --- [cinema-coordinator] [           main] c.j.c.c.CoordinatorApplication           : Started CoordinatorApplication in 2.046 seconds (process running for 2.497)
+coordinator-a-1  | 2026-11-27T13:50:32.988Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:50:37.561Z  INFO 1 --- [cinema-coordinator] [nio-8083-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+coordinator-a-1  | 2026-11-27T13:50:37.561Z  INFO 1 --- [cinema-coordinator] [nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+coordinator-a-1  | 2026-11-27T13:50:37.562Z  INFO 1 --- [cinema-coordinator] [nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+coordinator-a-1  | 2026-11-27T13:51:02.994Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:51:32.996Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:52:02.997Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:52:32.999Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:53:03.001Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:53:33.004Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:54:03.006Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=FOLLOWER scan=skipped
+coordinator-a-1  | 2026-11-27T13:54:33.007Z  INFO 1 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=A role=FOLLOWER scan=skipped

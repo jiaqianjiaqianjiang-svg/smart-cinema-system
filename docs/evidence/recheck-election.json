@@ -1,0 +1,28 @@
+{
+  "beforeA": {
+    "instanceId": "A",
+    "role": "LEADER",
+    "lastSuccessfulRequestId": "reconcile-59859579"
+  },
+  "beforeB": {
+    "instanceId": "B",
+    "role": "FOLLOWER",
+    "lastSuccessfulRequestId": null
+  },
+  "stopped": "coordinator-a",
+  "takeover": {
+    "instanceId": "B",
+    "role": "LEADER",
+    "lastSuccessfulRequestId": "reconcile-59859580"
+  },
+  "restoredA": {
+    "instanceId": "A",
+    "role": "FOLLOWER",
+    "lastSuccessfulRequestId": null
+  },
+  "restoredB": {
+    "instanceId": "B",
+    "role": "LEADER",
+    "lastSuccessfulRequestId": "reconcile-59859580"
+  }
+}

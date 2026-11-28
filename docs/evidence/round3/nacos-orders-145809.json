@@ -1,0 +1,8 @@
+{
+  "environment": "real Nacos discovery -> HTTP MOCK order simulator; not formal order integration",
+  "serviceName": "cinema-order-service",
+  "mockIp": "192.0.2.2",
+  "status": "FAIL",
+  "error": "500: java.util.concurrent.ExecutionException: com.alibaba.nacos.consistency.exception.ConsistencyException: The Raft Group [naming_persistent_service_v2] did not find the Leader node",
+  "cleanupError": "500: java.util.concurrent.ExecutionException: com.alibaba.nacos.consistency.exception.ConsistencyException: The Raft Group [naming_persistent_service_v2] did not find the Leader node"
+}

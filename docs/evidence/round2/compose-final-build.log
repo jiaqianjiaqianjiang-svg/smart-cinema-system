@@ -1,0 +1,242 @@
+ Image cinema-jjq-schedule Building 
+ Image cinema-jjq-schedule-b Building 
+ Image cinema-jjq-consumer Building 
+ Image cinema-jjq-sentinel-dashboard Building 
+ Image cinema-jjq-coordinator-b Building 
+ Image cinema-jjq-mock-orders Building 
+ Image cinema-jjq-coordinator-a Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 4.34kB done
+#1 DONE 0.0s
+
+#2 [sentinel-dashboard internal] load build definition from Dockerfile.sentinel
+#2 transferring dockerfile: 446B done
+#2 DONE 0.0s
+
+#3 [schedule internal] load build definition from Dockerfile.app
+#3 transferring dockerfile: 199B 0.0s done
+#3 DONE 0.0s
+
+#4 [schedule internal] load metadata for docker.io/library/eclipse-temurin:17.0.20.1_1-jre
+#4 DONE 0.1s
+
+#5 [coordinator-a internal] load .dockerignore
+#5 transferring context: 224B done
+#5 DONE 0.0s
+
+#6 [coordinator-b 1/3] FROM docker.io/library/eclipse-temurin:17.0.20.1_1-jre@sha256:33de5586014f156ad310ac8e15a671f94b3b57b7699ccfda90bf12e66841e29a
+#6 resolve docker.io/library/eclipse-temurin:17.0.20.1_1-jre@sha256:33de5586014f156ad310ac8e15a671f94b3b57b7699ccfda90bf12e66841e29a 0.0s done
+#6 DONE 0.0s
+
+#7 [coordinator-b internal] load build context
+#7 ...
+
+#8 [sentinel-dashboard 3/3] ADD https://github.com/alibaba/Sentinel/releases/download/1.8.8/sentinel-dashboard-1.8.8.jar /app/sentinel-dashboard.jar
+#8 DONE 1.2s
+
+#9 [sentinel-dashboard 2/3] WORKDIR /app
+#9 CACHED
+
+#10 [sentinel-dashboard 3/3] ADD https://github.com/alibaba/Sentinel/releases/download/1.8.8/sentinel-dashboard-1.8.8.jar /app/sentinel-dashboard.jar
+#10 CACHED
+
+#7 [coordinator-b internal] load build context
+#7 ...
+
+#11 [sentinel-dashboard] exporting to image
+#11 exporting layers done
+#11 exporting manifest sha256:0858ba12b1e002fbddcd5f5f3d649071385b54f66b2eabc50c955ec5cc21412b done
+#11 exporting config sha256:df0729eef82665de092185a6145f8e1426ff8d8cff117ecd3e51c7d8fc29f939 done
+#11 exporting attestation manifest sha256:3812338c4e6277d6377fb4d8699a8d29e155ee4d4292d06248c78923863e150f 0.0s done
+#11 exporting manifest list sha256:2b8a2524f22cb927f6a97344a587184a0f22dc69af64c377c0da9b7c1fbb3dd6 0.0s done
+#11 naming to docker.io/library/cinema-jjq-sentinel-dashboard:latest done
+#11 unpacking to docker.io/library/cinema-jjq-sentinel-dashboard:latest done
+#11 DONE 0.1s
+
+#7 [coordinator-b internal] load build context
+#7 ...
+
+#12 [sentinel-dashboard] resolving provenance for metadata file
+#12 DONE 0.0s
+
+#7 [coordinator-b internal] load build context
+#7 transferring context: 22.62MB 5.0s
+#7 transferring context: 39.51MB 8.7s done
+#7 DONE 8.7s
+
+#13 [schedule-b internal] load build context
+#13 ...
+
+#7 [coordinator-a internal] load build context
+#7 DONE 8.7s
+
+#9 [coordinator-a 2/3] WORKDIR /app
+#9 CACHED
+
+#13 [schedule-b internal] load build context
+#13 ...
+
+#14 [coordinator-a 3/3] COPY cinema-coordinator/target/cinema-coordinator-0.1.0-SNAPSHOT.jar app.jar
+#14 DONE 0.2s
+
+#15 [coordinator-a] exporting to image
+#15 exporting layers
+#15 ...
+
+#16 [consumer internal] load build context
+#16 ...
+
+#13 [schedule-b internal] load build context
+#13 ...
+
+#16 [consumer internal] load build context
+#16 transferring context: 50.23MB 10.3s done
+#16 DONE 10.3s
+
+#13 [schedule-b internal] load build context
+#13 transferring context: 53.03MB 10.5s done
+#13 DONE 10.5s
+
+#17 [consumer 3/3] COPY cinema-consumer-demo/target/cinema-consumer-demo-0.1.0-SNAPSHOT.jar app.jar
+#17 DONE 0.2s
+
+#18 [schedule 3/3] COPY cinema-schedule-service/target/cinema-schedule-service-0.1.0-SNAPSHOT.jar app.jar
+#18 DONE 0.2s
+
+#15 [coordinator-a] exporting to image
+#15 exporting layers 1.4s done
+#15 exporting manifest sha256:43e6fb3ec4cd4d698fd344e24de76b105acd8aca3755506103b3718aba40b46b 0.0s done
+#15 exporting config sha256:694f7ab7c03315fa2b62dffc1f959be5b0b2b36d6b6ef7e03324e90f02e8ab3e 0.1s done
+#15 exporting attestation manifest sha256:4399b28e71df1e1411ad389d4e3b01f1bf69facef42781185e8aa607568c13a1 0.1s done
+#15 exporting manifest list sha256:524495373d97914a8ded0f8938f7f6c23dbf05b0ed3e18904fdd9e6393980f8d 0.1s done
+#15 naming to docker.io/library/cinema-jjq-coordinator-a:latest 0.0s done
+#15 unpacking to docker.io/library/cinema-jjq-coordinator-a:latest
+#15 ...
+
+#18 [schedule 3/3] COPY cinema-schedule-service/target/cinema-schedule-service-0.1.0-SNAPSHOT.jar app.jar
+#18 DONE 0.2s
+
+#19 [schedule-b] exporting to image
+#19 ...
+
+#20 [coordinator-b] exporting to image
+#20 exporting layers 1.4s done
+#20 exporting manifest sha256:02b2e7574bb1f24984262e92bf081beb31cd4f0c59923e6fec0ba0c6d5574f8d 0.1s done
+#20 exporting config sha256:04136b1a32106ca8ed7800623654c11e1c40c0d8699334b83cbcae1ad70a6a03 0.1s done
+#20 exporting attestation manifest sha256:f87f4114faaf7aa359b472550dff365881c9747c5f00b5f9eb6538883b3013e9 0.1s done
+#20 exporting manifest list sha256:b43dd56e639d15b9620053f8aa50404fcc8796d4e3ae5ce8773df36912e8deb2 0.1s done
+#20 naming to docker.io/library/cinema-jjq-coordinator-b:latest 0.0s done
+#20 unpacking to docker.io/library/cinema-jjq-coordinator-b:latest 0.3s done
+#20 DONE 2.1s
+
+#15 [coordinator-a] exporting to image
+#15 unpacking to docker.io/library/cinema-jjq-coordinator-a:latest 0.3s done
+#15 DONE 2.1s
+
+#21 [mock-orders] exporting to image
+#21 exporting layers 1.4s done
+#21 exporting manifest sha256:cc2a93b2306e683bc7046cdc9e1c944e7b2fe7186f54bbdd9863169d3ad1b6a4 0.1s done
+#21 exporting config sha256:1c8d065053aca52a2ec2916eed69ff1415ea7e84d29fdda97de6df3bdbbdb5b2 0.1s done
+#21 exporting attestation manifest sha256:91b87da6dc878cd0ee40994b866f28d25907494322e18a6b243c4194cc29c1f9 0.1s done
+#21 exporting manifest list sha256:d7fc0e5bf3565ba0328c78d65c5080ff1baac40dbae2016b4ba9aecf43f9fd84 0.1s done
+#21 naming to docker.io/library/cinema-jjq-mock-orders:latest 0.0s done
+#21 unpacking to docker.io/library/cinema-jjq-mock-orders:latest 0.3s done
+#21 DONE 2.1s
+
+#22 [coordinator-b] resolving provenance for metadata file
+#22 DONE 0.1s
+
+#23 [coordinator-a] resolving provenance for metadata file
+#23 DONE 0.1s
+
+#24 [schedule] exporting to image
+#24 ...
+
+#25 [mock-orders] resolving provenance for metadata file
+#25 DONE 0.0s
+
+#26 [consumer] exporting to image
+#26 exporting layers 1.5s done
+#26 exporting manifest sha256:9d175a46fcd1cf1c9c13e2eefe3d36700ad2be2c70e473eff1f5f7324c7974e2 0.0s done
+#26 exporting config sha256:585d99de8f9261089b627e1351d25e941cd6b857c9c97c6801f303ae937d3367 0.0s done
+#26 exporting attestation manifest sha256:8cfeed84a9209c75b283c043d805719272ad43422c35768f7fdc5747f3d6ae16 0.0s done
+#26 exporting manifest list sha256:3ce49358c0e6e16aa7f31a959c66ed7be79b840e34c9813fa84e76c112ed9cac
+#26 exporting manifest list sha256:3ce49358c0e6e16aa7f31a959c66ed7be79b840e34c9813fa84e76c112ed9cac 0.0s done
+#26 naming to docker.io/library/cinema-jjq-consumer:latest done
+#26 unpacking to docker.io/library/cinema-jjq-consumer:latest
+#26 unpacking to docker.io/library/cinema-jjq-consumer:latest 0.3s done
+#26 DONE 1.9s
+
+#19 [schedule-b] exporting to image
+#19 exporting layers 1.4s done
+#19 exporting manifest sha256:161952de5a538aeec9687e7e66831ca3db7df628f1d53f61f0588b4b17622378 0.0s done
+#19 exporting config sha256:c9fd6bc7bad0633df8068548fd29cb158a88a563e050b05f0583a1340e4179b9 0.0s done
+#19 exporting attestation manifest sha256:0881da0bfd9ececce974d5a7a3ddf46c2cf794d86034c42c7b57be77c5e02cb1 0.0s done
+#19 exporting manifest list sha256:63393d8475c32b8cb15d57f6c4b16903941b5864685a8f3ae2c14c318cbf5343 0.0s done
+#19 naming to docker.io/library/cinema-jjq-schedule-b:latest done
+#19 unpacking to docker.io/library/cinema-jjq-schedule-b:latest
+#19 unpacking to docker.io/library/cinema-jjq-schedule-b:latest 0.3s done
+#19 DONE 1.9s
+
+#27 [consumer] resolving provenance for metadata file
+#27 DONE 0.0s
+
+#24 [schedule] exporting to image
+#24 exporting layers 1.4s done
+#24 exporting manifest sha256:cff964d6949bfb4205017f45acdf9981ebca92bc629eaf7bc4fbbd3488470656 0.0s done
+#24 exporting config sha256:50040f62c3bf7ca442606ae06b484863ff7b047301d58d6bde8671966787e979 0.0s done
+#24 exporting attestation manifest sha256:13e4dfe8a59a9d3706745081b445423f6805a3489bddf7413856c273de649394 0.0s done
+#24 exporting manifest list sha256:5bcd3b0f74c6651fe987472b6d627c48723508f3e4964ccf74608eb0b331d7cb 0.0s done
+#24 naming to docker.io/library/cinema-jjq-schedule:latest done
+#24 unpacking to docker.io/library/cinema-jjq-schedule:latest 0.3s done
+#24 DONE 1.9s
+
+#28 [schedule-b] resolving provenance for metadata file
+#28 DONE 0.1s
+
+#29 [schedule] resolving provenance for metadata file
+#29 DONE 0.0s
+ Image cinema-jjq-schedule-b Built 
+ Image cinema-jjq-coordinator-a Built 
+ Image cinema-jjq-mock-orders Built 
+ Image cinema-jjq-coordinator-b Built 
+ Image cinema-jjq-schedule Built 
+ Image cinema-jjq-sentinel-dashboard Built 
+ Image cinema-jjq-consumer Built 
+ Container cinema-jjq-mysql-1 Running 
+ Container cinema-jjq-nacos-1 Running 
+ Container cinema-jjq-zookeeper-1 Running 
+ Container cinema-jjq-consumer-1 Recreate 
+ Container cinema-jjq-coordinator-b-1 Recreate 
+ Container cinema-jjq-mock-orders-1 Recreate 
+ Container cinema-jjq-schedule-1 Recreate 
+ Container cinema-jjq-schedule-b-1 Recreate 
+ Container cinema-jjq-sentinel-dashboard-1 Recreate 
+ Container cinema-jjq-coordinator-a-1 Recreate 
+ Container cinema-jjq-coordinator-b-1 Recreated 
+ Container cinema-jjq-coordinator-a-1 Recreated 
+ Container cinema-jjq-mock-orders-1 Recreated 
+ Container cinema-jjq-sentinel-dashboard-1 Recreated 
+ Container cinema-jjq-schedule-b-1 Recreated 
+ Container cinema-jjq-consumer-1 Recreated 
+ Container cinema-jjq-schedule-1 Recreated 
+ Container cinema-jjq-sentinel-dashboard-1 Starting 
+ Container cinema-jjq-zookeeper-1 Waiting 
+ Container cinema-jjq-mysql-1 Waiting 
+ Container cinema-jjq-nacos-1 Waiting 
+ Container cinema-jjq-mock-orders-1 Starting 
+ Container cinema-jjq-mysql-1 Healthy 
+ Container cinema-jjq-zookeeper-1 Healthy 
+ Container cinema-jjq-coordinator-b-1 Starting 
+ Container cinema-jjq-coordinator-a-1 Starting 
+ Container cinema-jjq-nacos-1 Healthy 
+ Container cinema-jjq-consumer-1 Starting 
+ Container cinema-jjq-schedule-1 Starting 
+ Container cinema-jjq-schedule-b-1 Starting 
+ Container cinema-jjq-sentinel-dashboard-1 Started 
+ Container cinema-jjq-mock-orders-1 Started 
+ Container cinema-jjq-coordinator-b-1 Started 
+ Container cinema-jjq-coordinator-a-1 Started 
+ Container cinema-jjq-consumer-1 Started 
+ Container cinema-jjq-schedule-1 Started 
+ Container cinema-jjq-schedule-b-1 Started 

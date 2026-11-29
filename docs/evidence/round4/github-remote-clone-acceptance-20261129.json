@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "date": "2026-11-29",
+  "cloneUrl": "https://github.com/jiaqianjiaqianjiang-svg/smart-cinema-system.git",
+  "anonymousCredentialHelperDisabled": true,
+  "sourceSha": "0e04c1dc07dee462fb2f92e3b8dd8ccc4639fee2",
+  "privateEnvCopied": false,
+  "ownRandomEnvCreated": true,
+  "projectName": "smart-cinema-github-clone-20261129",
+  "portOffset": 20000,
+  "freshDatabaseVolumes": true,
+  "buildExit": 0,
+  "junit": {
+    "tests": 36,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "localBuildCache": "reused course cache originally populated from an empty directory on 2026-11-28; independent cloud first CI fetched dependencies without it",
+  "smoke": "PASS",
+  "containerCount": 8,
+  "remoteBuild": "GitHub Actions separately verifies independent Linux dependency resolution"
+}

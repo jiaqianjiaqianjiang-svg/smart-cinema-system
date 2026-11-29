@@ -1,0 +1,206 @@
+ Image smart-cinema-github-clone-20261129-consumer Building 
+ Image smart-cinema-github-clone-20261129-coordinator-a Building 
+ Image smart-cinema-github-clone-20261129-coordinator-b Building 
+ Image smart-cinema-github-clone-20261129-sentinel-dashboard Building 
+ Image smart-cinema-github-clone-20261129-schedule Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 3.71kB 0.0s done
+#1 DONE 0.0s
+
+#2 [schedule internal] load build definition from Dockerfile.app
+#2 transferring dockerfile: 199B 0.0s done
+#2 DONE 0.1s
+
+#3 [sentinel-dashboard internal] load build definition from Dockerfile.sentinel
+#3 transferring dockerfile: 446B done
+#3 DONE 0.1s
+
+#4 [coordinator-a internal] load metadata for docker.io/library/eclipse-temurin:17.0.20.1_1-jre
+#4 DONE 0.1s
+
+#5 [coordinator-a internal] load .dockerignore
+#5 transferring context: 279B 0.0s done
+#5 DONE 0.1s
+
+#6 [sentinel-dashboard 1/3] FROM docker.io/library/eclipse-temurin:17.0.20.1_1-jre@sha256:33de5586014f156ad310ac8e15a671f94b3b57b7699ccfda90bf12e66841e29a
+#6 resolve docker.io/library/eclipse-temurin:17.0.20.1_1-jre@sha256:33de5586014f156ad310ac8e15a671f94b3b57b7699ccfda90bf12e66841e29a
+#6 resolve docker.io/library/eclipse-temurin:17.0.20.1_1-jre@sha256:33de5586014f156ad310ac8e15a671f94b3b57b7699ccfda90bf12e66841e29a 0.1s done
+#6 DONE 0.1s
+
+#7 [coordinator-b internal] load build context
+#7 ...
+
+#8 [sentinel-dashboard 3/3] ADD https://github.com/alibaba/Sentinel/releases/download/1.8.8/sentinel-dashboard-1.8.8.jar /app/sentinel-dashboard.jar
+#8 DONE 1.8s
+
+#9 [sentinel-dashboard 2/3] WORKDIR /app
+#9 CACHED
+
+#10 [sentinel-dashboard 3/3] ADD https://github.com/alibaba/Sentinel/releases/download/1.8.8/sentinel-dashboard-1.8.8.jar /app/sentinel-dashboard.jar
+#10 CACHED
+
+#7 [coordinator-b internal] load build context
+#7 ...
+
+#11 [sentinel-dashboard] exporting to image
+#11 exporting layers done
+#11 exporting manifest sha256:dca8f109db6609079349fac955829ddcb5fe931e2c95e0db17d008fb25da4293 0.0s done
+#11 exporting config sha256:9c0454b7a4f00935c52cb1380eb5b43ef26a143d7e1e172d52ff5902c11bbfa5 0.0s done
+#11 exporting attestation manifest sha256:17c05f425ece92a8335c66274aab66405e8381d3ac3830b226c561fc84e4d1ed 0.0s done
+#11 exporting manifest list sha256:00786a79c6f96107e330fb6143ccac52d609d93b5342f4b5767873a98a8d06aa 0.0s done
+#11 naming to docker.io/library/smart-cinema-github-clone-20261129-sentinel-dashboard:latest done
+#11 unpacking to docker.io/library/smart-cinema-github-clone-20261129-sentinel-dashboard:latest done
+#11 DONE 0.2s
+
+#7 [coordinator-b internal] load build context
+#7 ...
+
+#12 [sentinel-dashboard] resolving provenance for metadata file
+#12 DONE 0.0s
+
+#7 [coordinator-b internal] load build context
+#7 transferring context: 22.16MB 4.9s
+#7 transferring context: 39.53MB 8.7s done
+#7 DONE 8.8s
+
+#9 [coordinator-b 2/3] WORKDIR /app
+#9 CACHED
+
+#13 [coordinator-b 3/3] COPY backend/cinema-coordinator/target/cinema-coordinator-0.1.0-SNAPSHOT.jar app.jar
+#13 DONE 0.3s
+
+#14 [coordinator-b] exporting to image
+#14 exporting layers
+#14 ...
+
+#15 [consumer internal] load build context
+#15 ...
+
+#16 [schedule internal] load build context
+#16 ...
+
+#15 [consumer internal] load build context
+#15 transferring context: 50.23MB 10.4s done
+#15 DONE 10.6s
+
+#17 [consumer 3/3] COPY backend/cinema-consumer-demo/target/cinema-consumer-demo-0.1.0-SNAPSHOT.jar app.jar
+#17 DONE 0.4s
+
+#18 [consumer] exporting to image
+#18 ...
+
+#19 [coordinator-a] exporting to image
+#19 exporting layers 1.3s done
+#19 exporting manifest sha256:538170d12aaf0b00deedd8fdaf55d54a00355baa929f183df5d39d8cd076cf48 0.0s done
+#19 exporting config sha256:2dec2bed45510d1e54a81a557c9675af00d291f451399911812741b2333b209b 0.0s done
+#19 exporting attestation manifest sha256:a8946245b4c1f02950944155537422bd014a0fd2d54ce46803daf04c3a0dc0b7 0.1s done
+#19 exporting manifest list sha256:61653004ce34dee95d5dd82c69860e38e785d424093e674cb7da57555a33e32f 0.0s done
+#19 naming to docker.io/library/smart-cinema-github-clone-20261129-coordinator-a:latest 0.0s done
+#19 unpacking to docker.io/library/smart-cinema-github-clone-20261129-coordinator-a:latest 0.4s done
+#19 DONE 2.0s
+
+#14 [coordinator-b] exporting to image
+#14 exporting layers 1.3s done
+#14 exporting manifest sha256:d113ac35f1294559dfc5567e1cfbfed6a0081fd4cf2fb3298da6e5a746487e8b 0.0s done
+#14 exporting config sha256:baaf72cc2b76f6c6956ab5d14a73f75de7b9b1693dc43c8cbb35597a36b14737 0.0s done
+#14 exporting attestation manifest sha256:18db47a9960262f879e57f0dc77ab63bbc9069634706f03fb0eb23b7fa29baf5 0.1s done
+#14 exporting manifest list sha256:db04c6cf20c920288b55b007b5b0d4fe5db8bbe4044a5c80ca8f802c4582f6bb 0.0s done
+#14 naming to docker.io/library/smart-cinema-github-clone-20261129-coordinator-b:latest 0.0s done
+#14 unpacking to docker.io/library/smart-cinema-github-clone-20261129-coordinator-b:latest 0.4s done
+#14 DONE 2.0s
+
+#16 [schedule internal] load build context
+#16 transferring context: 63.75MB 11.4s done
+#16 DONE 11.5s
+
+#20 [coordinator-a] resolving provenance for metadata file
+#20 DONE 0.1s
+
+#21 [coordinator-b] resolving provenance for metadata file
+#21 DONE 0.0s
+
+#22 [schedule 3/3] COPY backend/cinema-schedule-service/target/cinema-schedule-service-0.1.0-SNAPSHOT.jar app.jar
+#22 DONE 0.2s
+
+#18 [consumer] exporting to image
+#18 exporting layers 1.6s done
+#18 exporting manifest sha256:7528618f6180cbc8f44348545aa79ccb0950b7138d29d1c3cb5d6b32fcb69cc2 0.0s done
+#18 exporting config sha256:325a7df0228ca419721f63c0d9932411c1dc0d1f8ca358a58ae9eb00c4ca607c 0.0s done
+#18 exporting attestation manifest sha256:fe1e756156e1cfde97c71582336a8346f90d19256751ed38eacd78d401e70df3 0.0s done
+#18 exporting manifest list sha256:5be7700411c4e6078c9d283ba1e79eb165e20721e2bbe933983e10e067bbfd93 0.0s done
+#18 naming to docker.io/library/smart-cinema-github-clone-20261129-consumer:latest
+#18 naming to docker.io/library/smart-cinema-github-clone-20261129-consumer:latest done
+#18 unpacking to docker.io/library/smart-cinema-github-clone-20261129-consumer:latest
+#18 unpacking to docker.io/library/smart-cinema-github-clone-20261129-consumer:latest 0.3s done
+#18 DONE 2.0s
+
+#23 [consumer] resolving provenance for metadata file
+#23 DONE 0.0s
+
+#24 [schedule] exporting to image
+#24 exporting layers 1.6s done
+#24 exporting manifest sha256:ca6e4993eb4627b1e4d041e71ced82ea2bf5b515f58837f5a2f1001ccab70e94 0.0s done
+#24 exporting config sha256:911ea6214935f42211364d9a31955e67f8702bcfad3aed785f2be6d5fbe1331d 0.0s done
+#24 exporting attestation manifest sha256:7691544671c7aaec1e2badc2ec640b6f7bd38ae7efd2c112e58a251de7cd4bec 0.0s done
+#24 exporting manifest list sha256:8503640dce40538ad71825874944521823f9194ee4cde926e0966766dfd9114a 0.0s done
+#24 naming to docker.io/library/smart-cinema-github-clone-20261129-schedule:latest
+#24 naming to docker.io/library/smart-cinema-github-clone-20261129-schedule:latest done
+#24 unpacking to docker.io/library/smart-cinema-github-clone-20261129-schedule:latest
+#24 unpacking to docker.io/library/smart-cinema-github-clone-20261129-schedule:latest 0.3s done
+#24 DONE 2.1s
+
+#25 [schedule] resolving provenance for metadata file
+#25 DONE 0.0s
+ Image smart-cinema-github-clone-20261129-consumer Built 
+ Image smart-cinema-github-clone-20261129-coordinator-a Built 
+ Image smart-cinema-github-clone-20261129-coordinator-b Built 
+ Image smart-cinema-github-clone-20261129-schedule Built 
+ Image smart-cinema-github-clone-20261129-sentinel-dashboard Built 
+ Network smart-cinema-github-clone-20261129_default Creating 
+ Volume smart-cinema-github-clone-20261129_mysql-data Creating 
+ Volume smart-cinema-github-clone-20261129_zk-data Creating 
+ Volume smart-cinema-github-clone-20261129_nacos-data Creating 
+ Volume smart-cinema-github-clone-20261129_zk-log Creating 
+ Volume smart-cinema-github-clone-20261129_zk-data Created 
+ Volume smart-cinema-github-clone-20261129_mysql-data Created 
+ Volume smart-cinema-github-clone-20261129_zk-log Created 
+ Volume smart-cinema-github-clone-20261129_nacos-data Created 
+ Network smart-cinema-github-clone-20261129_default Created 
+ Container smart-cinema-github-clone-20261129-sentinel-dashboard-1 Creating 
+ Container smart-cinema-github-clone-20261129-mysql-1 Creating 
+ Container smart-cinema-github-clone-20261129-zookeeper-1 Creating 
+ Container smart-cinema-github-clone-20261129-nacos-1 Creating 
+ Container smart-cinema-github-clone-20261129-nacos-1 Created 
+ Container smart-cinema-github-clone-20261129-consumer-1 Creating 
+ Container smart-cinema-github-clone-20261129-zookeeper-1 Created 
+ Container smart-cinema-github-clone-20261129-coordinator-a-1 Creating 
+ Container smart-cinema-github-clone-20261129-coordinator-b-1 Creating 
+ Container smart-cinema-github-clone-20261129-mysql-1 Created 
+ Container smart-cinema-github-clone-20261129-schedule-1 Creating 
+ Container smart-cinema-github-clone-20261129-sentinel-dashboard-1 Created 
+ Container smart-cinema-github-clone-20261129-consumer-1 Created 
+ Container smart-cinema-github-clone-20261129-schedule-1 Created 
+ Container smart-cinema-github-clone-20261129-coordinator-b-1 Created 
+ Container smart-cinema-github-clone-20261129-coordinator-a-1 Created 
+ Container smart-cinema-github-clone-20261129-mysql-1 Starting 
+ Container smart-cinema-github-clone-20261129-sentinel-dashboard-1 Starting 
+ Container smart-cinema-github-clone-20261129-zookeeper-1 Starting 
+ Container smart-cinema-github-clone-20261129-nacos-1 Starting 
+ Container smart-cinema-github-clone-20261129-mysql-1 Started 
+ Container smart-cinema-github-clone-20261129-mysql-1 Waiting 
+ Container smart-cinema-github-clone-20261129-sentinel-dashboard-1 Started 
+ Container smart-cinema-github-clone-20261129-zookeeper-1 Started 
+ Container smart-cinema-github-clone-20261129-zookeeper-1 Waiting 
+ Container smart-cinema-github-clone-20261129-nacos-1 Started 
+ Container smart-cinema-github-clone-20261129-nacos-1 Waiting 
+ Container smart-cinema-github-clone-20261129-mysql-1 Healthy 
+ Container smart-cinema-github-clone-20261129-zookeeper-1 Healthy 
+ Container smart-cinema-github-clone-20261129-coordinator-b-1 Starting 
+ Container smart-cinema-github-clone-20261129-coordinator-a-1 Starting 
+ Container smart-cinema-github-clone-20261129-coordinator-b-1 Started 
+ Container smart-cinema-github-clone-20261129-coordinator-a-1 Started 
+ Container smart-cinema-github-clone-20261129-nacos-1 Healthy 
+ Container smart-cinema-github-clone-20261129-consumer-1 Starting 
+ Container smart-cinema-github-clone-20261129-schedule-1 Starting 
+ Container smart-cinema-github-clone-20261129-consumer-1 Started 
+ Container smart-cinema-github-clone-20261129-schedule-1 Started 

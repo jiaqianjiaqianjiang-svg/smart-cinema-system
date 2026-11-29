@@ -1,10 +1,12 @@
-# 第四阶段交付记录（2026-11-28）
+# 第四阶段交付记录（2026-11-28—2026-11-29）
+
+2026-11-29最新状态：GitHub公开发布、三分支/基线标签、真实云端36项测试、匿名远程Clone构建及八服务运行验收均已完成，main保护已配置。新增证据位于evidence/round4/，文件名含github或20261129。下文保留11月28日检查点与失败修复记录，末尾为远程发布实测明细。
 
 ## 范围与当前状态
 
 本轮迁移既有个人模块为公共Monorepo，未重写业务，未引入正式订单/认证/检票/前端。原个人工程位于相邻cinema-jjq目录，源码、私有.env和数据库均独立保留。
 
-GitHub计划地址为 https://github.com/jiaqianjiaqianjiang-svg/smart-cinema-system ，个人账号jiaqianjiaqianjiang-svg。**截至本次本地交付提交，GitHub CLI授权仍待所有者在网页完成，因此尚未创建或推送远程仓库；不能把计划地址当成已存在仓库。** Actions、远程分支/保护、远程Clone验收尚待授权后执行。账号、隐私和结果以本文件后续追加的实际远程验收为准。
+GitHub地址为 https://github.com/jiaqianjiaqianjiang-svg/smart-cinema-system ，个人账号jiaqianjiaqianjiang-svg，Public。2026-11-28本地交付时网页授权尚未完成，当时未创建或推送远程库、未执行Actions/远程Clone；2026-11-29所有者授权后已补齐，具体结果见后续追加的实际远程验收，未将本机测试冒充云端运行。
 
 第三轮没有既有Git历史。本次在脱敏完整源码上诚实建立基线提交 `a7a0da956d1b63fdd26fa40eaff20d0fd8602ce7`，已创建本地附注标签 `v0.3.0-jjq`；该标签保持原三模块根布局。第二个提交迁移backend布局。当前准确SHA用 `git log -1 --format=%H` 获取，避免在提交内引用自身不存在的SHA。
 
@@ -67,3 +69,27 @@ GitHub计划地址为 https://github.com/jiaqianjiaqianjiang-svg/smart-cinema-sy
 新增收尾临时验收曾误以为initialize503后仍为NOT_OPEN，实际既有reserve逻辑先关闭销售并预留版本，故为CLOSED，安全语义未改变。两次失败记录final-unconnected-guard-failed*.json保留；核对源码后单独检查新建NOT_OPEN、失败后CLOSED/NONE/initializedVersion=-1、使用最新version仍因未初始化返回409、公众404，全部通过。未改Java业务或原36项测试及断言来迎合此临时脚本。
 
 最终源码清单与审计会在本地收尾提交更新；如尚未登录，下一步由所有者执行GitHub CLI网页设备登录（不发送密码或Token），之后继续建仓、普通推送三分支/标签、检查Actions、设置简单main保护、远程URL独立Clone复测。未手动邀请任何Collaborator。
+
+
+## 2026-11-29远程发布与独立验证
+
+- 所属个人账号jiaqianjiaqianjiang-svg（ID 286536549）；仓库 https://github.com/jiaqianjiaqianjiang-svg/smart-cinema-system ，API确认visibility=public/private=false，未创建Organization，原来同名仓库404，未覆盖任何仓库。
+- 已普通推送main、integration、feat/jjq-schedule，基线附注标签v0.3.0-jjq指向a7a0da956d1b63fdd26fa40eaff20d0fd8602ce7。未强推，未邀请Collaborators；其余五条分支由成员接受所有者手动邀请后自行创建。
+- 首次真实Actions运行：https://github.com/jiaqianjiaqianjiang-svg/smart-cinema-system/actions/runs/46227410922 。事件workflow_dispatch，head=f43adebd0a159612d3783629e458fdda6773b39a，GitHub托管ubuntu-24.04/Temurin17；下载实际Surefire artifact统计36项、失败0/错误0/跳过0。没有.env或本地依赖缓存。原始云端日志脱敏副本github-actions-46227410922.log、统计github-actions-junit-46227410922.json均保留。
+- 最初两次push未出现自动运行记录，未将其解释为成功；新增手动入口并实际运行以上CI。后续push/PR触发情况将在后续证据追加；不猜测原因、不用手动触发冒充push事件。
+- CI成功后通过GitHub API配置main保护：PR；required context=Java 17 / Maven verify（GitHub Actions app 15368）；禁止force push/分支删除；解决会话；审批人数0，不强制管理员与最新基线，以便小组正常合并。完整回执main-protection-response-20261129.json保留。后续开发仍须PR/测试，不以所有者权限绕过正常流程。
+- 以credential.helper为空、GIT_TERMINAL_PROMPT=0匿名从真正GitHub URL Clone到全新目录，source=0e04c1dc07dee462fb2f92e3b8dd8ccc4639fee2。按README构建，36项全部通过，总用时1分06秒；本地复用了11月28日从空目录下载的课程缓存以节省重复下载，独立云端CI另行证实无需该缓存。GitHubClone未复制原.env，setup_env生成新随机密码，独立项目smart-cinema-github-clone-20261129/端口+20000/空MySQL与Nacos卷。
+- 远程Clone的八服务全healthy；排期/消费者/双协调器readiness、电影/影院/场次查询、Nacos真实消费者HTTP及唯一Leader烟测PASS。证据github-remote-clone-acceptance-20261129.json、github-remote-clone-smoke-20261129.json、github-clone-containers-20261129.json、github-clone-verify-20261129.log。
+- 运行验证后停止远程Clone容器（保留卷），恢复公共工作目录默认八服务；原cinema-jjq环境和数据库未用于远程Clone测试。新目录本机私有.env仍为smart-cinema-round4、端口+10000，其他组员按README默认端口/本人独立.env运行，不复制本机配置。
+- 当前main仍是已验证个人模块的初始集成，其他五人业务尚未迁入；订单事务/锁/退款幂等、正式认证、票券检票、前端与Kubernetes待各负责人完成。API/表归属、主库协同冻结或独立库协议等待确认事项保持不变。
+
+本阶段没有部署公共业务服务器或完整售票系统。最终分支/SHA以git log及远程分支为准，当前个人分支feat/jjq-schedule；后续以已完成的任务提交和PR同步，不提交每次临时修改。
+
+
+### 自动触发观测与初始PR
+
+当前个人提交84743b0f03a37232b99164f74bf9dad6bb407919再次实际通过云端CI：https://github.com/jiaqianjiaqianjiang-svg/smart-cinema-system/actions/runs/46228066049 。个人发布PR为 https://github.com/jiaqianjiaqianjiang-svg/smart-cinema-system/pull/1 ，仅包含本人协作配置、文档及证据，已检查无Java业务/测试删除和其他成员代码。初始导入按PR进入integration，再PR到main，不直接强推或绕过保护。
+
+已核对YAML的push(main/integration/feat/**)及pull_request(main/integration)配置、Actions启用/工作流active；当前环境中多次push和PR创建仍未出现自动事件。包括使用本人OAuth Git凭据的推送也未观察到自动运行，原因尚未确定。以上两次success均为workflow_dispatch，不宣称自动push/PR触发已实测成功。这是本轮保留的问题；后续在GitHub界面排查账号/事件限制，期间用手动入口核对同SHA并保留真实结果，不能把无run视为通过。未引入额外服务器/Webhook/Jenkins来掩盖限制，也未放宽Java测试或必需检查。
+
+公开范围、历史审计、分支保护、远程Clone和两种运行模式已有真实证据。正常成员加入步骤与六条分支映射见CONTRIBUTING/AGENTS；完整群消息见group-chat-message.md。最新分支/SHA以GitHub和git rev-parse HEAD为准，观察快照github-publication-observation-20261129.json只是采集时刻，不冒充后续合并后的最新SHA。

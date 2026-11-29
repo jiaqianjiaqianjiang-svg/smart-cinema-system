@@ -1,0 +1,32 @@
+{
+  "observedAt": "2026-11-29",
+  "owner": "jiaqianjiaqianjiang-svg",
+  "visibility": "public",
+  "htmlUrl": "https://github.com/jiaqianjiaqianjiang-svg/smart-cinema-system",
+  "defaultBranch": "main",
+  "branchesAtObservation": [
+    {
+      "name": "feat/jjq-schedule",
+      "sha": "84743b0f03a37232b99164f74bf9dad6bb407919"
+    },
+    {
+      "name": "integration",
+      "sha": "0e04c1dc07dee462fb2f92e3b8dd8ccc4639fee2"
+    },
+    {
+      "name": "main",
+      "sha": "0e04c1dc07dee462fb2f92e3b8dd8ccc4639fee2"
+    }
+  ],
+  "reviewedPersonalPullRequest": "https://github.com/jiaqianjiaqianjiang-svg/smart-cinema-system/pull/1",
+  "verifiedCurrentFeatureRun": {
+    "id": 46228066049,
+    "event": "workflow_dispatch",
+    "headSha": "84743b0f03a37232b99164f74bf9dad6bb407919",
+    "status": "completed",
+    "conclusion": "success",
+    "htmlUrl": "https://github.com/jiaqianjiaqianjiang-svg/smart-cinema-system/actions/runs/46228066049"
+  },
+  "automaticTriggerObservation": "push and pull_request configured in YAML; no automatic run observed after initial pushes and PR creation; workflow_dispatch runs succeeded; cause not established",
+  "collaboratorsInvited": false
+}

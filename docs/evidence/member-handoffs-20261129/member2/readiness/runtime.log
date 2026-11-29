@@ -1,0 +1,50 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.5)
+
+2026-11-29T15:47:56.593+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=o.h.validator.internal.util.Version HV000001: Hibernate Validator 8.0.1.Final
+2026-11-29T15:47:56.763+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=edu.cinema.auth.AuthApplication Starting AuthApplication v1.0.0 using Java 17.0.20.1 with PID 38116 (<REDACTED_LOCAL_PATH> started by DEV_USER in <REDACTED_LOCAL_PATH>)
+2026-11-29T15:47:56.764+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=edu.cinema.auth.AuthApplication The following 1 profile is active: "dev"
+2026-11-29T15:48:01.713+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=o.s.b.w.e.tomcat.TomcatWebServer Tomcat initialized with port 28992 (http)
+2026-11-29T15:48:01.784+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=o.a.coyote.http11.Http11NioProtocol Initializing ProtocolHandler ["http-nio-127.0.0.1-28992"]
+2026-11-29T15:48:01.806+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=o.a.catalina.core.StandardService Starting service [Tomcat]
+2026-11-29T15:48:01.806+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=o.a.catalina.core.StandardEngine Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-11-29T15:48:01.987+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=o.a.c.c.C.[Tomcat].[localhost].[/] Initializing Spring embedded WebApplicationContext
+2026-11-29T15:48:01.988+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=o.s.b.w.s.c.ServletWebServerApplicationContext Root WebApplicationContext: initialization completed in 5092 ms
+2026-11-29T15:48:02.640+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=com.zaxxer.hikari.HikariDataSource HikariPool-1 - Starting...
+2026-11-29T15:48:03.352+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=com.zaxxer.hikari.pool.HikariPool HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:cinema_dev user=SA
+2026-11-29T15:48:03.369+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=com.zaxxer.hikari.HikariDataSource HikariPool-1 - Start completed.
+2026-11-29T15:48:05.357+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=o.s.b.a.e.web.EndpointLinksResolver Exposing 1 endpoint beneath base path '/actuator'
+2026-11-29T15:48:06.124+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=o.a.coyote.http11.Http11NioProtocol Starting ProtocolHandler ["http-nio-127.0.0.1-28992"]
+2026-11-29T15:48:06.283+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=o.s.b.w.e.tomcat.TomcatWebServer Tomcat started on port 28992 (http) with context path '/'
+2026-11-29T15:48:06.335+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=edu.cinema.auth.AuthApplication Started AuthApplication in 13.078 seconds (process running for 15.665)
+2026-11-29T15:48:06.631+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=o.a.c.c.C.[Tomcat].[localhost].[/] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-29T15:48:06.631+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=o.s.web.servlet.DispatcherServlet Initializing Servlet 'dispatcherServlet'
+2026-11-29T15:48:06.633+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=o.s.web.servlet.DispatcherServlet Completed initialization in 2 ms
+2026-11-29T15:48:06.890+08:00 level=INFO service=cinema-auth-service traceId=member2-real-http-smoke orderId=none logger=e.cinema.observability.TraceFilter http_request method=GET status=503 durationMs=252
+2026-11-29T15:48:07.221+08:00 level=INFO service=cinema-auth-service traceId=member2-real-http-smoke orderId=none logger=e.cinema.observability.TraceFilter http_request method=GET status=503 durationMs=4
+2026-11-29T15:48:07.530+08:00 level=INFO service=cinema-auth-service traceId=member2-real-http-smoke orderId=none logger=e.cinema.observability.TraceFilter http_request method=GET status=200 durationMs=5
+2026-11-29T15:48:07.579+08:00 level=INFO service=cinema-auth-service traceId=member2-real-http-smoke orderId=none logger=e.cinema.observability.TraceFilter http_request method=GET status=200 durationMs=28
+2026-11-29T15:48:07.616+08:00 level=INFO service=cinema-auth-service traceId=member2-real-http-smoke orderId=none logger=e.cinema.observability.TraceFilter http_request method=GET status=401 durationMs=33
+2026-11-29T15:48:08.514+08:00 level=INFO service=cinema-auth-service traceId=member2-real-http-smoke orderId=none logger=edu.cinema.auth.AuthController login_success userId=1 role=USER
+2026-11-29T15:48:08.523+08:00 level=INFO service=cinema-auth-service traceId=member2-real-http-smoke orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=903
+2026-11-29T15:48:08.573+08:00 level=INFO service=cinema-auth-service traceId=member2-real-http-smoke orderId=none logger=e.cinema.observability.TraceFilter http_request method=GET status=200 durationMs=26
+2026-11-29T15:48:08.842+08:00 level=INFO service=cinema-auth-service traceId=member2-real-http-smoke orderId=none logger=edu.cinema.auth.AuthController login_success userId=3 role=ADMIN
+2026-11-29T15:48:08.843+08:00 level=INFO service=cinema-auth-service traceId=member2-real-http-smoke orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=249
+2026-11-29T15:48:08.849+08:00 level=INFO service=cinema-auth-service traceId=member2-real-http-smoke orderId=none logger=e.cinema.observability.TraceFilter http_request method=GET status=200 durationMs=3
+2026-11-29T15:48:09.126+08:00 level=WARN service=cinema-auth-service traceId=member2-real-http-smoke orderId=none logger=edu.cinema.auth.AuthController login_failed reason=bad_credentials
+2026-11-29T15:48:09.131+08:00 level=INFO service=cinema-auth-service traceId=member2-real-http-smoke orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=401 durationMs=280
+2026-11-29T15:48:09.406+08:00 level=INFO service=cinema-auth-service traceId=member2-real-http-smoke orderId=none logger=edu.cinema.auth.AuthController registration_success userId=4 role=USER
+2026-11-29T15:48:09.409+08:00 level=INFO service=cinema-auth-service traceId=member2-real-http-smoke orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=201 durationMs=272
+2026-11-29T15:48:09.721+08:00 level=INFO service=cinema-auth-service traceId=member2-real-http-smoke orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=409 durationMs=309
+2026-11-29T15:48:09.735+08:00 level=INFO service=cinema-auth-service traceId=member2-real-http-smoke orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=400 durationMs=10
+2026-11-29T15:48:09.748+08:00 level=INFO service=cinema-auth-service traceId=member2-real-http-smoke orderId=none logger=e.cinema.observability.TraceFilter http_request method=GET status=401 durationMs=6
+2026-11-29T15:48:09.771+08:00 level=INFO service=cinema-auth-service traceId=member2-real-http-smoke orderId=none logger=e.cinema.observability.TraceFilter http_request method=GET status=403 durationMs=20
+2026-11-29T15:48:09.781+08:00 level=INFO service=cinema-auth-service traceId=member2-real-http-smoke orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=403 durationMs=6
+2026-11-29T15:48:09.794+08:00 level=INFO service=cinema-auth-service traceId=member2-real-http-smoke orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=401 durationMs=9

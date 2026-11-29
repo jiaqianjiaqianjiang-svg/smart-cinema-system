@@ -19,3 +19,6 @@
 6. 不强推、不擅自删别人模块，不高频自动提交临时编辑。冲突保持双方业务含义，不能确认时找模块负责人。
 
 首次明确授权的稳定基线导入可以初始化main/tag；不伪造更早历史。后续代码修改按个人分支流程执行。
+
+
+2026-11-29交接导入补充：backend/member2（认证/安全/日志）与backend/member5（独立Shiro检票）保留成员自己的Boot3.3.5父POM；上面的3.2.9基线约束针对原三个模块，不要为统一而擅自改新成员版本。联合检查用 `mvn -f backend/pom.xml -Pteam-handoff clean verify` 和 `python scripts/test_summary.py --include-handoffs`，默认构建仍为原三模块。先读docs/member2-member5-import.md，保持Shiro与Security进程边界，不自动执行新增成员SQL或接入正式业务。组员原外部测试跳过状态必须如实保留，不能标成全组集成通过。

@@ -1,0 +1,52 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.5)
+
+2026-11-29T15:43:21.397+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=o.h.validator.internal.util.Version HV000001: Hibernate Validator 8.0.1.Final
+2026-11-29T15:43:21.470+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=edu.cinema.auth.AuthApplication Starting AuthApplication v1.0.0 using Java 17.0.20.1 with PID 26340 (<REDACTED_LOCAL_PATH> started by DEV_USER in <REDACTED_LOCAL_PATH>)
+2026-11-29T15:43:21.472+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=edu.cinema.auth.AuthApplication The following 1 profile is active: "dev"
+2026-11-29T15:43:25.128+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=o.s.b.w.e.tomcat.TomcatWebServer Tomcat initialized with port 28992 (http)
+2026-11-29T15:43:25.161+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=o.a.coyote.http11.Http11NioProtocol Initializing ProtocolHandler ["http-nio-127.0.0.1-28992"]
+2026-11-29T15:43:25.182+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=o.a.catalina.core.StandardService Starting service [Tomcat]
+2026-11-29T15:43:25.182+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=o.a.catalina.core.StandardEngine Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-11-29T15:43:25.307+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=o.a.c.c.C.[Tomcat].[localhost].[/] Initializing Spring embedded WebApplicationContext
+2026-11-29T15:43:25.308+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=o.s.b.w.s.c.ServletWebServerApplicationContext Root WebApplicationContext: initialization completed in 3790 ms
+2026-11-29T15:43:26.247+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=com.zaxxer.hikari.HikariDataSource HikariPool-1 - Starting...
+2026-11-29T15:43:27.552+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=com.zaxxer.hikari.pool.HikariPool HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:cinema_dev user=SA
+2026-11-29T15:43:27.619+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=com.zaxxer.hikari.HikariDataSource HikariPool-1 - Start completed.
+2026-11-29T15:43:31.929+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=o.s.b.a.e.web.EndpointLinksResolver Exposing 1 endpoint beneath base path '/actuator'
+2026-11-29T15:43:33.050+08:00 level=WARN service=cinema-auth-service traceId=none orderId=none logger=o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext Exception encountered during context initialization - cancelling refresh attempt: java.lang.IllegalStateException: Management-specific server address cannot be configured as the management server is not listening on a separate port
+2026-11-29T15:43:33.053+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=com.zaxxer.hikari.HikariDataSource HikariPool-1 - Shutdown initiated...
+2026-11-29T15:43:33.057+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=com.zaxxer.hikari.HikariDataSource HikariPool-1 - Shutdown completed.
+2026-11-29T15:43:33.060+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=o.a.catalina.core.StandardService Stopping service [Tomcat]
+2026-11-29T15:43:33.197+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=o.s.b.a.l.ConditionEvaluationReportLogger 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-11-29T15:43:33.387+08:00 level=ERROR service=cinema-auth-service traceId=none orderId=none logger=o.s.boot.SpringApplication Application run failed
+java.lang.IllegalStateException: Management-specific server address cannot be configured as the management server is not listening on a separate port
+	at org.springframework.util.Assert.state(Assert.java:76)
+	at org.springframework.boot.actuate.autoconfigure.web.server.ManagementContextAutoConfiguration$SameManagementContextConfiguration.verifyAddressConfiguration(ManagementContextAutoConfiguration.java:78)
+	at org.springframework.boot.actuate.autoconfigure.web.server.ManagementContextAutoConfiguration$SameManagementContextConfiguration.afterSingletonsInstantiated(ManagementContextAutoConfiguration.java:64)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:986)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:971)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:625)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at edu.cinema.auth.AuthApplication.main(AuthApplication.java:6)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:102)
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:64)
+	at org.springframework.boot.loader.launch.JarLauncher.main(JarLauncher.java:40)

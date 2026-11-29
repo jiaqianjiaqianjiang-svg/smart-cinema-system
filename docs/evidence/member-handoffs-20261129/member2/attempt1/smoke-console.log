@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "<REDACTED_LOCAL_PATH>", line 104, in <module>
+    main()
+    ~~~~^^
+  File "<REDACTED_LOCAL_PATH>", line 60, in main
+    raise RuntimeError('Application exited; inspect evidence/runtime.log')
+RuntimeError: Application exited; inspect evidence/runtime.log

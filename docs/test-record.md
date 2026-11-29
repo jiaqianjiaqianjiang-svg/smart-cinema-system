@@ -1,3 +1,7 @@
+# 成员2与成员5导入追加（2026-11-29）
+
+Java17、Maven3.9.11在可选-Pteam-handoff reactor执行clean verify，10个reactor项目均成功。实际JUnit共68项：64通过、4跳过、失败0/错误0；其中原36项全部通过，成员2为23通过/3外部环境未配置跳过，成员5为5通过/1原@Disabled外部测试跳过。原Java与POM源码未修改，原ZIP校验55+76项全部通过。命令、环境、原始/本次证据区别及后续HTTP冒烟结果见[交接验收](evidence/member-handoffs-20261129/acceptance.md)。
+
 2026-11-29收尾：integration真实CI 46228370703成功，但PR检查列表为空，main必需状态门禁拒绝合并。保留失败/拒绝证据，最终仅暂缓GitHub强制状态关联，PR/禁强推/禁删保留；原Java测试未修改，继续实际运行并审查CI，不使用管理员绕过或人工成功状态。详见pr-ci-association-issue-20261129.json。
 
 2026-11-29补充：个人提交84743b0云端运行46228066049通过，事件为workflow_dispatch。多次push/PR未观察到自动运行，配置/Actions启用状态已检查，原因未定；不得将手动结果标为自动。见round4-delivery末节及github-publication-observation-20261129.json。

@@ -1,0 +1,58 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.5)
+
+2026-11-29T15:47:56.542+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.h.validator.internal.util.Version HV000001: Hibernate Validator 8.0.1.Final
+2026-11-29T15:47:56.725+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=e.cinema.checkin.CheckinApplication Starting CheckinApplication v1.0.0 using Java 17.0.20.1 with PID 6060 (<REDACTED_LOCAL_PATH> started by DEV_USER in <REDACTED_LOCAL_PATH>)
+2026-11-29T15:47:56.726+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=e.cinema.checkin.CheckinApplication The following 1 profile is active: "dev"
+2026-11-29T15:48:00.173+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.s.d.r.c.RepositoryConfigurationDelegate Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-29T15:48:00.318+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.s.d.r.c.RepositoryConfigurationDelegate Finished Spring Data repository scanning in 136 ms. Found 3 JPA repository interfaces.
+2026-11-29T15:48:02.803+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.s.b.w.e.tomcat.TomcatWebServer Tomcat initialized with port 28993 (http)
+2026-11-29T15:48:02.840+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.a.coyote.http11.Http11NioProtocol Initializing ProtocolHandler ["http-nio-127.0.0.1-28993"]
+2026-11-29T15:48:02.847+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.a.catalina.core.StandardService Starting service [Tomcat]
+2026-11-29T15:48:02.847+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.a.catalina.core.StandardEngine Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-11-29T15:48:02.963+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.a.c.c.C.[Tomcat].[localhost].[/] Initializing Spring embedded WebApplicationContext
+2026-11-29T15:48:02.964+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.s.b.w.s.c.ServletWebServerApplicationContext Root WebApplicationContext: initialization completed in 6122 ms
+2026-11-29T15:48:03.848+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.h.jpa.internal.util.LogHelper HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-11-29T15:48:04.201+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=org.hibernate.Version HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-11-29T15:48:04.352+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.h.c.i.RegionFactoryInitiator HHH000026: Second-level cache disabled
+2026-11-29T15:48:05.619+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.s.o.j.p.SpringPersistenceUnitInfo No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-29T15:48:05.810+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=com.zaxxer.hikari.HikariDataSource HikariPool-1 - Starting...
+2026-11-29T15:48:06.393+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=com.zaxxer.hikari.pool.HikariPool HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:cinema_checkin user=SA
+2026-11-29T15:48:06.394+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=com.zaxxer.hikari.HikariDataSource HikariPool-1 - Start completed.
+2026-11-29T15:48:06.540+08:00 level=WARN service=cinema-checkin-service traceId=none orderId=none logger=org.hibernate.orm.deprecation HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-11-29T15:48:08.921+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.h.e.t.j.p.i.JtaPlatformInitiator HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-29T15:48:08.992+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.s.o.j.LocalContainerEntityManagerFactoryBean Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-29T15:48:10.820+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.s.d.j.r.query.QueryEnhancerFactory Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-11-29T15:48:12.592+08:00 level=WARN service=cinema-checkin-service traceId=none orderId=none logger=o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-11-29T15:48:16.761+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.a.coyote.http11.Http11NioProtocol Starting ProtocolHandler ["http-nio-127.0.0.1-28993"]
+2026-11-29T15:48:16.813+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.s.b.w.e.tomcat.TomcatWebServer Tomcat started on port 28993 (http) with context path '/'
+2026-11-29T15:48:16.994+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.s.b.w.e.tomcat.TomcatWebServer Tomcat initialized with port 38993 (http)
+2026-11-29T15:48:16.995+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.a.coyote.http11.Http11NioProtocol Initializing ProtocolHandler ["http-nio-127.0.0.1-38993"]
+2026-11-29T15:48:16.995+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.a.catalina.core.StandardService Starting service [Tomcat]
+2026-11-29T15:48:16.995+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.a.catalina.core.StandardEngine Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-11-29T15:48:17.000+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.a.c.c.C.[Tomcat-1].[localhost].[/] Initializing Spring embedded WebApplicationContext
+2026-11-29T15:48:17.000+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.s.b.w.s.c.ServletWebServerApplicationContext Root WebApplicationContext: initialization completed in 165 ms
+2026-11-29T15:48:17.021+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.s.b.a.e.web.EndpointLinksResolver Exposing 3 endpoints beneath base path '/actuator'
+2026-11-29T15:48:17.072+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.a.coyote.http11.Http11NioProtocol Starting ProtocolHandler ["http-nio-127.0.0.1-38993"]
+2026-11-29T15:48:17.075+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.s.b.w.e.tomcat.TomcatWebServer Tomcat started on port 38993 (http) with context path '/'
+2026-11-29T15:48:17.127+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=e.cinema.checkin.CheckinApplication Started CheckinApplication in 23.867 seconds (process running for 26.475)
+2026-11-29T15:48:17.389+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.a.c.c.C.[Tomcat-1].[localhost].[/] Initializing Spring DispatcherServlet 'dispatcherServletRegistration'
+2026-11-29T15:48:17.389+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.s.web.servlet.DispatcherServlet Initializing Servlet 'dispatcherServletRegistration'
+2026-11-29T15:48:17.391+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.s.web.servlet.DispatcherServlet Completed initialization in 0 ms
+2026-11-29T15:48:17.641+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=e.c.checkin.config.CheckinUserSeeder checker.seed.created username=checker01 role=CHECKER
+2026-11-29T15:48:17.954+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.a.c.c.C.[Tomcat].[localhost].[/] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-29T15:48:17.955+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.s.web.servlet.DispatcherServlet Initializing Servlet 'dispatcherServlet'
+2026-11-29T15:48:17.956+08:00 level=INFO service=cinema-checkin-service traceId=none orderId=none logger=o.s.web.servlet.DispatcherServlet Completed initialization in 1 ms
+2026-11-29T15:48:18.435+08:00 level=INFO service=cinema-checkin-service traceId=member5-real-http-smoke orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=454
+2026-11-29T15:48:19.007+08:00 level=INFO service=cinema-checkin-service traceId=member5-real-http-smoke orderId=none logger=e.c.checkin.service.CheckinService checkin.success ticketCode=TKT-DEMO-0001 orderNo=ORD-DEMO-0001 checkinNo=CK20261129154818794-FE81D451 operator=checker01 traceId=member5-real-http-smoke
+2026-11-29T15:48:19.025+08:00 level=INFO service=cinema-checkin-service traceId=member5-real-http-smoke orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=582
+2026-11-29T15:48:19.053+08:00 level=INFO service=cinema-checkin-service traceId=member5-real-http-smoke orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=6
+2026-11-29T15:48:19.208+08:00 level=WARN service=cinema-checkin-service traceId=member5-real-http-smoke orderId=none logger=e.c.checkin.service.SearchService search.es_unavailable url=http://localhost:9200/cinema-checkin-v1,cinema-order-v1/_search reason=ResourceAccessException
+2026-11-29T15:48:19.211+08:00 level=INFO service=cinema-checkin-service traceId=member5-real-http-smoke orderId=none logger=e.cinema.observability.TraceFilter http_request method=GET status=200 durationMs=156

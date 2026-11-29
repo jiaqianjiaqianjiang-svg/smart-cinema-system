@@ -34,10 +34,10 @@ jobs:
         working-directory: .
         run: python scripts/publication_audit.py --history
       - name: Build and test existing modules
-        run: mvn -B -ntp clean verify
+        run: mvn -B -ntp -Pteam-handoff clean verify
       - name: Actual Surefire summary
         if: always()
-        run: python ../scripts/test_summary.py
+        run: python ../scripts/test_summary.py --include-handoffs
       - name: Preserve test reports, including failures
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2

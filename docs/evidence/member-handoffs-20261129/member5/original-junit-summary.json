@@ -1,0 +1,58 @@
+{
+  "suites": [
+    {
+      "name": "edu.cinema.checkin.service.CheckinConcurrencyTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "cases": [
+        {
+          "name": "onlyOneThreadCanCheckInSameTicket",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "name": "edu.cinema.checkin.service.CheckinServiceTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "cases": [
+        {
+          "name": "wrongShowtimeIsRejected",
+          "status": "PASS"
+        },
+        {
+          "name": "repeatedCheckinReturnsAlreadyCheckedIn",
+          "status": "PASS"
+        },
+        {
+          "name": "checkinSuccessWritesRecordAndOutbox",
+          "status": "PASS"
+        },
+        {
+          "name": "unpaidOrderIsRejected",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "name": "edu.cinema.checkin.service.ExternalBusinessTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 1,
+      "cases": [
+        {
+          "name": "realTicketCanBeCheckedInOnlyOnce",
+          "status": "SKIPPED"
+        }
+      ]
+    }
+  ],
+  "total": 6,
+  "skipped": 1,
+  "passed": 5
+}

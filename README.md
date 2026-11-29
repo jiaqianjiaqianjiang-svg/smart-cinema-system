@@ -1,10 +1,10 @@
 # 智慧影院小组协作工程
 
-六人软件架构课程项目，目标为高并发订票与检票系统。目前只集成蒋佳倩的排期、服务治理及协调实验，**尚未完成全组业务集成**。订单、认证、检票、前端和Kubernetes部署等待各负责人迁入，不生成空实现。
+六人软件架构课程项目，目标为高并发订票与检票系统。目前包含蒋佳倩的排期与服务治理，并新导入成员2的认证/安全/日志组件、成员5的Shiro检票与搜索源码。**尚未完成全组业务联调**；新模块独立构建/演示，订单、前端和Kubernetes部署仍待负责人迁入。
 
 仓库：https://github.com/jiaqianjiaqianjiang-svg/smart-cinema-system
 
-发布状态（2026-11-29）：公开仓库、三个初始分支和v0.3.0-jjq均已推送。GitHub云端Java17验证36项全部通过；匿名远程Clone构建36项通过，并使用独立.env/空数据卷完成八服务运行验收。main已配置PR及禁止强推/删除；因CI结果尚未关联PR，暂缓强制状态门禁以免锁住所有成员。CI通过来自真实手动触发；push/PR自动触发虽已配置，当前环境尚未观察到自动运行，需继续排查。完整记录见[第四阶段交付](docs/round4-delivery.md)，[首次真实CI](https://github.com/jiaqianjiaqianjiang-svg/smart-cinema-system/actions/runs/46227410922)。
+此前发布基线（2026-11-29）：公开仓库、三个初始分支和v0.3.0-jjq均已推送。GitHub云端Java17验证36项全部通过；匿名远程Clone构建36项通过，并使用独立.env/空数据卷完成八服务运行验收。main已配置PR及禁止强推/删除；因CI结果尚未关联PR，暂缓强制状态门禁以免锁住所有成员。CI通过来自真实手动触发；push/PR自动触发虽已配置，当前环境尚未观察到自动运行，需继续排查。完整记录见[第四阶段交付](docs/round4-delivery.md)，[首次真实CI](https://github.com/jiaqianjiaqianjiang-svg/smart-cinema-system/actions/runs/46227410922)。
 
 | 成员 | 职责 | 开发分支 |
 | --- | --- | --- |
@@ -24,6 +24,8 @@ backend/pom.xml                       三模块聚合入口
 backend/cinema-schedule-service/       电影、影厅、物理座位、场次生命周期
 backend/cinema-consumer-demo/          Nacos调用、Sentinel熔断实验
 backend/cinema-coordinator/            LeaderLatch、对账/取消补偿、隔离Mock
+backend/member2/                       认证服务、安全与日志公共模块（独立父POM）
+backend/member5/                       Shiro检票、搜索与监控参考配置（独立父POM）
 frontend/                             仅职责说明，未迁入前端
 database/init/                        空数据库初始化
 database/migrations/                  V3/V4迁移
@@ -34,7 +36,7 @@ scripts/                              配置、验收、审计工具
 .github/workflows/backend-ci.yml      Java17 Maven自动验证
 ```
 
-Java17、Maven3.9.x、Spring Boot3.2.9、Cloud2023.0.3、Alibaba2023.0.3.4、JdbcTemplate。MySQL8.4.13、Nacos2.4.3、Sentinel1.8.8、ZooKeeper3.9.7。其他成员迁入先检查兼容性，不盲目升降级。
+原三个模块保持Java17、Maven3.9.x、Spring Boot3.2.9、Cloud2023.0.3、Alibaba2023.0.3.4、JdbcTemplate。成员2/5保留其Boot3.3.5与原父POM，不强制统一BOM；正式接入仍须兼容验证。MySQL8.4.13、Nacos2.4.3、Sentinel1.8.8、ZooKeeper3.9.7。其他成员迁入先检查兼容性，不盲目升降级。
 
 ## 下载与运行
 
@@ -84,7 +86,7 @@ Mock覆盖启动后，停止也加相同的 `-f ... --profile mock` 参数，包
 
 Docker基础设施＋本机IDE调试见[开发教程](docs/development-guide.md)，包含容器消费者实际调用本机Java的步骤。IDEA导入backend/pom.xml，SDK17。scripts/run_local.py可加载.env启动同等Java进程。
 
-重新核实的JUnit为36项；CI使用H2、Curator测试服务器及HTTP模拟，不等于真实MySQL验收。后者独立保留证据。禁止删除/跳过测试获得通过。
+默认三个模块JUnit为36项；本次可选联合构建68项，其中64项通过、4项真实外部测试按成员原设计跳过，失败/错误均0。CI采用同一联合profile，汇总跳过情况；H2、Curator和HTTP模拟不能替代真实MySQL/ES/MQ联调，禁止删测试或改断言换取通过。
 
 main用于稳定答辩候选，integration联合调试，每人在本人feat分支开发→测试→提交→推送→PR到integration，联合验收后再PR到main。不要自动合并他人代码或强推。
 
@@ -97,3 +99,15 @@ main用于稳定答辩候选，integration联合调试，每人在本人feat分�
 - [公开范围](NOTICE.md)、[证据脱敏](docs/evidence/REDACTION.md)
 
 v0.3.0-jjq是本次诚实建立的第三轮基线（原来无Git历史），保持旧根目录布局；main使用backend布局。历史证据保留真实结论，私人路径/地址已脱敏，历史命令不可直接照搬，当前命令以本README为准。
+
+
+## 新导入的成员2与成员5
+
+交接源码位于backend/member2和backend/member5；本轮仅导入与独立验收，尚未给排期服务接入正式Security链，也未把Shiro、票券/订单表直接合并。原Compose继续启动原八服务；full/ticket等不会因为源码到位就伪装成已部署。
+
+```powershell
+mvn -f backend/pom.xml -Pteam-handoff clean verify
+python scripts/test_summary.py --include-handoffs
+```
+
+[完整导入与对接检查](docs/member2-member5-import.md)包含原包SHA、保留/排除文件、端口冲突、版本差异、构建/演示命令、实际测试与尚待确认的表/API边界。原ZIP和预编译产物保留在本机，仓库提供可从源码重建的工程及Markdown交接说明。

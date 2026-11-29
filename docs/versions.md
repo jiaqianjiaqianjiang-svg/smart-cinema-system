@@ -1,3 +1,5 @@
+> 2026-11-29源码交接新增：member2与member5分别保留Boot3.3.5父POM；member5的Shiro3.0.2也沿用原包。下表继续表示原三个模块的固定基线，未统一升级。兼容边界见[交接导入说明](member2-member5-import.md)。
+
 > 第四阶段公共工程说明（2026-11-28）：当前模块位于 `backend/`，构建使用 `mvn -f backend/pom.xml clean verify`；初始化脚本为 `database/init/01-schedule.sql`，Dockerfile位于 `deploy/docker/`。第三轮历史验收结论保留，实际新工程验证见 [test-record.md](test-record.md)，协作入口见 [development-guide.md](development-guide.md)。正式订单/认证/检票尚未集成。
 
 # 固定版本与依据（2026-11-24）

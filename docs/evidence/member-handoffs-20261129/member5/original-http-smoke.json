@@ -1,0 +1,33 @@
+{
+  "timestamp": "2026-11-29T15:06:59.881618+08:00",
+  "application": "actual packaged checkin-service JAR, dev H2 profile",
+  "result": "PASS",
+  "checks": [
+    {
+      "check": "health",
+      "status": "PASS"
+    },
+    {
+      "check": "shiro_login",
+      "status": "PASS"
+    },
+    {
+      "check": "checkin_success",
+      "status": "PASS"
+    },
+    {
+      "check": "duplicate_checkin",
+      "status": "PASS"
+    },
+    {
+      "check": "search",
+      "status": "PASS"
+    },
+    {
+      "check": "prometheus",
+      "status": "PASS"
+    }
+  ],
+  "sensitiveLogCheck": "PASS",
+  "limitations": "Dev H2 demo only; no real MySQL/ES/RabbitMQ, no cluster or load-test verification"
+}

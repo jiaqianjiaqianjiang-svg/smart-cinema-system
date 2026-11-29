@@ -1,12 +1,19 @@
 """Read actual Surefire results; this is a report, not a replacement for Maven's exit code."""
 from pathlib import Path
-import xml.etree.ElementTree as ET,json,os
+import xml.etree.ElementTree as ET,json,os,argparse
 ROOT=Path(__file__).resolve().parents[1]
+parser=argparse.ArgumentParser()
+parser.add_argument('--include-handoffs',action='store_true',help='Include the member2/member5 reactors built with -Pteam-handoff')
+args=parser.parse_args()
 rows=[]
-for file in sorted((ROOT/'backend').glob('*/target/surefire-reports/TEST-*.xml')):
+files=list((ROOT/'backend').glob('*/target/surefire-reports/TEST-*.xml'))
+if args.include_handoffs:
+    for member in ['member2','member5']:
+        files.extend((ROOT/'backend'/member).glob('*/target/surefire-reports/TEST-*.xml'))
+for file in sorted(files):
     a=ET.parse(file).getroot().attrib;rows.append({'suite':a['name'],**{k:int(a[k]) for k in ['tests','failures','errors','skipped']}})
 if not rows:raise SystemExit('No actual Surefire reports found')
-report={'suites':rows,'totals':{k:sum(r[k] for r in rows) for k in ['tests','failures','errors','skipped']}}
+report={'scope':'original modules + member2/member5' if args.include_handoffs else 'original three modules','suites':rows,'totals':{k:sum(r[k] for r in rows) for k in ['tests','failures','errors','skipped']}}
 print(json.dumps(report,ensure_ascii=True,indent=2))
 if os.environ.get('GITHUB_STEP_SUMMARY'):
     with open(os.environ['GITHUB_STEP_SUMMARY'],'a',encoding='utf-8') as stream:

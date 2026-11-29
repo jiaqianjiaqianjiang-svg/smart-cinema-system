@@ -1,0 +1,958 @@
+{
+  "archives": [
+    {
+      "archive": "member2-team-handoff-v1.0.0.zip",
+      "sha256": "1aede159d772345de43a29b1d775ce597f9141715cc02d8e6c5b24b0e25f2228",
+      "entries": 56,
+      "checkedManifestFiles": 55,
+      "manifestProblems": []
+    },
+    {
+      "archive": "member5-team-handoff-v1.0.0.zip",
+      "sha256": "62daa2ec5152658f0d6f1c30add8fb288930c7b054c114ed336ff4d325770f90",
+      "entries": 77,
+      "checkedManifestFiles": 76,
+      "manifestProblems": []
+    }
+  ],
+  "scope": "Source handoff import authorized by repository owner; separate original parents, no runtime security wiring or production SQL execution",
+  "files": [
+    {
+      "source": "member2/.gitignore",
+      "destination": "backend/member2/.gitignore",
+      "sourceSha256": "05d7df28a05760804458ce642a05beff97611aa1a752d6424a07d7399049dd47",
+      "publishedSha256": "3916b0fa03f71423f92a77fe24a3b78afc072b56bcb08effd29fd8e3067a4995",
+      "redacted": false,
+      "changeKind": "ignore generated private runtime evidence"
+    },
+    {
+      "source": "member2/pom.xml",
+      "destination": "backend/member2/pom.xml",
+      "sourceSha256": "8a6f0ece2372c9eed6c72a374d546228afb422af8005298df13802ffce3d4fac",
+      "publishedSha256": "8a6f0ece2372c9eed6c72a374d546228afb422af8005298df13802ffce3d4fac",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member2/README.md",
+      "destination": "backend/member2/README.md",
+      "sourceSha256": "25ea1cda00263808ad7b91d06e53ae105424ae7a9d976346c5a2f2bc46bed7dc",
+      "publishedSha256": "86ad070e1f9a0438e8b2805bace09901cf36b2b28413e7d01604e122b6b51541",
+      "redacted": false,
+      "changeKind": "publication redaction, import annotation and excluded-artifact link corrections"
+    },
+    {
+      "source": "member2/auth-service/pom.xml",
+      "destination": "backend/member2/auth-service/pom.xml",
+      "sourceSha256": "3437a8b8aa2f44e8e0715f7133ae73fdca7af537dab458e4ef8dbfeeec88edf6",
+      "publishedSha256": "3437a8b8aa2f44e8e0715f7133ae73fdca7af537dab458e4ef8dbfeeec88edf6",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member2/cinema-observability/pom.xml",
+      "destination": "backend/member2/cinema-observability/pom.xml",
+      "sourceSha256": "e95f13dd94acf726370ad2f8bcd9e1a916e7748a8fb1ea7ddd007f2e3ed33a25",
+      "publishedSha256": "e95f13dd94acf726370ad2f8bcd9e1a916e7748a8fb1ea7ddd007f2e3ed33a25",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member2/cinema-security/pom.xml",
+      "destination": "backend/member2/cinema-security/pom.xml",
+      "sourceSha256": "963546666110e070ac36c554ddc8b3a52589ef58bc6f98841d87d62fcda3d4a8",
+      "publishedSha256": "963546666110e070ac36c554ddc8b3a52589ef58bc6f98841d87d62fcda3d4a8",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member2/docs/API.md",
+      "destination": "backend/member2/docs/API.md",
+      "sourceSha256": "b7238295fb35a38ea5eb77499ce4e2578870d4dfd0b221a91ebb20a758ad9024",
+      "publishedSha256": "ec747b88385a65cab2d8cdcb6dcd5aecf05e44fbd5089cc4c1c74424d787a135",
+      "redacted": false,
+      "changeKind": "publication redaction, import annotation and excluded-artifact link corrections"
+    },
+    {
+      "source": "member2/docs/DEMO.md",
+      "destination": "backend/member2/docs/DEMO.md",
+      "sourceSha256": "7414ad9f330c829bd0231eafc4adec8120289a049918991f1d3264423b206dcc",
+      "publishedSha256": "0494534664ea62ae4b10a2fb14ead250d6cba52983cf9b0828aaec4b87f95dca",
+      "redacted": false,
+      "changeKind": "publication redaction, import annotation and excluded-artifact link corrections"
+    },
+    {
+      "source": "member2/docs/INTEGRATION.md",
+      "destination": "backend/member2/docs/INTEGRATION.md",
+      "sourceSha256": "26788164a3086dd42fc73502a94bfd691db4a824c43cbe02e7d9c9b009aea651",
+      "publishedSha256": "867cf645ac193cd6ef14b209b54d1aa05de47156744ba8c10032a33cc6417e51",
+      "redacted": false,
+      "changeKind": "publication redaction, import annotation and excluded-artifact link corrections"
+    },
+    {
+      "source": "member2/docs/MEMBER2-REPORT.md",
+      "destination": "backend/member2/docs/MEMBER2-REPORT.md",
+      "sourceSha256": "d843d148e54b24e3834bde3be8a459b9c6870734577d55fce022b1597551c569",
+      "publishedSha256": "1d6304d563a83c716d5a2c5f1e893bd8952b1bcc79d91a91a7bea09ee87d816b",
+      "redacted": false,
+      "changeKind": "publication redaction, import annotation and excluded-artifact link corrections"
+    },
+    {
+      "source": "member2/docs/TEAM-HANDOFF.md",
+      "destination": "backend/member2/docs/TEAM-HANDOFF.md",
+      "sourceSha256": "0bed4b91e92097022f624642576a54ea41fd53284e54479e34584e2dd3b302bc",
+      "publishedSha256": "0054bfd55f208c5ab6c6ee3e31d7d346ded2de961d467848035588a5a25ef7c8",
+      "redacted": false,
+      "changeKind": "publication redaction, import annotation and excluded-artifact link corrections"
+    },
+    {
+      "source": "member2/docs/TESTING.md",
+      "destination": "backend/member2/docs/TESTING.md",
+      "sourceSha256": "c4d77e00bd02e3e8fbe94bc7097340ea3baa15192c26558b8b35f1d99249237f",
+      "publishedSha256": "360e47023d5497d0f7df5c5c52b959ffff5b90752aaadc4c272a12fb6f6c6149",
+      "redacted": false,
+      "changeKind": "publication redaction, import annotation and excluded-artifact link corrections"
+    },
+    {
+      "source": "member2/scripts/smoke.py",
+      "destination": "backend/member2/scripts/smoke.py",
+      "sourceSha256": "9188e92816be3e483be919abb5e7b5837b5f7e81e9bae735a065f6704ecc31a4",
+      "publishedSha256": "fa062605c6a3bc3b3a163509fee24dbde07678188038f137071747291fed4da6",
+      "redacted": false,
+      "changeKind": "readiness/loopback startup guard; checkin demo MQ listeners disabled; no Java business changes"
+    },
+    {
+      "source": "member2/cinema-security/src/main/resources/META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports",
+      "destination": "backend/member2/cinema-security/src/main/resources/META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports",
+      "sourceSha256": "87d4e8457edae4155382865090022833b8e5fd1a3dd670ef1feb5ada2fea5e12",
+      "publishedSha256": "87d4e8457edae4155382865090022833b8e5fd1a3dd670ef1feb5ada2fea5e12",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member2/cinema-security/src/main/java/edu/cinema/security/ApiError.java",
+      "destination": "backend/member2/cinema-security/src/main/java/edu/cinema/security/ApiError.java",
+      "sourceSha256": "fded7b3af956986bea0e5a2a903e6b614d7f26e3fa15a987560f37ff67eba549",
+      "publishedSha256": "fded7b3af956986bea0e5a2a903e6b614d7f26e3fa15a987560f37ff67eba549",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member2/cinema-security/src/main/java/edu/cinema/security/CinemaSecurityAutoConfiguration.java",
+      "destination": "backend/member2/cinema-security/src/main/java/edu/cinema/security/CinemaSecurityAutoConfiguration.java",
+      "sourceSha256": "cb8773691bdf08a0e4af887853f5a10b54258d396bcd98c83101bbf26c352e66",
+      "publishedSha256": "cb8773691bdf08a0e4af887853f5a10b54258d396bcd98c83101bbf26c352e66",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member2/cinema-security/src/main/java/edu/cinema/security/CinemaSecurityProperties.java",
+      "destination": "backend/member2/cinema-security/src/main/java/edu/cinema/security/CinemaSecurityProperties.java",
+      "sourceSha256": "156b6956347ecf1de3d8d44a4feb7935edb15b5cca7c1af99c6eff4cb0257da6",
+      "publishedSha256": "156b6956347ecf1de3d8d44a4feb7935edb15b5cca7c1af99c6eff4cb0257da6",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member2/cinema-security/src/main/java/edu/cinema/security/CurrentUser.java",
+      "destination": "backend/member2/cinema-security/src/main/java/edu/cinema/security/CurrentUser.java",
+      "sourceSha256": "66f2428310c5e4f6421c19b93e95688ec28ba32f0f9ad7c87bd0a377c9fc85e6",
+      "publishedSha256": "66f2428310c5e4f6421c19b93e95688ec28ba32f0f9ad7c87bd0a377c9fc85e6",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member2/cinema-observability/src/main/resources/cinema-logback.xml",
+      "destination": "backend/member2/cinema-observability/src/main/resources/cinema-logback.xml",
+      "sourceSha256": "c76c69703739c977f96a4b5d13f91623ffdbc29abf4e876bfeb7ee8b099ede55",
+      "publishedSha256": "c76c69703739c977f96a4b5d13f91623ffdbc29abf4e876bfeb7ee8b099ede55",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member2/cinema-observability/src/main/resources/META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports",
+      "destination": "backend/member2/cinema-observability/src/main/resources/META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports",
+      "sourceSha256": "1ef5ccd12500e0f482ad6546d6d07cbcfabef9bdaca0b06a600479f7ccefc1a6",
+      "publishedSha256": "1ef5ccd12500e0f482ad6546d6d07cbcfabef9bdaca0b06a600479f7ccefc1a6",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member2/cinema-observability/src/main/java/edu/cinema/observability/ObservabilityAutoConfiguration.java",
+      "destination": "backend/member2/cinema-observability/src/main/java/edu/cinema/observability/ObservabilityAutoConfiguration.java",
+      "sourceSha256": "a605f54c2f8a01a55454a57d12f4c0ba218933a50cea203455fbb6936b8bd6b0",
+      "publishedSha256": "a605f54c2f8a01a55454a57d12f4c0ba218933a50cea203455fbb6936b8bd6b0",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member2/cinema-observability/src/main/java/edu/cinema/observability/TraceFilter.java",
+      "destination": "backend/member2/cinema-observability/src/main/java/edu/cinema/observability/TraceFilter.java",
+      "sourceSha256": "f502dc4840d4e4364de25f75218d1c9286da355ced03e74200bfcaefc677962f",
+      "publishedSha256": "f502dc4840d4e4364de25f75218d1c9286da355ced03e74200bfcaefc677962f",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member2/auth-service/src/test/resources/application-test.yml",
+      "destination": "backend/member2/auth-service/src/test/resources/application-test.yml",
+      "sourceSha256": "a432471ca597590065d78a629f972c0c7d91286c0c6b9639c1299c4c2e182d20",
+      "publishedSha256": "a432471ca597590065d78a629f972c0c7d91286c0c6b9639c1299c4c2e182d20",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member2/auth-service/src/test/java/edu/cinema/auth/ExternalBusinessTest.java",
+      "destination": "backend/member2/auth-service/src/test/java/edu/cinema/auth/ExternalBusinessTest.java",
+      "sourceSha256": "511a4366ec035132a92c9a2d9e801189f9de6a38c2d01b53c659abfecbf467ee",
+      "publishedSha256": "511a4366ec035132a92c9a2d9e801189f9de6a38c2d01b53c659abfecbf467ee",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member2/auth-service/src/test/java/edu/cinema/auth/LoggingTest.java",
+      "destination": "backend/member2/auth-service/src/test/java/edu/cinema/auth/LoggingTest.java",
+      "sourceSha256": "fa12ec29466bd255b7d55d1b979d5f2060b21ee627c1079e6cd8fb800cb15a24",
+      "publishedSha256": "fa12ec29466bd255b7d55d1b979d5f2060b21ee627c1079e6cd8fb800cb15a24",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member2/auth-service/src/test/java/edu/cinema/auth/SecurityIntegrationTest.java",
+      "destination": "backend/member2/auth-service/src/test/java/edu/cinema/auth/SecurityIntegrationTest.java",
+      "sourceSha256": "eb7ebe312eb6afa6e9e9cef7594b8294c21adeaa6f21aede956de4079192937b",
+      "publishedSha256": "eb7ebe312eb6afa6e9e9cef7594b8294c21adeaa6f21aede956de4079192937b",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member2/auth-service/src/main/resources/application-dev.yml",
+      "destination": "backend/member2/auth-service/src/main/resources/application-dev.yml",
+      "sourceSha256": "5b4764d217e7df2cb500f7ece01083a363ff496f38039ea56dad12d1381c4034",
+      "publishedSha256": "5b4764d217e7df2cb500f7ece01083a363ff496f38039ea56dad12d1381c4034",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member2/auth-service/src/main/resources/application.yml",
+      "destination": "backend/member2/auth-service/src/main/resources/application.yml",
+      "sourceSha256": "1a27375c0505f489d2d8e2e16dd03ae512eefae8478d193760cfcfbad40df4f5",
+      "publishedSha256": "1a27375c0505f489d2d8e2e16dd03ae512eefae8478d193760cfcfbad40df4f5",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member2/auth-service/src/main/resources/db/schema.sql",
+      "destination": "backend/member2/auth-service/src/main/resources/db/schema.sql",
+      "sourceSha256": "606fe4715d9f124421354d9977b697ab70f8f40011bde48db9b9fda2e4f98941",
+      "publishedSha256": "606fe4715d9f124421354d9977b697ab70f8f40011bde48db9b9fda2e4f98941",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member2/auth-service/src/main/java/edu/cinema/auth/ApiExceptionHandler.java",
+      "destination": "backend/member2/auth-service/src/main/java/edu/cinema/auth/ApiExceptionHandler.java",
+      "sourceSha256": "db7905cda88b1ef8d28d2226c9c339a3ca1d35f79a5cda5dd211d31711936a02",
+      "publishedSha256": "db7905cda88b1ef8d28d2226c9c339a3ca1d35f79a5cda5dd211d31711936a02",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member2/auth-service/src/main/java/edu/cinema/auth/AuthApplication.java",
+      "destination": "backend/member2/auth-service/src/main/java/edu/cinema/auth/AuthApplication.java",
+      "sourceSha256": "a2221fe5244ebe2ca542a195ddabbb850dac1e58f931fc1af9badd380b22ae40",
+      "publishedSha256": "a2221fe5244ebe2ca542a195ddabbb850dac1e58f931fc1af9badd380b22ae40",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member2/auth-service/src/main/java/edu/cinema/auth/AuthConfiguration.java",
+      "destination": "backend/member2/auth-service/src/main/java/edu/cinema/auth/AuthConfiguration.java",
+      "sourceSha256": "fb936ff69440587ab5e434bd2bb0e6bd9bae6f3e666371eaddd9b2ea26d24ca1",
+      "publishedSha256": "fb936ff69440587ab5e434bd2bb0e6bd9bae6f3e666371eaddd9b2ea26d24ca1",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member2/auth-service/src/main/java/edu/cinema/auth/AuthController.java",
+      "destination": "backend/member2/auth-service/src/main/java/edu/cinema/auth/AuthController.java",
+      "sourceSha256": "1aab7d7d303aad4c2a3cd580dc106d82df18b95a99b37b6ecef3a58240f9c190",
+      "publishedSha256": "1aab7d7d303aad4c2a3cd580dc106d82df18b95a99b37b6ecef3a58240f9c190",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member2/auth-service/src/main/java/edu/cinema/auth/AuthProblem.java",
+      "destination": "backend/member2/auth-service/src/main/java/edu/cinema/auth/AuthProblem.java",
+      "sourceSha256": "81f9a6ba2b38ea365b2926edca7584594f029c54a0a224c3d4a8bf8e17d16ff9",
+      "publishedSha256": "81f9a6ba2b38ea365b2926edca7584594f029c54a0a224c3d4a8bf8e17d16ff9",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member2/auth-service/src/main/java/edu/cinema/auth/DevAccounts.java",
+      "destination": "backend/member2/auth-service/src/main/java/edu/cinema/auth/DevAccounts.java",
+      "sourceSha256": "d15585ef6b93e3487c47a7f81fa2c4a6d31e202b6ba1a0c74bd4394dd43879ad",
+      "publishedSha256": "d15585ef6b93e3487c47a7f81fa2c4a6d31e202b6ba1a0c74bd4394dd43879ad",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member2/auth-service/src/main/java/edu/cinema/auth/UserRepository.java",
+      "destination": "backend/member2/auth-service/src/main/java/edu/cinema/auth/UserRepository.java",
+      "sourceSha256": "650d1892cc6f85f51fe871db3ce4754b70364735943b01f7d6f32264f6c18ffe",
+      "publishedSha256": "650d1892cc6f85f51fe871db3ce4754b70364735943b01f7d6f32264f6c18ffe",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member2/evidence/junit-summary.json",
+      "destination": "docs/evidence/member-handoffs-20261129/member2/original-junit-summary.json",
+      "sourceSha256": "6d38f52bdbb45a78351be29085d28a8b6aedfb5cf25b617386a27d97c928be12",
+      "publishedSha256": "742eb95ebc33d609cb1823d073ded2931972aff62733f355a3180720c1322c5d",
+      "kind": "historical member evidence, not a new run",
+      "changeKind": "reviewed historical summary export, original date/outcomes preserved"
+    },
+    {
+      "source": "member2/evidence/http-smoke.json",
+      "destination": "docs/evidence/member-handoffs-20261129/member2/original-http-smoke.json",
+      "sourceSha256": "df4374e2059fd9eb33f22f936e63cb3d3cd3573cea4ad16983fabf65f39ad919",
+      "publishedSha256": "df016103a3f51319a4ec9d669f5af1dfa4de9fd6597b1d126be9e34f0e9bd7ce",
+      "kind": "historical member evidence, not a new run",
+      "changeKind": "reviewed historical summary export, original date/outcomes preserved"
+    },
+    {
+      "source": "member5/.gitignore",
+      "destination": "backend/member5/.gitignore",
+      "sourceSha256": "6194517f7e4f7468fdb27c53837effada098fa70c26820c21c499f7985db97ba",
+      "publishedSha256": "f3f43c2c821913fc628c33dcd80accdceb721f0231fe670da4e1766894a07132",
+      "redacted": false,
+      "changeKind": "ignore generated private runtime evidence"
+    },
+    {
+      "source": "member5/pom.xml",
+      "destination": "backend/member5/pom.xml",
+      "sourceSha256": "6d76f8a267ba97365f3deca966821eec39db69b4ce6c01dd134c23ee6c8d6e31",
+      "publishedSha256": "6d76f8a267ba97365f3deca966821eec39db69b4ce6c01dd134c23ee6c8d6e31",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member5/README.md",
+      "destination": "backend/member5/README.md",
+      "sourceSha256": "0f4c7ca2715ac20050526fec2d6caba6858f0b31e43a8f5eefb4222e1a2295cb",
+      "publishedSha256": "0577438028ae04cd326ff170b88ddfaaa3a84ea3f80b9bc2222e69b031956244",
+      "redacted": false,
+      "changeKind": "publication redaction, import annotation and excluded-artifact link corrections"
+    },
+    {
+      "source": "member5/checkin-service/pom.xml",
+      "destination": "backend/member5/checkin-service/pom.xml",
+      "sourceSha256": "7a7f772274e3eb34358049bd2a67224ebb83b3b5b6f6de729d2d8ff080db9b0c",
+      "publishedSha256": "7a7f772274e3eb34358049bd2a67224ebb83b3b5b6f6de729d2d8ff080db9b0c",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member5/docs/API.md",
+      "destination": "backend/member5/docs/API.md",
+      "sourceSha256": "117b0d906f6d142b891ced3d0eedbc1ad5d261d7407fd2569aa10bcaeca6360c",
+      "publishedSha256": "a2a339ed02a5fb517e34f29927515a3e9ac331b83c687884a1d6cb095491799b",
+      "redacted": false,
+      "changeKind": "publication redaction, import annotation and excluded-artifact link corrections"
+    },
+    {
+      "source": "member5/docs/DEMO.md",
+      "destination": "backend/member5/docs/DEMO.md",
+      "sourceSha256": "bd2dabfad96de8ab3ab8957a326b38a30091531eeea995f93ed45873d8467686",
+      "publishedSha256": "5c7bf446464f588019c99e60d7cc6f2666961417a955649ccfb54daaeec6611c",
+      "redacted": false,
+      "changeKind": "publication redaction, import annotation and excluded-artifact link corrections"
+    },
+    {
+      "source": "member5/docs/INTEGRATION.md",
+      "destination": "backend/member5/docs/INTEGRATION.md",
+      "sourceSha256": "a51ab4d6e0f200acb06213aedcde7b110844ff0e69989d81382c0cafe90dc239",
+      "publishedSha256": "4d802b9255aee51e79493db98e79da760504ce0ed6578dc6f69b8c3bbeefd36a",
+      "redacted": false,
+      "changeKind": "publication redaction, import annotation and excluded-artifact link corrections"
+    },
+    {
+      "source": "member5/docs/MEMBER5-REPORT.md",
+      "destination": "backend/member5/docs/MEMBER5-REPORT.md",
+      "sourceSha256": "3b8ba4ae1cdc9725ab74f5f0dc78c5e98c46edeb86f6f1f7ce76531b52dbb9c9",
+      "publishedSha256": "41016494c1ca334bb7db166bde248f418738980f7c8ad59c83b5f0c92a943359",
+      "redacted": false,
+      "changeKind": "publication redaction, import annotation and excluded-artifact link corrections"
+    },
+    {
+      "source": "member5/docs/TEAM-HANDOFF.md",
+      "destination": "backend/member5/docs/TEAM-HANDOFF.md",
+      "sourceSha256": "e33f01656682701212181a3d678505c2220b4e017efd536fd15806bd1bc6d64f",
+      "publishedSha256": "7f9eb2f833fceb671714545f73aefcc5ed895e2aab56893798ec507e0cdf9cdc",
+      "redacted": false,
+      "changeKind": "publication redaction, import annotation and excluded-artifact link corrections"
+    },
+    {
+      "source": "member5/docs/TESTING.md",
+      "destination": "backend/member5/docs/TESTING.md",
+      "sourceSha256": "816b93d66ded4170cadcec6356c53237cc9e1bae60e33dde233b61c28b00761b",
+      "publishedSha256": "10831a6b31499de6e09e54dbb14fca813e7aa577c3c1e6af2293b2a2ab0213d4",
+      "redacted": false,
+      "changeKind": "publication redaction, import annotation and excluded-artifact link corrections"
+    },
+    {
+      "source": "member5/monitoring/grafana-checkin-dashboard.json",
+      "destination": "backend/member5/monitoring/grafana-checkin-dashboard.json",
+      "sourceSha256": "c4a25891be9992681acf74b5ee08e85c47f34efc2ed299b29488ecd70404449b",
+      "publishedSha256": "c4a25891be9992681acf74b5ee08e85c47f34efc2ed299b29488ecd70404449b",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member5/monitoring/prometheus.yml",
+      "destination": "backend/member5/monitoring/prometheus.yml",
+      "sourceSha256": "f8bda9c2ccac0303dfef0df54ab4baa85dd3ba0dd901adf231b4e788cfcc5685",
+      "publishedSha256": "f8bda9c2ccac0303dfef0df54ab4baa85dd3ba0dd901adf231b4e788cfcc5685",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member5/scripts/smoke.py",
+      "destination": "backend/member5/scripts/smoke.py",
+      "sourceSha256": "e779487f0676a36c2c485222c7469301e83d4da52cb848ca222a50914c8ba11d",
+      "publishedSha256": "faca4b7afdade7dea19e2e8819af80683150784b16ce6acfd8578a74ed469d4d",
+      "redacted": false,
+      "changeKind": "readiness/loopback startup guard; checkin demo MQ listeners disabled; no Java business changes"
+    },
+    {
+      "source": "member5/docs/member5-presentation/STORY.md",
+      "destination": "backend/member5/docs/member5-presentation/STORY.md",
+      "sourceSha256": "2c4cc46f3807a4aaf2796fd0239dc4f92afed0cb340a473097a8b203631df23d",
+      "publishedSha256": "2c4cc46f3807a4aaf2796fd0239dc4f92afed0cb340a473097a8b203631df23d",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member5/checkin-service/src/test/java/edu/cinema/checkin/service/CheckinConcurrencyTest.java",
+      "destination": "backend/member5/checkin-service/src/test/java/edu/cinema/checkin/service/CheckinConcurrencyTest.java",
+      "sourceSha256": "c06b83a171c0412420ee0e244ab9dea3fac64c48f346b38a4a20df49c343daea",
+      "publishedSha256": "5a7606ee53358aa3413c13fa72313cbfbd6eb17e275661f30f2086405d290089",
+      "redacted": false,
+      "changeKind": "Git LF normalization only"
+    },
+    {
+      "source": "member5/checkin-service/src/test/java/edu/cinema/checkin/service/CheckinServiceTest.java",
+      "destination": "backend/member5/checkin-service/src/test/java/edu/cinema/checkin/service/CheckinServiceTest.java",
+      "sourceSha256": "7671f77e8b4096c37f0f56ce3bda3ca1f748e515a91aae2aaad5fa74e2a5dd89",
+      "publishedSha256": "0e3f8c73346bfb82ac15ebfcf1c077a4d2f7fc40c27798d14561d91712bd9456",
+      "redacted": false,
+      "changeKind": "Git LF normalization only"
+    },
+    {
+      "source": "member5/checkin-service/src/test/java/edu/cinema/checkin/service/ExternalBusinessTest.java",
+      "destination": "backend/member5/checkin-service/src/test/java/edu/cinema/checkin/service/ExternalBusinessTest.java",
+      "sourceSha256": "97bd1fe6fcfa30881c787e9f3aea90e36be594588bfd4af8742a10848974acd6",
+      "publishedSha256": "97bd1fe6fcfa30881c787e9f3aea90e36be594588bfd4af8742a10848974acd6",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member5/checkin-service/src/main/resources/application-dev.yml",
+      "destination": "backend/member5/checkin-service/src/main/resources/application-dev.yml",
+      "sourceSha256": "a53a02bed0e7947b3ee93b964a0efe30c2a1d18976eab2e3f2758e93eecdc051",
+      "publishedSha256": "a53a02bed0e7947b3ee93b964a0efe30c2a1d18976eab2e3f2758e93eecdc051",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member5/checkin-service/src/main/resources/application.yml",
+      "destination": "backend/member5/checkin-service/src/main/resources/application.yml",
+      "sourceSha256": "25fd7c55cbc8046776d42309f459ac4cfa259d0c6b76159fd5f84f515b6e3c0a",
+      "publishedSha256": "25fd7c55cbc8046776d42309f459ac4cfa259d0c6b76159fd5f84f515b6e3c0a",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member5/checkin-service/src/main/resources/cinema-logback.xml",
+      "destination": "backend/member5/checkin-service/src/main/resources/cinema-logback.xml",
+      "sourceSha256": "4f56830963f0da81e428df82f27c504b525301b9df3c43a070c3ac0dcdbfb328",
+      "publishedSha256": "4f56830963f0da81e428df82f27c504b525301b9df3c43a070c3ac0dcdbfb328",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member5/checkin-service/src/main/resources/data-h2.sql",
+      "destination": "backend/member5/checkin-service/src/main/resources/data-h2.sql",
+      "sourceSha256": "57aa94f14835c7574416acfcc34d28bccb844867c51f0ce5a6a88b3762d61f92",
+      "publishedSha256": "57aa94f14835c7574416acfcc34d28bccb844867c51f0ce5a6a88b3762d61f92",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member5/checkin-service/src/main/resources/schema-h2.sql",
+      "destination": "backend/member5/checkin-service/src/main/resources/schema-h2.sql",
+      "sourceSha256": "f83950d65db1536dd23627b5c8a68a77c4a0247cb43b00cd209b2357ab573ccf",
+      "publishedSha256": "f83950d65db1536dd23627b5c8a68a77c4a0247cb43b00cd209b2357ab573ccf",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member5/checkin-service/src/main/resources/db/schema.sql",
+      "destination": "backend/member5/checkin-service/src/main/resources/db/schema.sql",
+      "sourceSha256": "4461bf1801a57af52fd56af4ef5b50bfdedb472d4f72fec69da43368d8723658",
+      "publishedSha256": "4461bf1801a57af52fd56af4ef5b50bfdedb472d4f72fec69da43368d8723658",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member5/checkin-service/src/main/resources/es/checkin-index.json",
+      "destination": "backend/member5/checkin-service/src/main/resources/es/checkin-index.json",
+      "sourceSha256": "6e468f3930a9f9ed5865a18b44366e682c91202aac1e8cd478ade42dc3608682",
+      "publishedSha256": "6e468f3930a9f9ed5865a18b44366e682c91202aac1e8cd478ade42dc3608682",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member5/checkin-service/src/main/resources/es/order-index.json",
+      "destination": "backend/member5/checkin-service/src/main/resources/es/order-index.json",
+      "sourceSha256": "9207fe8a9f001316917082933f217c4b2ea460251f243d21fa2bdf73f814bef9",
+      "publishedSha256": "9207fe8a9f001316917082933f217c4b2ea460251f243d21fa2bdf73f814bef9",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member5/checkin-service/src/main/java/edu/cinema/checkin/CheckinApplication.java",
+      "destination": "backend/member5/checkin-service/src/main/java/edu/cinema/checkin/CheckinApplication.java",
+      "sourceSha256": "9502300e241faf0031abf7ad693ab937e76982d57bded0939e135fef0a3b7b78",
+      "publishedSha256": "9502300e241faf0031abf7ad693ab937e76982d57bded0939e135fef0a3b7b78",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member5/checkin-service/src/main/java/edu/cinema/observability/TraceFilter.java",
+      "destination": "backend/member5/checkin-service/src/main/java/edu/cinema/observability/TraceFilter.java",
+      "sourceSha256": "1ebfbf26fe38df8b96fc7a6c6756798ab80f7bf5b6c3883d3ecea3870c4e5286",
+      "publishedSha256": "1ebfbf26fe38df8b96fc7a6c6756798ab80f7bf5b6c3883d3ecea3870c4e5286",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member5/checkin-service/src/main/java/edu/cinema/checkin/config/CheckinRealm.java",
+      "destination": "backend/member5/checkin-service/src/main/java/edu/cinema/checkin/config/CheckinRealm.java",
+      "sourceSha256": "df205bbac45940b1dc9c5b020192589160110c5ec8ab0abf515e4e81af087fec",
+      "publishedSha256": "fd1fcc10be32dd98a5f54cd9f71afa513b34b8f709db2d14e91ed7d9beb701bf",
+      "redacted": false,
+      "changeKind": "Git LF normalization only"
+    },
+    {
+      "source": "member5/checkin-service/src/main/java/edu/cinema/checkin/config/CheckinUserProvider.java",
+      "destination": "backend/member5/checkin-service/src/main/java/edu/cinema/checkin/config/CheckinUserProvider.java",
+      "sourceSha256": "c9acfbd0fa9f2654a9807ee67b411549326846dabc610d0ac65555b71450e3dd",
+      "publishedSha256": "a872cc96e4f5e048bd5a9ec3bf6d87121c4df51a87bfe561515075462f699b5d",
+      "redacted": false,
+      "changeKind": "Git LF normalization only"
+    },
+    {
+      "source": "member5/checkin-service/src/main/java/edu/cinema/checkin/config/CheckinUserSeeder.java",
+      "destination": "backend/member5/checkin-service/src/main/java/edu/cinema/checkin/config/CheckinUserSeeder.java",
+      "sourceSha256": "215968da8325cb18bfc78374c3cb904f39e7c86f44541a4a97c77933b69fed4b",
+      "publishedSha256": "215968da8325cb18bfc78374c3cb904f39e7c86f44541a4a97c77933b69fed4b",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member5/checkin-service/src/main/java/edu/cinema/checkin/config/CinemaCheckinConfig.java",
+      "destination": "backend/member5/checkin-service/src/main/java/edu/cinema/checkin/config/CinemaCheckinConfig.java",
+      "sourceSha256": "8d27f1ef014cf76ab63edb4e67d5dd3a6ad8cba255f56155092fe19a9aaea108",
+      "publishedSha256": "79ece60dda6cc28d1bd26d9e4f98f3673950150f5404a37ead3c4c0aa3477c45",
+      "redacted": false,
+      "changeKind": "Git LF normalization only"
+    },
+    {
+      "source": "member5/checkin-service/src/main/java/edu/cinema/checkin/config/JdbcCheckinUserProvider.java",
+      "destination": "backend/member5/checkin-service/src/main/java/edu/cinema/checkin/config/JdbcCheckinUserProvider.java",
+      "sourceSha256": "443334c2b42144e8d9be2ade10a0ab21b808e403a9d932fc12cc577687e6b65e",
+      "publishedSha256": "bcf3ced160ac6a5cb5d23becdc1097319d34787439f0f316d13975632ffc23c1",
+      "redacted": false,
+      "changeKind": "Git LF normalization only"
+    },
+    {
+      "source": "member5/checkin-service/src/main/java/edu/cinema/checkin/config/ShiroConfig.java",
+      "destination": "backend/member5/checkin-service/src/main/java/edu/cinema/checkin/config/ShiroConfig.java",
+      "sourceSha256": "9f2991f337d57e6359b042c1bcd60ceeb46eba66bda82307af24a192eeff1440",
+      "publishedSha256": "52398b8c455025324a73997f83e4079c77a5610a2bfdbd664b85be61a4b77dc8",
+      "redacted": false,
+      "changeKind": "Git LF normalization only"
+    },
+    {
+      "source": "member5/checkin-service/src/main/java/edu/cinema/checkin/controller/CheckinController.java",
+      "destination": "backend/member5/checkin-service/src/main/java/edu/cinema/checkin/controller/CheckinController.java",
+      "sourceSha256": "ff48390f8ebb289dd993a3cdc0790560c2b4c604b578fe443954c81edbd5b550",
+      "publishedSha256": "8cf620dc1181e8269fecd0cef0f5294d1174d07b5a5fb626f044845d2dc2c8ae",
+      "redacted": false,
+      "changeKind": "Git LF normalization only"
+    },
+    {
+      "source": "member5/checkin-service/src/main/java/edu/cinema/checkin/controller/InternalSearchController.java",
+      "destination": "backend/member5/checkin-service/src/main/java/edu/cinema/checkin/controller/InternalSearchController.java",
+      "sourceSha256": "3c1af543f0fc843604b215db43b773636b550e0ced3e748e0d819121884f1ad7",
+      "publishedSha256": "3c1af543f0fc843604b215db43b773636b550e0ced3e748e0d819121884f1ad7",
+      "redacted": false,
+      "changeKind": "unchanged"
+    },
+    {
+      "source": "member5/checkin-service/src/main/java/edu/cinema/checkin/dto/CheckinRequest.java",
+      "destination": "backend/member5/checkin-service/src/main/java/edu/cinema/checkin/dto/CheckinRequest.java",
+      "sourceSha256": "4e7b4920fd08fef56896a2a7bf66e60c678c904e0585f186c364cb9522de277c",
+      "publishedSha256": "2685c686fcfb9f4f80b1a4caf1cd283484823d21cd9e52ce79f7794b3680dd70",
+      "redacted": false,
+      "changeKind": "Git LF normalization only"
+    },
+    {
+      "source": "member5/checkin-service/src/main/java/edu/cinema/checkin/dto/CheckinResult.java",
+      "destination": "backend/member5/checkin-service/src/main/java/edu/cinema/checkin/dto/CheckinResult.java",
+      "sourceSha256": "078f52dc858f20217e58d58cb21ed3263268ad08bca375103cd3ad725e03cd09",
+      "publishedSha256": "ece48f7cb2bae7a59f3fc161fb4569cebc61303937a150bc890660b244b268be",
+      "redacted": false,
+      "changeKind": "Git LF normalization only"
+    },
+    {
+      "source": "member5/checkin-service/src/main/java/edu/cinema/checkin/dto/SearchQuery.java",
+      "destination": "backend/member5/checkin-service/src/main/java/edu/cinema/checkin/dto/SearchQuery.java",
+      "sourceSha256": "e0420a6601041a37b087f8e56e7c69941948cc1a29d5d16f1504934f3882be7a",
+      "publishedSha256": "7e893f8075fc0892065c3689056d67f13a5770055e239fe20e10ea86ef47ba59",
+      "redacted": false,
+      "changeKind": "Git LF normalization only"
+    },
+    {
+      "source": "member5/checkin-service/src/main/java/edu/cinema/checkin/dto/SearchResponse.java",
+      "destination": "backend/member5/checkin-service/src/main/java/edu/cinema/checkin/dto/SearchResponse.java",
+      "sourceSha256": "31cf5c22231fadc9b735f6fe59e823937803e7018dbd399b67868d00f6b19333",
+      "publishedSha256": "dc7ed4391fd3593324b03e520f7333ef17d1615a750ae7b23a84ed44648f3034",
+      "redacted": false,
+      "changeKind": "Git LF normalization only"
+    },
+    {
+      "source": "member5/checkin-service/src/main/java/edu/cinema/checkin/messaging/CheckinIndexListener.java",
+      "destination": "backend/member5/checkin-service/src/main/java/edu/cinema/checkin/messaging/CheckinIndexListener.java",
+      "sourceSha256": "80f1d6bce155c5530b6cd19f5e49734f7f6d3c760916797cfb9c9d21e0dc248d",
+      "publishedSha256": "052aa3005d0c8b24b5698ec39149cfddfa504e128a067d932da6953b997c4b90",
+      "redacted": false,
+      "changeKind": "Git LF normalization only"
+    },
+    {
+      "source": "member5/checkin-service/src/main/java/edu/cinema/checkin/messaging/OutboxRelayPublisher.java",
+      "destination": "backend/member5/checkin-service/src/main/java/edu/cinema/checkin/messaging/OutboxRelayPublisher.java",
+      "sourceSha256": "21f35569329db453211bd9ea248f174b74ae9864dee3ede9e68765cd704b7221",
+      "publishedSha256": "cb5c8bc630dd21ad600b5cf561f558dc81f0d85f0d1c718b89992e2808d5c316",
+      "redacted": false,
+      "changeKind": "Git LF normalization only"
+    },
+    {
+      "source": "member5/checkin-service/src/main/java/edu/cinema/checkin/metrics/CheckinMetrics.java",
+      "destination": "backend/member5/checkin-service/src/main/java/edu/cinema/checkin/metrics/CheckinMetrics.java",
+      "sourceSha256": "38faf37c2f070290f45fd286fdfe9631f0653d703bc70716f913cd5312e047bf",
+      "publishedSha256": "d59a7a0e31f1ba3bb85e42aa9f21d706dc7540782bf9420471fa3c0e7a8cfc2d",
+      "redacted": false,
+      "changeKind": "Git LF normalization only"
+    },
+    {
+      "source": "member5/checkin-service/src/main/java/edu/cinema/checkin/model/CheckinRecord.java",
+      "destination": "backend/member5/checkin-service/src/main/java/edu/cinema/checkin/model/CheckinRecord.java",
+      "sourceSha256": "e17d967b66f1a8d2be1c1bb73e7bc400635c7215a870bb7c0b733c48a07b6c82",
+      "publishedSha256": "a29077d63a53490cff33877d5df79a210e2df990378458e0e433ad58e2885673",
+      "redacted": false,
+      "changeKind": "Git LF normalization only"
+    },
+    {
+      "source": "member5/checkin-service/src/main/java/edu/cinema/checkin/model/CheckinUser.java",
+      "destination": "backend/member5/checkin-service/src/main/java/edu/cinema/checkin/model/CheckinUser.java",
+      "sourceSha256": "fb3486aa9696e4a5f77a87c385298960565fa1e28b2c6a0b37897f7071890095",
+      "publishedSha256": "6724db0a1fd1b9b5b77549f47b1325acc85803ef5616759e8a4aad7561704b82",
+      "redacted": false,
+      "changeKind": "Git LF normalization only"
+    },
+    {
+      "source": "member5/checkin-service/src/main/java/edu/cinema/checkin/model/OutboxEvent.java",
+      "destination": "backend/member5/checkin-service/src/main/java/edu/cinema/checkin/model/OutboxEvent.java",
+      "sourceSha256": "5d8197680be9e72650557a7d5058c3a561fc78c777d518a10db15ca731e77e3a",
+      "publishedSha256": "37243bf7aaacbb6799b362146e6683fb3cbb0c2c3ff70e8cd17a00b4360b9b62",
+      "redacted": false,
+      "changeKind": "Git LF normalization only"
+    },
+    {
+      "source": "member5/checkin-service/src/main/java/edu/cinema/checkin/model/Ticket.java",
+      "destination": "backend/member5/checkin-service/src/main/java/edu/cinema/checkin/model/Ticket.java",
+      "sourceSha256": "df7dd18e8b2fb12fb22c4858c4d0d788498b1e11c620a3db4ad80e8008868d4a",
+      "publishedSha256": "cad53c5b017a1059297f408d6106b189377a77727b3dc82c56c6c76841389b03",
+      "redacted": false,
+      "changeKind": "Git LF normalization only"
+    },
+    {
+      "source": "member5/checkin-service/src/main/java/edu/cinema/checkin/repository/CheckinRecordRepository.java",
+      "destination": "backend/member5/checkin-service/src/main/java/edu/cinema/checkin/repository/CheckinRecordRepository.java",
+      "sourceSha256": "ee9b9e62ca0e948c92216240683fca25ceb9d3b8dc1dda8a00ad3e40bed77629",
+      "publishedSha256": "4e1721074645faa50c673d7c61af2504a896115fb66d8ebda7ed447f2f4e833b",
+      "redacted": false,
+      "changeKind": "Git LF normalization only"
+    },
+    {
+      "source": "member5/checkin-service/src/main/java/edu/cinema/checkin/repository/OutboxEventRepository.java",
+      "destination": "backend/member5/checkin-service/src/main/java/edu/cinema/checkin/repository/OutboxEventRepository.java",
+      "sourceSha256": "fe5e9009daf4616c73d1829f83cef7728045d04f865543df0dcd777710bcf069",
+      "publishedSha256": "de83a1c63342dcec50abbff7bbbd6641b67bc0a6c62b1a5ef3b9ac35e4d31703",
+      "redacted": false,
+      "changeKind": "Git LF normalization only"
+    },
+    {
+      "source": "member5/checkin-service/src/main/java/edu/cinema/checkin/repository/TicketRepository.java",
+      "destination": "backend/member5/checkin-service/src/main/java/edu/cinema/checkin/repository/TicketRepository.java",
+      "sourceSha256": "bf46d4ebcf35e16300d3a9c7e8cc8fd24affd7e8f879c3ea6a6442c380a064d1",
+      "publishedSha256": "dd79b501a9178b68c26d2dd3d059cf9d0b08e8ef442c360d4f3a779fbb04e080",
+      "redacted": false,
+      "changeKind": "Git LF normalization only"
+    },
+    {
+      "source": "member5/checkin-service/src/main/java/edu/cinema/checkin/service/CheckinService.java",
+      "destination": "backend/member5/checkin-service/src/main/java/edu/cinema/checkin/service/CheckinService.java",
+      "sourceSha256": "f3fa5f4863ee4394665bb1f828f1644c2210b774bf2f42d047bad2f12b3467d7",
+      "publishedSha256": "5cd642cbf8ca8eb154804f60fb7af7c817c3b54ec8b55a99497bdbbbd7bf39cb",
+      "redacted": false,
+      "changeKind": "Git LF normalization only"
+    },
+    {
+      "source": "member5/checkin-service/src/main/java/edu/cinema/checkin/service/SearchService.java",
+      "destination": "backend/member5/checkin-service/src/main/java/edu/cinema/checkin/service/SearchService.java",
+      "sourceSha256": "c3a70abdff0bee6ee57fdce022126d96eeeecce502266b8b75b3d628b3bf4a42",
+      "publishedSha256": "c1bbd0f3a9719596a7000ed7890a16abb442301781e5fdf7d2fdc635d07128dd",
+      "redacted": false,
+      "changeKind": "Git LF normalization only"
+    },
+    {
+      "source": "member5/evidence/junit-summary.json",
+      "destination": "docs/evidence/member-handoffs-20261129/member5/original-junit-summary.json",
+      "sourceSha256": "ad8b131a94278b078a16e99805d6cca300f0bce769774c6d62d2954f4cfb5074",
+      "publishedSha256": "5fa8ae30d80d7581201c57af591c393a01417f254780de742b8eb717ef057b6f",
+      "kind": "historical member evidence, not a new run",
+      "changeKind": "reviewed historical summary export, original date/outcomes preserved"
+    },
+    {
+      "source": "member5/evidence/http-smoke.json",
+      "destination": "docs/evidence/member-handoffs-20261129/member5/original-http-smoke.json",
+      "sourceSha256": "2fc56aa861b77a493a331a53e04d4880c0c46aa213b8003d39ec962a5eb36c39",
+      "publishedSha256": "af4a91d3c8a849a7be7102a34fec478963a10af95486d1be0e248533b6ea7ae8",
+      "kind": "historical member evidence, not a new run",
+      "changeKind": "reviewed historical summary export, original date/outcomes preserved"
+    }
+  ],
+  "excluded": [
+    {
+      "source": "member2/bin/auth-service-1.0.0.jar",
+      "reason": "compiled or Office/presentation output; original archive retained privately; Markdown handoff retained"
+    },
+    {
+      "source": "member2/bin/cinema-observability-1.0.0.jar",
+      "reason": "compiled or Office/presentation output; original archive retained privately; Markdown handoff retained"
+    },
+    {
+      "source": "member2/bin/cinema-security-1.0.0.jar",
+      "reason": "compiled or Office/presentation output; original archive retained privately; Markdown handoff retained"
+    },
+    {
+      "source": "member2/docs/member2-presentation.pptx",
+      "reason": "compiled or Office/presentation output; original archive retained privately; Markdown handoff retained"
+    },
+    {
+      "source": "member2/docs/member2-report.docx",
+      "reason": "compiled or Office/presentation output; original archive retained privately; Markdown handoff retained"
+    },
+    {
+      "source": "member2/docs/team-handoff.docx",
+      "reason": "compiled or Office/presentation output; original archive retained privately; Markdown handoff retained"
+    },
+    {
+      "source": "member2/evidence/build.log",
+      "reason": "raw original evidence retained outside Git; reviewed original summary exported separately; fresh tests will be recorded"
+    },
+    {
+      "source": "member2/evidence/http-smoke.json",
+      "reason": "raw original evidence retained outside Git; reviewed original summary exported separately; fresh tests will be recorded"
+    },
+    {
+      "source": "member2/evidence/junit-summary.json",
+      "reason": "raw original evidence retained outside Git; reviewed original summary exported separately; fresh tests will be recorded"
+    },
+    {
+      "source": "member2/evidence/runtime.log",
+      "reason": "raw original evidence retained outside Git; reviewed original summary exported separately; fresh tests will be recorded"
+    },
+    {
+      "source": "member2/evidence/TEST-REPORT.html",
+      "reason": "raw original evidence retained outside Git; reviewed original summary exported separately; fresh tests will be recorded"
+    },
+    {
+      "source": "member2/scripts/make_documents.py",
+      "reason": "local document-generation/packaging tool; not needed to build or run services"
+    },
+    {
+      "source": "member2/scripts/package.py",
+      "reason": "local document-generation/packaging tool; not needed to build or run services"
+    },
+    {
+      "source": "member2/evidence/surefire/edu.cinema.auth.ExternalBusinessTest.txt",
+      "reason": "raw original evidence retained outside Git; reviewed original summary exported separately; fresh tests will be recorded"
+    },
+    {
+      "source": "member2/evidence/surefire/edu.cinema.auth.LoggingTest.txt",
+      "reason": "raw original evidence retained outside Git; reviewed original summary exported separately; fresh tests will be recorded"
+    },
+    {
+      "source": "member2/evidence/surefire/edu.cinema.auth.SecurityIntegrationTest.txt",
+      "reason": "raw original evidence retained outside Git; reviewed original summary exported separately; fresh tests will be recorded"
+    },
+    {
+      "source": "member2/evidence/surefire/TEST-edu.cinema.auth.ExternalBusinessTest.xml",
+      "reason": "raw original evidence retained outside Git; reviewed original summary exported separately; fresh tests will be recorded"
+    },
+    {
+      "source": "member2/evidence/surefire/TEST-edu.cinema.auth.LoggingTest.xml",
+      "reason": "raw original evidence retained outside Git; reviewed original summary exported separately; fresh tests will be recorded"
+    },
+    {
+      "source": "member2/evidence/surefire/TEST-edu.cinema.auth.SecurityIntegrationTest.xml",
+      "reason": "raw original evidence retained outside Git; reviewed original summary exported separately; fresh tests will be recorded"
+    },
+    {
+      "source": "member5/bin/checkin-service-1.0.0.jar",
+      "reason": "compiled or Office/presentation output; original archive retained privately; Markdown handoff retained"
+    },
+    {
+      "source": "member5/docs/member5-report.docx",
+      "reason": "compiled or Office/presentation output; original archive retained privately; Markdown handoff retained"
+    },
+    {
+      "source": "member5/docs/team-handoff.docx",
+      "reason": "compiled or Office/presentation output; original archive retained privately; Markdown handoff retained"
+    },
+    {
+      "source": "member5/evidence/http-smoke.json",
+      "reason": "raw original evidence retained outside Git; reviewed original summary exported separately; fresh tests will be recorded"
+    },
+    {
+      "source": "member5/evidence/junit-summary.json",
+      "reason": "raw original evidence retained outside Git; reviewed original summary exported separately; fresh tests will be recorded"
+    },
+    {
+      "source": "member5/evidence/README.md",
+      "reason": "raw original evidence retained outside Git; reviewed original summary exported separately; fresh tests will be recorded"
+    },
+    {
+      "source": "member5/evidence/runtime.log",
+      "reason": "raw original evidence retained outside Git; reviewed original summary exported separately; fresh tests will be recorded"
+    },
+    {
+      "source": "member5/evidence/TEST-REPORT.html",
+      "reason": "raw original evidence retained outside Git; reviewed original summary exported separately; fresh tests will be recorded"
+    },
+    {
+      "source": "member5/scripts/fix_slides.py",
+      "reason": "local document-generation/packaging tool; not needed to build or run services"
+    },
+    {
+      "source": "member5/scripts/package.py",
+      "reason": "local document-generation/packaging tool; not needed to build or run services"
+    },
+    {
+      "source": "member5/evidence/surefire/edu.cinema.checkin.service.CheckinConcurrencyTest.txt",
+      "reason": "raw original evidence retained outside Git; reviewed original summary exported separately; fresh tests will be recorded"
+    },
+    {
+      "source": "member5/evidence/surefire/edu.cinema.checkin.service.CheckinServiceTest.txt",
+      "reason": "raw original evidence retained outside Git; reviewed original summary exported separately; fresh tests will be recorded"
+    },
+    {
+      "source": "member5/evidence/surefire/edu.cinema.checkin.service.ExternalBusinessTest.txt",
+      "reason": "raw original evidence retained outside Git; reviewed original summary exported separately; fresh tests will be recorded"
+    },
+    {
+      "source": "member5/evidence/surefire/TEST-edu.cinema.checkin.service.CheckinConcurrencyTest.xml",
+      "reason": "raw original evidence retained outside Git; reviewed original summary exported separately; fresh tests will be recorded"
+    },
+    {
+      "source": "member5/evidence/surefire/TEST-edu.cinema.checkin.service.CheckinServiceTest.xml",
+      "reason": "raw original evidence retained outside Git; reviewed original summary exported separately; fresh tests will be recorded"
+    },
+    {
+      "source": "member5/evidence/surefire/TEST-edu.cinema.checkin.service.ExternalBusinessTest.xml",
+      "reason": "raw original evidence retained outside Git; reviewed original summary exported separately; fresh tests will be recorded"
+    },
+    {
+      "source": "member5/docs/member5-presentation/member5-presentation.pptx",
+      "reason": "compiled or Office/presentation output; original archive retained privately; Markdown handoff retained"
+    },
+    {
+      "source": "member5/docs/member5-presentation/slides/01.slide",
+      "reason": "compiled or Office/presentation output; original archive retained privately; Markdown handoff retained"
+    },
+    {
+      "source": "member5/docs/member5-presentation/slides/02.slide",
+      "reason": "compiled or Office/presentation output; original archive retained privately; Markdown handoff retained"
+    },
+    {
+      "source": "member5/docs/member5-presentation/slides/03.slide",
+      "reason": "compiled or Office/presentation output; original archive retained privately; Markdown handoff retained"
+    },
+    {
+      "source": "member5/docs/member5-presentation/slides/04.slide",
+      "reason": "compiled or Office/presentation output; original archive retained privately; Markdown handoff retained"
+    },
+    {
+      "source": "member5/docs/member5-presentation/slides/05.slide",
+      "reason": "compiled or Office/presentation output; original archive retained privately; Markdown handoff retained"
+    },
+    {
+      "source": "member5/docs/member5-presentation/slides/06.slide",
+      "reason": "compiled or Office/presentation output; original archive retained privately; Markdown handoff retained"
+    },
+    {
+      "source": "member5/docs/member5-presentation/slides/07.slide",
+      "reason": "compiled or Office/presentation output; original archive retained privately; Markdown handoff retained"
+    },
+    {
+      "source": "member5/docs/member5-presentation/slides/08.slide",
+      "reason": "compiled or Office/presentation output; original archive retained privately; Markdown handoff retained"
+    }
+  ],
+  "unchangedBuildAndSourceFiles": {
+    "member2": 27,
+    "member5": 39
+  },
+  "sourceAndBuildContentComparison": {
+    "files": 66,
+    "status": "PASS",
+    "policy": "business Java/resources/POM content identical to supplied handoffs, excluding global Git LF normalization"
+  },
+  "adaptationScope": [
+    "optional outer Maven reactor",
+    "source-only publication/gitignore/docs",
+    "smoke scripts readiness/loopback and disabled demo MQ listeners",
+    "original default framework versions, Java sources and test assertions unchanged"
+  ],
+  "additionalHandoffDocuments": [
+    {
+      "source": "其他组员_使用与统一集成说明.txt",
+      "destination": "backend/member2/docs/GROUP-USAGE-FROM-TEXT.md",
+      "sourceSha256": "826fbc677626057e400f3ace6225b775d8d50ad644949210aff4a4983d261b30",
+      "publishedSha256": "365105fe7c18caa112d1d571981771051b454345684c5d1111519ec1c7109d0d",
+      "conversion": "TXT to Markdown, private identifiers redacted; original retained locally"
+    },
+    {
+      "source": "team-handoff.docx",
+      "destination": "backend/member5/docs/HANDOFF-FROM-WORD.md",
+      "sourceSha256": "1b946cb5e12fb11353816e87cf585643fe7a6196d7f9ea4c25dfe3bc64603036",
+      "publishedSha256": "04297f8ce7c8f5b0cce910e330b70f26d8fb9c1c75f8dbf9c9014a76e64ebe9a",
+      "conversion": "DOCX paragraph/table text to Markdown; Office metadata not published; original retained locally"
+    }
+  ]
+}

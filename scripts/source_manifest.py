@@ -6,7 +6,7 @@ if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
 
 root = Path(__file__).resolve().parents[1]
-allowed_suffixes = {'.java', '.xml', '.yml', '.yaml', '.sql', '.py', '.md', '.json', '.png', '.log', '.example', '.txt'}
+allowed_suffixes = {'.java', '.xml', '.yml', '.yaml', '.sql', '.py', '.md', '.json', '.png', '.log', '.example', '.txt', '.imports'}
 files = []
 for path in root.rglob('*'):
     rel = path.relative_to(root)

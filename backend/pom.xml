@@ -12,6 +12,16 @@
         <module>cinema-coordinator</module>
     </modules>
 
+    <profiles>
+        <profile>
+            <id>team-handoff</id>
+            <modules>
+                <module>member2</module>
+                <module>member5</module>
+            </modules>
+        </profile>
+    </profiles>
+
     <properties>
         <java.version>17</java.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>

@@ -1,0 +1,12 @@
+{
+  "status": "FAIL",
+  "scope": "first HTTP smoke attempts, not JUnit",
+  "member2": "review runner set MANAGEMENT_SERVER_ADDRESS without a separate management port; removed that runner environment setting",
+  "member5": "health was UP before CommandLineRunner had seeded checker; login returned UnknownAccountException/500",
+  "preserved": "full sanitized attempt1 runtime/console logs",
+  "correction": "smoke clients enable probes, wait readiness, bind loopback; checkin dev smoke disables MQ listeners; Java business sources/tests unchanged",
+  "recheck": {
+    "member2": "15 actual HTTP checks PASS",
+    "member5": "6 actual HTTP checks PASS"
+  }
+}

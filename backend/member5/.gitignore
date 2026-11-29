@@ -1,0 +1,9 @@
+target/
+.env
+.env.*
+*.log
+# Generated local evidence is reviewed and exported under root docs/evidence.
+/evidence/
+__pycache__/
+.idea/
+.DS_Store

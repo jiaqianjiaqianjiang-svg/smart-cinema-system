@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "<REDACTED_LOCAL_PATH>", line 144, in <module>
+    main()
+    ~~~~^^
+  File "<REDACTED_LOCAL_PATH>", line 95, in main
+    with urllib.request.urlopen(req, timeout=5) as res:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "<REDACTED_LOCAL_PATH>", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "<REDACTED_LOCAL_PATH>", line 495, in open
+    response = meth(req, response)
+  File "<REDACTED_LOCAL_PATH>", line 604, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "<REDACTED_LOCAL_PATH>", line 533, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "<REDACTED_LOCAL_PATH>", line 466, in _call_chain
+    result = func(*args)
+  File "<REDACTED_LOCAL_PATH>", line 613, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 500: 

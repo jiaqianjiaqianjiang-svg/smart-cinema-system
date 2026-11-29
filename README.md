@@ -4,7 +4,7 @@
 
 仓库：https://github.com/jiaqianjiaqianjiang-svg/smart-cinema-system
 
-发布状态：本地Git与验收已完成，GitHub网页登录尚未完成；远程仓库/分支、Actions及URL Clone验证需授权后继续。以下是发布后的共享使用步骤，实际进度以docs/round4-delivery.md为准。
+发布状态（2026-11-29）：公开仓库已建立，main、integration、feat/jjq-schedule和v0.3.0-jjq已推送，匿名URL Clone成功。首次Actions及远程克隆构建/运行正在实测，最终结果见docs/round4-delivery.md。
 
 | 成员 | 职责 | 开发分支 |
 | --- | --- | --- |

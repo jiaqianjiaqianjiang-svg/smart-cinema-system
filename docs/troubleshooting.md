@@ -19,3 +19,6 @@
 | CI失败 | 看实际Surefire/Actions，保留失败，不删测试 |
 
 数据库恢复、删除卷、公共API修改前先确认影响和备份。历史Nacos单节点peer恢复不能直接套用生产多节点。
+# GitHub CI未出现运行记录
+
+推送后先查看Actions，确认事件、分支、head SHA及结论；没有记录不能视为测试成功。Backend CI保留workflow_dispatch入口，可在Actions选择分支手动Run workflow，或用 `gh workflow run backend-ci.yml --ref 本人分支`。必须记录手动触发方式和实际SHA，不用本机PASS替代云端结果；后续PR/推送也要检查真实运行。main要求Java 17 / Maven verify检查成功，审批人数为0，未配置企业级限制。

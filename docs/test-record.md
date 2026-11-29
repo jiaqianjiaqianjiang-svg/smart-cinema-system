@@ -1,3 +1,7 @@
+# 第四阶段远程验收追加（2026-11-29）
+
+Public仓库与三分支/标签已推送。GitHub真实Actions运行46227410922（workflow_dispatch、ubuntu-24.04/Temurin17），实际下载Surefire报告36项，失败/错误/跳过0；匿名GitHub URL全新Clone、标准backend Maven构建36项通过，新随机.env/全新数据卷八服务全healthy、API/Nacos消费者/唯一Leader烟测PASS。远程Clone复用昨日从空缓存下载的依赖，云端首次运行独立下载，不依赖私有.env或个人缓存。新证据evidence/round4/github-*及main-protection-response-20261129.json，详细命令和范围见round4-delivery.md末节。原11月28日“待授权”记录作为历史检查点保留；本轮未删除原记录或测试。最初push未出现自动运行，首次通过的是手动事件，后续事件另记。
+
 # 第四阶段追加（2026-11-28）
 
 原工程与backend布局分别执行Java17 Maven clean verify：实际均36项，失败/错误/跳过均0。未删除原测试。Windows新建独立Compose项目、真实MySQL/Nacos/Sentinel/ZooKeeper；第三轮场次取消/HTTP Mock退款幂等/Leader补偿、双实例共享库读写与故障恢复、Dashboard调规则/重启恢复、Sentinel熔断和ZooKeeper退出/kill/断连恢复均PASS。宿主Java＋容器消费者通过真实Nacos调用得到HTTP200及local-ide-demo响应头。原194项文件哈希未变，原库保留。命令、范围和逐项证据见[round4-delivery.md](round4-delivery.md)及evidence/round4/。

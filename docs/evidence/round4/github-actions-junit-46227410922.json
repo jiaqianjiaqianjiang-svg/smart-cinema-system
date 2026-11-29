@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "runUrl": "https://github.com/jiaqianjiaqianjiang-svg/smart-cinema-system/actions/runs/46227410922",
+  "event": "workflow_dispatch",
+  "environment": "GitHub-hosted ubuntu-24.04 / Temurin17 / no local .env or original Maven cache",
+  "headSha": "f43adebd0a159612d3783629e458fdda6773b39a",
+  "suites": [
+    {
+      "suite": "cn.jjq.cinema.consumer.CallCircuitTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "cn.jjq.cinema.consumer.ConsumerFailureTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "cn.jjq.cinema.coordinator.CancellationCompensatorTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "cn.jjq.cinema.coordinator.CoordinatorReadinessTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "cn.jjq.cinema.coordinator.LeaderCoordinatorTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "cn.jjq.cinema.coordinator.Round2CoordinatorTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "cn.jjq.cinema.coordinator.Round3MockTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "cn.jjq.cinema.schedule.Round3BusinessTest",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "cn.jjq.cinema.schedule.ScheduleServiceTest",
+      "tests": 15,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "totals": {
+    "tests": 36,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "scope": "actual downloaded Surefire artifact; H2/Curator/HTTP simulation, not MySQL container acceptance"
+}

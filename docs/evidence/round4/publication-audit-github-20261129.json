@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "trackedFiles": 294,
+  "historicalBlobsChecked": 332,
+  "findings": [],
+  "scope": "automated text/path/credential exclusions; screenshot permissions also require human review"
+}

@@ -1,3 +1,5 @@
+2026-11-29收尾：integration真实CI 46228370703成功，但PR检查列表为空，main必需状态门禁拒绝合并。保留失败/拒绝证据，最终仅暂缓GitHub强制状态关联，PR/禁强推/禁删保留；原Java测试未修改，继续实际运行并审查CI，不使用管理员绕过或人工成功状态。详见pr-ci-association-issue-20261129.json。
+
 2026-11-29补充：个人提交84743b0云端运行46228066049通过，事件为workflow_dispatch。多次push/PR未观察到自动运行，配置/Actions启用状态已检查，原因未定；不得将手动结果标为自动。见round4-delivery末节及github-publication-observation-20261129.json。
 
 # 第四阶段远程验收追加（2026-11-29）

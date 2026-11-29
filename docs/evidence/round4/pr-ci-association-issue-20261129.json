@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-29",
+  "headSha": "c469c084dbc70492cf9403f251890fa09ab44255",
+  "realCiRun": "https://github.com/jiaqianjiaqianjiang-svg/smart-cinema-system/actions/runs/46228370703",
+  "realCiConclusion": "success",
+  "restCheckRun": {
+    "name": "Java 17 / Maven verify",
+    "appId": 15368,
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "pullRequest": "https://github.com/jiaqianjiaqianjiang-svg/smart-cinema-system/pull/2",
+  "graphqlStatusCheckRollup": [],
+  "ghPrChecks": "no checks reported on integration",
+  "mergeAttempt": "rejected by base branch policy; no admin bypass used",
+  "finalPolicy": "retain PR, no force pushes, no deletion, zero required approvals; defer required-status gate until actual push/PR checks associate correctly",
+  "reason": "user explicitly requested not to configure protection that makes all members unable to merge",
+  "unchanged": "all original Java tests/assertions preserved; real CI still executed and reviewed; no synthetic passing status posted"
+}

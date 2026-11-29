@@ -4,7 +4,7 @@
 
 仓库：https://github.com/jiaqianjiaqianjiang-svg/smart-cinema-system
 
-发布状态（2026-11-29）：公开仓库、三个初始分支和v0.3.0-jjq均已推送。GitHub云端Java17验证36项全部通过；匿名远程Clone构建36项通过，并使用独立.env/空数据卷完成八服务运行验收。main已配置PR、成功CI检查、禁止强推/删除。CI通过来自真实手动触发；push/PR自动触发虽已配置，当前环境尚未观察到自动运行，需继续排查。完整记录见[第四阶段交付](docs/round4-delivery.md)，[首次真实CI](https://github.com/jiaqianjiaqianjiang-svg/smart-cinema-system/actions/runs/46227410922)。
+发布状态（2026-11-29）：公开仓库、三个初始分支和v0.3.0-jjq均已推送。GitHub云端Java17验证36项全部通过；匿名远程Clone构建36项通过，并使用独立.env/空数据卷完成八服务运行验收。main已配置PR及禁止强推/删除；因CI结果尚未关联PR，暂缓强制状态门禁以免锁住所有成员。CI通过来自真实手动触发；push/PR自动触发虽已配置，当前环境尚未观察到自动运行，需继续排查。完整记录见[第四阶段交付](docs/round4-delivery.md)，[首次真实CI](https://github.com/jiaqianjiaqianjiang-svg/smart-cinema-system/actions/runs/46227410922)。
 
 | 成员 | 职责 | 开发分支 |
 | --- | --- | --- |

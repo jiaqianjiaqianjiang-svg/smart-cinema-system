@@ -93,3 +93,12 @@ GitHub地址为 https://github.com/jiaqianjiaqianjiang-svg/smart-cinema-system �
 已核对YAML的push(main/integration/feat/**)及pull_request(main/integration)配置、Actions启用/工作流active；当前环境中多次push和PR创建仍未出现自动事件。包括使用本人OAuth Git凭据的推送也未观察到自动运行，原因尚未确定。以上两次success均为workflow_dispatch，不宣称自动push/PR触发已实测成功。这是本轮保留的问题；后续在GitHub界面排查账号/事件限制，期间用手动入口核对同SHA并保留真实结果，不能把无run视为通过。未引入额外服务器/Webhook/Jenkins来掩盖限制，也未放宽Java测试或必需检查。
 
 公开范围、历史审计、分支保护、远程Clone和两种运行模式已有真实证据。正常成员加入步骤与六条分支映射见CONTRIBUTING/AGENTS；完整群消息见group-chat-message.md。最新分支/SHA以GitHub和git rev-parse HEAD为准，观察快照github-publication-observation-20261129.json只是采集时刻，不冒充后续合并后的最新SHA。
+
+
+### main保护最终配置与平台关联问题
+
+integration提交c469c084dbc70492cf9403f251890fa09ab44255的真实CI运行46228370703成功，REST CheckRun显示GitHub Actions app15368及Java 17 / Maven verify成功；但PR #2的GraphQL statusCheckRollup仍为空，gh pr checks显示no checks，正常合并被分支策略拒绝。未使用--admin、未强推、未发布人工伪造的passing status。
+
+按任务明确要求“不要设置导致所有成员均无法正常合并的复杂保护规则”，最终保留main的PR、禁止force push/删除、会话解决，审批人数0、管理员不强制；暂缓required_status_checks（null），待自动push/PR事件及检查关联修复后再启用。原先尝试配置必需检查的回执保留为历史，最终设置见main-protection-final-20261129.json，问题证据见pr-ci-association-issue-20261129.json。Java业务、原36项测试/断言和实际CI执行要求没有删减；当前每次PR由提交者手动运行同SHA的CI并审核真实结果。
+
+因此本轮已完成公开仓库、源码/标签/分支、协作规范、云端与远程Clone真实验收；尚未实测成功的是自动push/PR触发及其必需检查关联。不能把这两项标记为已完成，不用本地测试或手动事件代替其结论。

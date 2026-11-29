@@ -84,3 +84,12 @@ GitHub地址为 https://github.com/jiaqianjiaqianjiang-svg/smart-cinema-system �
 - 当前main仍是已验证个人模块的初始集成，其他五人业务尚未迁入；订单事务/锁/退款幂等、正式认证、票券检票、前端与Kubernetes待各负责人完成。API/表归属、主库协同冻结或独立库协议等待确认事项保持不变。
 
 本阶段没有部署公共业务服务器或完整售票系统。最终分支/SHA以git log及远程分支为准，当前个人分支feat/jjq-schedule；后续以已完成的任务提交和PR同步，不提交每次临时修改。
+
+
+### 自动触发观测与初始PR
+
+当前个人提交84743b0f03a37232b99164f74bf9dad6bb407919再次实际通过云端CI：https://github.com/jiaqianjiaqianjiang-svg/smart-cinema-system/actions/runs/46228066049 。个人发布PR为 https://github.com/jiaqianjiaqianjiang-svg/smart-cinema-system/pull/1 ，仅包含本人协作配置、文档及证据，已检查无Java业务/测试删除和其他成员代码。初始导入按PR进入integration，再PR到main，不直接强推或绕过保护。
+
+已核对YAML的push(main/integration/feat/**)及pull_request(main/integration)配置、Actions启用/工作流active；当前环境中多次push和PR创建仍未出现自动事件。包括使用本人OAuth Git凭据的推送也未观察到自动运行，原因尚未确定。以上两次success均为workflow_dispatch，不宣称自动push/PR触发已实测成功。这是本轮保留的问题；后续在GitHub界面排查账号/事件限制，期间用手动入口核对同SHA并保留真实结果，不能把无run视为通过。未引入额外服务器/Webhook/Jenkins来掩盖限制，也未放宽Java测试或必需检查。
+
+公开范围、历史审计、分支保护、远程Clone和两种运行模式已有真实证据。正常成员加入步骤与六条分支映射见CONTRIBUTING/AGENTS；完整群消息见group-chat-message.md。最新分支/SHA以GitHub和git rev-parse HEAD为准，观察快照github-publication-observation-20261129.json只是采集时刻，不冒充后续合并后的最新SHA。

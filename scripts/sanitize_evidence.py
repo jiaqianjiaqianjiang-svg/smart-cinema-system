@@ -19,6 +19,8 @@ def sanitize(text):
         return mapping[value]
     text=re.sub(r'\b(?:\d{1,3}\.){3}\d{1,3}\b',ip,text)
     text=re.sub(r'(?i)(?:Set-Cookie|Cookie):[^\r\n]+','Cookie: <REDACTED_SESSION>',text)
+    text=re.sub(r'\beyJ[A-Za-z0-9_-]{15,}\.[A-Za-z0-9_-]{15,}\.[A-Za-z0-9_-]{15,}','<REDACTED_JWT>',text)
+    text=re.sub(r'(?i)(Authorization\s*[:=]\s*Bearer\s+)[^\s"\'<>]+',r'\1<REDACTED_SERVICE_CREDENTIAL>',text)
     return text
 
 def sanitize_document(text):

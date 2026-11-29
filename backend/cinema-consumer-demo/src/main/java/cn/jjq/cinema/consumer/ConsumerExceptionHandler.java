@@ -13,7 +13,9 @@ public class ConsumerExceptionHandler {
         return ResponseEntity.status(503).header("X-Sentinel-Blocked","degrade")
                 .body(new ApiError(503,"下游调用已熔断，稍后允许探测恢复"));
     }
-    public record ApiError(int code, String message) {}
+    public record ApiError(int code, String message, String traceId) {
+        public ApiError(int code,String message){this(code,message,cn.jjq.cinema.consumer.support.TraceContext.current());}
+    }
 
     @ExceptionHandler(RestClientException.class)
     public ResponseEntity<ApiError> upstream(RestClientException ex) {

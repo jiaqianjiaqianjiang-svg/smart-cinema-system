@@ -18,4 +18,9 @@
         <dependency><groupId>org.springframework.boot</groupId><artifactId>spring-boot-starter-test</artifactId><scope>test</scope></dependency>
     </dependencies>
     <build><plugins><plugin><groupId>org.springframework.boot</groupId><artifactId>spring-boot-maven-plugin</artifactId><configuration><mainClass>cn.jjq.cinema.schedule.ScheduleApplication</mainClass></configuration></plugin></plugins></build>
+    <profiles><profile><id>member2-compat</id><dependencies><dependency><groupId>edu.cinema</groupId><artifactId>cinema-security</artifactId><version>1.0.0</version></dependency></dependencies><build><plugins><plugin><groupId>org.codehaus.mojo</groupId><artifactId>build-helper-maven-plugin</artifactId><version>3.5.0</version>
+      <executions>
+        <execution><id>member2-adapter</id><phase>generate-sources</phase><goals><goal>add-source</goal></goals><configuration><sources><source>src/member2-compat/java</source></sources></configuration></execution>
+        <execution><id>member2-compat-tests</id><phase>generate-test-sources</phase><goals><goal>add-test-source</goal></goals><configuration><sources><source>src/member2-compat-test/java</source></sources></configuration></execution>
+      </executions></plugin></plugins></build></profile></profiles>
 </project>

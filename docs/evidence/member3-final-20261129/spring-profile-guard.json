@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "environment": "final ZIP default JAR, isolated H2, no peer components",
+  "exitCode": 1,
+  "runtimeProfileAloneRejected": true,
+  "requiredMissingComponentMessageObserved": true,
+  "temporaryJvmStopped": true
+}

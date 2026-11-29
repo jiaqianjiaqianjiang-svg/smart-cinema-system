@@ -1,0 +1,188 @@
+{
+  "environment": "real MySQL durable local operations + unchanged HTTP MOCK; not formal order integration",
+  "operationId": "856d81e9-ee18-4383-8f62-ced2744ad475",
+  "first": {
+    "id": 15,
+    "movieId": 12,
+    "cinemaId": 1,
+    "hallId": 15,
+    "startTime": "2027-01-03T15:00:00",
+    "endTime": "2027-01-03T17:00:00",
+    "price": 35.0,
+    "status": "SCHEDULED",
+    "createdAt": "2026-11-29T17:53:16.802",
+    "saleStatus": "OPEN",
+    "version": 3,
+    "initializationMode": "MOCK",
+    "initializedVersion": 3,
+    "saleCutoff": "2027-01-03T14:55:00",
+    "operationId": "856d81e9-ee18-4383-8f62-ced2744ad475"
+  },
+  "replay": {
+    "id": 15,
+    "movieId": 12,
+    "cinemaId": 1,
+    "hallId": 15,
+    "startTime": "2027-01-03T15:00:00",
+    "endTime": "2027-01-03T17:00:00",
+    "price": 35.0,
+    "status": "SCHEDULED",
+    "createdAt": "2026-11-29T17:53:16.802",
+    "saleStatus": "OPEN",
+    "version": 3,
+    "initializationMode": "MOCK",
+    "initializedVersion": 3,
+    "saleCutoff": "2027-01-03T14:55:00",
+    "operationId": "856d81e9-ee18-4383-8f62-ced2744ad475"
+  },
+  "before": {
+    "operationId": "856d81e9-ee18-4383-8f62-ced2744ad475",
+    "kind": "UPDATE",
+    "targetId": 15,
+    "status": "SUCCEEDED",
+    "error": null,
+    "createdAt": "2026-11-29T17:53:16.906",
+    "updatedAt": "2026-11-29T17:53:16",
+    "targets": [
+      {
+        "saleStatus": "OPEN",
+        "status": "SCHEDULED",
+        "operationId": "856d81e9-ee18-4383-8f62-ced2744ad475",
+        "version": 3,
+        "showtimeId": 15
+      }
+    ],
+    "phases": [
+      {
+        "showtimeId": 15,
+        "phase": "freeze",
+        "response": {
+          "operationId": "856d81e9-ee18-4383-8f62-ced2744ad475-15-freeze",
+          "version": 3,
+          "mode": "MOCK",
+          "status": "SUCCEEDED",
+          "seatCount": 6,
+          "pendingOrders": 0,
+          "paidOrders": 0,
+          "cancelledOrders": 0,
+          "refundedOrders": 0,
+          "voidedTickets": 0,
+          "anomalies": [],
+          "refundedAmount": 0.0
+        }
+      },
+      {
+        "showtimeId": 15,
+        "phase": "initialize",
+        "response": {
+          "operationId": "856d81e9-ee18-4383-8f62-ced2744ad475-15-initialize",
+          "version": 3,
+          "mode": "MOCK",
+          "status": "SUCCEEDED",
+          "seatCount": 6,
+          "pendingOrders": 0,
+          "paidOrders": 0,
+          "cancelledOrders": 0,
+          "refundedOrders": 0,
+          "voidedTickets": 0,
+          "anomalies": [],
+          "refundedAmount": 0.0
+        }
+      },
+      {
+        "showtimeId": 15,
+        "phase": "unfreeze",
+        "response": {
+          "operationId": "856d81e9-ee18-4383-8f62-ced2744ad475-15-unfreeze",
+          "version": 3,
+          "mode": "MOCK",
+          "status": "SUCCEEDED",
+          "seatCount": 6,
+          "pendingOrders": 0,
+          "paidOrders": 0,
+          "cancelledOrders": 0,
+          "refundedOrders": 0,
+          "voidedTickets": 0,
+          "anomalies": [],
+          "refundedAmount": 0.0
+        }
+      }
+    ]
+  },
+  "after": {
+    "operationId": "856d81e9-ee18-4383-8f62-ced2744ad475",
+    "kind": "UPDATE",
+    "targetId": 15,
+    "status": "SUCCEEDED",
+    "error": null,
+    "createdAt": "2026-11-29T17:53:16.906",
+    "updatedAt": "2026-11-29T17:53:16",
+    "targets": [
+      {
+        "saleStatus": "OPEN",
+        "showtimeId": 15,
+        "version": 3,
+        "operationId": "856d81e9-ee18-4383-8f62-ced2744ad475",
+        "status": "SCHEDULED"
+      }
+    ],
+    "phases": [
+      {
+        "response": {
+          "operationId": "856d81e9-ee18-4383-8f62-ced2744ad475-15-freeze",
+          "version": 3,
+          "mode": "MOCK",
+          "status": "SUCCEEDED",
+          "seatCount": 6,
+          "pendingOrders": 0,
+          "paidOrders": 0,
+          "cancelledOrders": 0,
+          "refundedOrders": 0,
+          "voidedTickets": 0,
+          "anomalies": [],
+          "refundedAmount": 0.0
+        },
+        "phase": "freeze",
+        "showtimeId": 15
+      },
+      {
+        "response": {
+          "operationId": "856d81e9-ee18-4383-8f62-ced2744ad475-15-initialize",
+          "version": 3,
+          "mode": "MOCK",
+          "status": "SUCCEEDED",
+          "seatCount": 6,
+          "pendingOrders": 0,
+          "paidOrders": 0,
+          "cancelledOrders": 0,
+          "refundedOrders": 0,
+          "voidedTickets": 0,
+          "anomalies": [],
+          "refundedAmount": 0.0
+        },
+        "phase": "initialize",
+        "showtimeId": 15
+      },
+      {
+        "response": {
+          "operationId": "856d81e9-ee18-4383-8f62-ced2744ad475-15-unfreeze",
+          "version": 3,
+          "mode": "MOCK",
+          "status": "SUCCEEDED",
+          "seatCount": 6,
+          "pendingOrders": 0,
+          "paidOrders": 0,
+          "cancelledOrders": 0,
+          "refundedOrders": 0,
+          "voidedTickets": 0,
+          "anomalies": [],
+          "refundedAmount": 0.0
+        },
+        "phase": "unfreeze",
+        "showtimeId": 15
+      }
+    ]
+  },
+  "mockEffectsUnchanged": true,
+  "status": "PASS"
+}

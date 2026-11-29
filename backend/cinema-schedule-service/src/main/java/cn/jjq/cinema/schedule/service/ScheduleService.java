@@ -93,9 +93,14 @@ public class ScheduleService {
                 .orElseThrow(() -> new ApiException(HttpStatus.NOT_FOUND, "电影不存在"));
     }
 
-    private Models.Movie lockMovie(long id) {
+    Models.Movie lockMovie(long id) {
         return jdbc.query("SELECT * FROM movie WHERE id=? FOR UPDATE", MOVIE, id).stream().findFirst()
                 .orElseThrow(() -> new ApiException(HttpStatus.NOT_FOUND, "电影不存在"));
+    }
+
+    Models.Hall lockHall(long id) {
+        return jdbc.query("SELECT * FROM hall WHERE id=? FOR UPDATE",HALL,id).stream().findFirst()
+                .orElseThrow(()->new ApiException(HttpStatus.NOT_FOUND,"影厅不存在"));
     }
 
     @Transactional
@@ -227,7 +232,7 @@ public class ScheduleService {
     public Models.Showtime cancelShowtime(long id,String operation,Long version){return lifecycle.getObject().cancel(id,operation,version);}
 
     public List<Models.SeatStatus> seatsForShowtime(long id) {
-        showtime(id);
+        publicShowtime(id);
         return orderPort.seatsForShowtime(id);
     }
 }

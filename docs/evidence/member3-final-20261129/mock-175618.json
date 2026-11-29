@@ -1,0 +1,438 @@
+{
+  "phase": "mock",
+  "environment": "Docker Compose / shared MySQL 8.4 / loopback HTTP",
+  "started": "2026-11-29 17:55:30",
+  "result": {
+    "initial": {
+      "audit": [
+        {
+          "requestId": "reconcile-598648694",
+          "duplicate": false,
+          "traceId": "6c43b2e9-d41b-4541-bfc9-7e9a655d040c",
+          "caller": "B",
+          "at": "2026-11-29T09:54:42.650804885Z"
+        },
+        {
+          "requestId": "reconcile-598648695",
+          "duplicate": false,
+          "traceId": "c44d90d8-e172-4636-aa2c-a8c4743de6a9",
+          "caller": "B",
+          "at": "2026-11-29T09:54:46.089528624Z"
+        },
+        {
+          "requestId": "reconcile-598648696",
+          "duplicate": false,
+          "traceId": "a7b45f6d-f2d7-4848-b7cd-0e5d968aed4b",
+          "caller": "B",
+          "at": "2026-11-29T09:54:49.098400442Z"
+        },
+        {
+          "requestId": "reconcile-598648697",
+          "duplicate": false,
+          "traceId": "e14904a2-5514-40c7-9fef-89c0e6709c31",
+          "caller": "B",
+          "at": "2026-11-29T09:54:52.105680875Z"
+        },
+        {
+          "requestId": "reconcile-598648698",
+          "duplicate": false,
+          "traceId": "9460fe71-dc8f-4a95-b338-d779aa1bfee0",
+          "caller": "B",
+          "at": "2026-11-29T09:54:55.118977419Z"
+        },
+        {
+          "requestId": "reconcile-598648699",
+          "duplicate": false,
+          "traceId": "49cb9f20-20a3-4b35-a8ad-856921fef570",
+          "caller": "B",
+          "at": "2026-11-29T09:54:58.125688675Z"
+        },
+        {
+          "requestId": "reconcile-598648700",
+          "duplicate": false,
+          "traceId": "9f60ee00-691e-4508-b02c-b23a2572790b",
+          "caller": "B",
+          "at": "2026-11-29T09:55:01.132376118Z"
+        },
+        {
+          "requestId": "reconcile-598648701",
+          "duplicate": false,
+          "traceId": "8707d425-d5d8-4278-a9c5-a8ae9b958804",
+          "caller": "B",
+          "at": "2026-11-29T09:55:04.140079944Z"
+        },
+        {
+          "requestId": "reconcile-598648702",
+          "duplicate": false,
+          "traceId": "aebd4cca-4a22-4bd1-9bde-400357eaa56f",
+          "caller": "B",
+          "at": "2026-11-29T09:55:07.150827611Z"
+        },
+        {
+          "requestId": "reconcile-598648703",
+          "duplicate": false,
+          "traceId": "349b64b0-2be9-46ae-8f24-1fb2095d61ec",
+          "caller": "B",
+          "at": "2026-11-29T09:55:10.159233272Z"
+        },
+        {
+          "requestId": "reconcile-598648704",
+          "duplicate": false,
+          "traceId": "d5acbc4e-3946-48ab-8096-85ba2108cd61",
+          "caller": "B",
+          "at": "2026-11-29T09:55:13.166684959Z"
+        },
+        {
+          "requestId": "reconcile-598648705",
+          "duplicate": false,
+          "traceId": "8d0ed9da-1a82-4479-88a5-a1ce1a4edb6d",
+          "caller": "B",
+          "at": "2026-11-29T09:55:16.173421779Z"
+        },
+        {
+          "requestId": "reconcile-598648706",
+          "duplicate": false,
+          "traceId": "a52b2dbc-aaa7-411f-881d-096ec09280f1",
+          "caller": "B",
+          "at": "2026-11-29T09:55:19.184418784Z"
+        },
+        {
+          "requestId": "reconcile-598648707",
+          "duplicate": false,
+          "traceId": "146df964-1db6-43ae-8180-601f67f04220",
+          "caller": "B",
+          "at": "2026-11-29T09:55:22.192455086Z"
+        },
+        {
+          "requestId": "reconcile-598648708",
+          "duplicate": false,
+          "traceId": "80bf3a89-86ed-4465-b09d-d3e26fdc6481",
+          "caller": "B",
+          "at": "2026-11-29T09:55:25.201370288Z"
+        },
+        {
+          "requestId": "reconcile-598648709",
+          "duplicate": false,
+          "traceId": "b1dc4755-2c12-42f6-9e7a-ce9e487dcfc2",
+          "caller": "B",
+          "at": "2026-11-29T09:55:28.210748068Z"
+        }
+      ],
+      "orders": [
+        {
+          "id": "expired-held",
+          "orderStatus": "CANCELLED",
+          "expiresAt": "1970-01-01T00:00:00Z",
+          "seatStatus": "AVAILABLE"
+        },
+        {
+          "id": "paid-wrong",
+          "orderStatus": "PAID",
+          "expiresAt": null,
+          "seatStatus": "SOLD"
+        },
+        {
+          "id": "cancelled-held",
+          "orderStatus": "CANCELLED",
+          "expiresAt": null,
+          "seatStatus": "AVAILABLE"
+        },
+        {
+          "id": "normal-paid",
+          "orderStatus": "PAID",
+          "expiresAt": null,
+          "seatStatus": "SOLD"
+        }
+      ],
+      "dedupCount": 16,
+      "repairEffects": 3,
+      "mode": "mock-only-volatile"
+    },
+    "stableLeaderCalls": [
+      {
+        "requestId": "reconcile-598648710",
+        "duplicate": false,
+        "traceId": "43ccd627-dcb9-48e0-8b61-3d47ac9350d8",
+        "caller": "B",
+        "at": "2026-11-29T09:55:31.220171737Z"
+      },
+      {
+        "requestId": "reconcile-598648711",
+        "duplicate": false,
+        "traceId": "cc2a1fd8-a64f-48d1-b07c-040932bd5ccd",
+        "caller": "B",
+        "at": "2026-11-29T09:55:34.226911897Z"
+      }
+    ],
+    "replay": {
+      "http": 200,
+      "body": {
+        "scanned": 4,
+        "repaired": 3,
+        "skipped": 1
+      },
+      "instance": null,
+      "blocked": null
+    },
+    "transitions": [
+      {
+        "action": "stop",
+        "oldLeader": "coordinator-b",
+        "newLeader": "coordinator-a"
+      },
+      {
+        "action": "kill",
+        "oldLeader": "coordinator-a",
+        "newLeader": "coordinator-b"
+      }
+    ],
+    "disconnectedAuditCount": 26,
+    "afterWaitingAuditCount": 26,
+    "disconnectedReadiness": {
+      "8083": 503,
+      "8084": 503
+    },
+    "restoredRoles": {
+      "coordinator-a": {
+        "instanceId": "A",
+        "role": "FOLLOWER",
+        "lastSuccessfulRequestId": null
+      },
+      "coordinator-b": {
+        "instanceId": "B",
+        "role": "LEADER",
+        "lastSuccessfulRequestId": "reconcile-598648725"
+      }
+    },
+    "final": {
+      "audit": [
+        {
+          "requestId": "reconcile-598648694",
+          "duplicate": false,
+          "traceId": "6c43b2e9-d41b-4541-bfc9-7e9a655d040c",
+          "caller": "B",
+          "at": "2026-11-29T09:54:42.650804885Z"
+        },
+        {
+          "requestId": "reconcile-598648695",
+          "duplicate": false,
+          "traceId": "c44d90d8-e172-4636-aa2c-a8c4743de6a9",
+          "caller": "B",
+          "at": "2026-11-29T09:54:46.089528624Z"
+        },
+        {
+          "requestId": "reconcile-598648696",
+          "duplicate": false,
+          "traceId": "a7b45f6d-f2d7-4848-b7cd-0e5d968aed4b",
+          "caller": "B",
+          "at": "2026-11-29T09:54:49.098400442Z"
+        },
+        {
+          "requestId": "reconcile-598648697",
+          "duplicate": false,
+          "traceId": "e14904a2-5514-40c7-9fef-89c0e6709c31",
+          "caller": "B",
+          "at": "2026-11-29T09:54:52.105680875Z"
+        },
+        {
+          "requestId": "reconcile-598648698",
+          "duplicate": false,
+          "traceId": "9460fe71-dc8f-4a95-b338-d779aa1bfee0",
+          "caller": "B",
+          "at": "2026-11-29T09:54:55.118977419Z"
+        },
+        {
+          "requestId": "reconcile-598648699",
+          "duplicate": false,
+          "traceId": "49cb9f20-20a3-4b35-a8ad-856921fef570",
+          "caller": "B",
+          "at": "2026-11-29T09:54:58.125688675Z"
+        },
+        {
+          "requestId": "reconcile-598648700",
+          "duplicate": false,
+          "traceId": "9f60ee00-691e-4508-b02c-b23a2572790b",
+          "caller": "B",
+          "at": "2026-11-29T09:55:01.132376118Z"
+        },
+        {
+          "requestId": "reconcile-598648701",
+          "duplicate": false,
+          "traceId": "8707d425-d5d8-4278-a9c5-a8ae9b958804",
+          "caller": "B",
+          "at": "2026-11-29T09:55:04.140079944Z"
+        },
+        {
+          "requestId": "reconcile-598648702",
+          "duplicate": false,
+          "traceId": "aebd4cca-4a22-4bd1-9bde-400357eaa56f",
+          "caller": "B",
+          "at": "2026-11-29T09:55:07.150827611Z"
+        },
+        {
+          "requestId": "reconcile-598648703",
+          "duplicate": false,
+          "traceId": "349b64b0-2be9-46ae-8f24-1fb2095d61ec",
+          "caller": "B",
+          "at": "2026-11-29T09:55:10.159233272Z"
+        },
+        {
+          "requestId": "reconcile-598648704",
+          "duplicate": false,
+          "traceId": "d5acbc4e-3946-48ab-8096-85ba2108cd61",
+          "caller": "B",
+          "at": "2026-11-29T09:55:13.166684959Z"
+        },
+        {
+          "requestId": "reconcile-598648705",
+          "duplicate": false,
+          "traceId": "8d0ed9da-1a82-4479-88a5-a1ce1a4edb6d",
+          "caller": "B",
+          "at": "2026-11-29T09:55:16.173421779Z"
+        },
+        {
+          "requestId": "reconcile-598648706",
+          "duplicate": false,
+          "traceId": "a52b2dbc-aaa7-411f-881d-096ec09280f1",
+          "caller": "B",
+          "at": "2026-11-29T09:55:19.184418784Z"
+        },
+        {
+          "requestId": "reconcile-598648707",
+          "duplicate": false,
+          "traceId": "146df964-1db6-43ae-8180-601f67f04220",
+          "caller": "B",
+          "at": "2026-11-29T09:55:22.192455086Z"
+        },
+        {
+          "requestId": "reconcile-598648708",
+          "duplicate": false,
+          "traceId": "80bf3a89-86ed-4465-b09d-d3e26fdc6481",
+          "caller": "B",
+          "at": "2026-11-29T09:55:25.201370288Z"
+        },
+        {
+          "requestId": "reconcile-598648709",
+          "duplicate": false,
+          "traceId": "b1dc4755-2c12-42f6-9e7a-ce9e487dcfc2",
+          "caller": "B",
+          "at": "2026-11-29T09:55:28.210748068Z"
+        },
+        {
+          "requestId": "reconcile-598648710",
+          "duplicate": false,
+          "traceId": "43ccd627-dcb9-48e0-8b61-3d47ac9350d8",
+          "caller": "B",
+          "at": "2026-11-29T09:55:31.220171737Z"
+        },
+        {
+          "requestId": "reconcile-598648711",
+          "duplicate": false,
+          "traceId": "cc2a1fd8-a64f-48d1-b07c-040932bd5ccd",
+          "caller": "B",
+          "at": "2026-11-29T09:55:34.226911897Z"
+        },
+        {
+          "requestId": "reconcile-598648694",
+          "duplicate": true,
+          "traceId": "07eb9f75-1805-4daa-bdfe-21e4e102b644",
+          "caller": "manual",
+          "at": "2026-11-29T09:55:37.137150660Z"
+        },
+        {
+          "requestId": "reconcile-598648712",
+          "duplicate": false,
+          "traceId": "93a5ea35-8bd1-4967-80af-f8c3bf58cb1d",
+          "caller": "B",
+          "at": "2026-11-29T09:55:37.234964839Z"
+        },
+        {
+          "requestId": "reconcile-598648713",
+          "duplicate": false,
+          "traceId": "18d6834b-3318-4e7d-b505-3fb0d64268af",
+          "caller": "A",
+          "at": "2026-11-29T09:55:39.351822921Z"
+        },
+        {
+          "requestId": "reconcile-598648714",
+          "duplicate": false,
+          "traceId": "d4a43e58-5fb5-41d2-8a60-c8a47a2b9002",
+          "caller": "A",
+          "at": "2026-11-29T09:55:42.386727890Z"
+        },
+        {
+          "requestId": "reconcile-598648715",
+          "duplicate": false,
+          "traceId": "56110e5d-2c59-41d3-935d-24f951102c51",
+          "caller": "A",
+          "at": "2026-11-29T09:55:45.396407298Z"
+        },
+        {
+          "requestId": "reconcile-598648718",
+          "duplicate": false,
+          "traceId": "dee6eac0-d5c5-43bf-b520-3ce73227f760",
+          "caller": "B",
+          "at": "2026-11-29T09:55:56.937123019Z"
+        },
+        {
+          "requestId": "reconcile-598648719",
+          "duplicate": false,
+          "traceId": "be4b827a-b20c-40ba-9b11-2466e41131a6",
+          "caller": "B",
+          "at": "2026-11-29T09:55:59.970324474Z"
+        },
+        {
+          "requestId": "reconcile-598648720",
+          "duplicate": false,
+          "traceId": "d67a2cda-819d-427a-a647-754fcbcc6be9",
+          "caller": "B",
+          "at": "2026-11-29T09:56:02.976968619Z"
+        },
+        {
+          "requestId": "reconcile-598648724",
+          "duplicate": false,
+          "traceId": "8def8512-20f8-4004-a94f-7e8cc60eaff4",
+          "caller": "B",
+          "at": "2026-11-29T09:56:14.988716726Z"
+        },
+        {
+          "requestId": "reconcile-598648725",
+          "duplicate": false,
+          "traceId": "db664d5d-96f5-46c9-8b27-52dbd817c91e",
+          "caller": "B",
+          "at": "2026-11-29T09:56:17.996671866Z"
+        }
+      ],
+      "orders": [
+        {
+          "id": "expired-held",
+          "orderStatus": "CANCELLED",
+          "expiresAt": "1970-01-01T00:00:00Z",
+          "seatStatus": "AVAILABLE"
+        },
+        {
+          "id": "paid-wrong",
+          "orderStatus": "PAID",
+          "expiresAt": null,
+          "seatStatus": "SOLD"
+        },
+        {
+          "id": "cancelled-held",
+          "orderStatus": "CANCELLED",
+          "expiresAt": null,
+          "seatStatus": "AVAILABLE"
+        },
+        {
+          "id": "normal-paid",
+          "orderStatus": "PAID",
+          "expiresAt": null,
+          "seatStatus": "SOLD"
+        }
+      ],
+      "dedupCount": 27,
+      "repairEffects": 3,
+      "mode": "mock-only-volatile"
+    }
+  },
+  "status": "PASS"
+}

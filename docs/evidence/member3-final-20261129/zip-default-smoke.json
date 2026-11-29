@@ -1,0 +1,79 @@
+{
+  "environment": "real Docker Compose MySQL/Nacos/Sentinel/ZooKeeper",
+  "started": "2026-11-29 18:07:24",
+  "result": {
+    "readiness": {
+      "schedule": {
+        "status": "UP"
+      },
+      "consumer": {
+        "status": "UP"
+      },
+      "coordinator-a": {
+        "status": "UP"
+      },
+      "coordinator-b": {
+        "status": "UP"
+      }
+    },
+    "calls": {
+      "8081/api/movies": {
+        "http": 200,
+        "body": [],
+        "instanceHeader": "schedule-a"
+      },
+      "8081/api/cinemas": {
+        "http": 200,
+        "body": [
+          {
+            "id": 1,
+            "name": "演示影院",
+            "address": "演示地址"
+          }
+        ],
+        "instanceHeader": "schedule-a"
+      },
+      "8081/api/showtimes": {
+        "http": 200,
+        "body": [],
+        "instanceHeader": "schedule-a"
+      },
+      "8082/demo/instances": {
+        "http": 200,
+        "body": [
+          {
+            "serviceId": "cinema-schedule-service",
+            "host": "192.0.2.1",
+            "port": 8081,
+            "secure": false
+          }
+        ],
+        "instanceHeader": null
+      },
+      "8082/demo/showtimes": {
+        "http": 200,
+        "body": [],
+        "instanceHeader": "schedule-a"
+      },
+      "8083/internal/coordinator/status": {
+        "http": 200,
+        "body": {
+          "instanceId": "A",
+          "role": "FOLLOWER",
+          "lastSuccessfulRequestId": null
+        },
+        "instanceHeader": null
+      },
+      "8084/internal/coordinator/status": {
+        "http": 200,
+        "body": {
+          "instanceId": "B",
+          "role": "LEADER",
+          "lastSuccessfulRequestId": "reconcile-59864893"
+        },
+        "instanceHeader": null
+      }
+    }
+  },
+  "status": "PASS"
+}

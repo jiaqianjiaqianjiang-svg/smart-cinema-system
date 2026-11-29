@@ -27,6 +27,7 @@ public class MockShowtimeOrdersController {
             @RequestHeader(value="Authorization",defaultValue="") String authorization){
         auth(authorization);
         if(id<1||command.operationId()==null||!command.operationId().matches("[A-Za-z0-9_-]{8,128}")||command.version()<0||!List.of("initialize","freeze","cancel","unfreeze").contains(action))throw new ResponseStatusException(HttpStatus.BAD_REQUEST);
+        org.slf4j.LoggerFactory.getLogger(getClass()).info("mock_order_phase operationId={} showtimeId={} phase={}",command.operationId(),id,action);
         String fingerprint=id+":"+action+":"+command.version()+":"+String.valueOf(command.seats());
         if(fingerprints.containsKey(command.operationId())&&!fingerprint.equals(fingerprints.get(command.operationId())))throw new ResponseStatusException(HttpStatus.CONFLICT,"operationId reused");
         if(receipts.containsKey(command.operationId()))return receipts.get(command.operationId());

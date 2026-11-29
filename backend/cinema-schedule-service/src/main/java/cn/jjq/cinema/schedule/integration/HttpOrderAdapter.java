@@ -20,7 +20,10 @@ public class HttpOrderAdapter implements OrderIntegrationPort {
             @Value("${ORDER_SERVICE_BEARER_TOKEN:}") String token){
         this.discovery=discovery;this.direct=client();this.base=base;this.service=service;this.token=token;
     }
-    static RestTemplate client(){var factory=new org.springframework.http.client.SimpleClientHttpRequestFactory();factory.setConnectTimeout(3000);factory.setReadTimeout(5000);return new RestTemplate(factory);}
+    static RestTemplate client(){
+        var factory=new org.springframework.http.client.SimpleClientHttpRequestFactory();factory.setConnectTimeout(3000);factory.setReadTimeout(5000);
+        var client=new RestTemplate(factory);client.getInterceptors().add(cn.jjq.cinema.schedule.support.TraceContext.propagation());return client;
+    }
     @Override public OrderContracts.Result progress(String operationId){
         var headers=new HttpHeaders();if(!token.isBlank())headers.setBearerAuth(token);
         try{return (base.isBlank()?discovery:direct).exchange((base.isBlank()?"http://"+service:base)+"/internal/orders/operations/"+operationId,HttpMethod.GET,new HttpEntity<>(headers),OrderContracts.Result.class).getBody();}

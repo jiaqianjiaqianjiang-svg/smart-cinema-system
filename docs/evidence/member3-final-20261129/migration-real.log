@@ -1,0 +1,5 @@
+preflight-backup-20261129-175437.json
+{'status': 'PASS', 'repeat': False, 'checksum': '74b591dab2cd97b3c4c0e9e86f2eb8584232f9eb8a1a0268244fe1065a0c061f', 'seatCountAndIdSum': '184\t17020', 'businessCounts': '13\t16\t16'}
+{'status': 'PASS', 'repeat': True, 'checksum': '74b591dab2cd97b3c4c0e9e86f2eb8584232f9eb8a1a0268244fe1065a0c061f', 'seatCountAndIdSum': '184\t17020', 'businessCounts': '13\t16\t16'}
+{'status': 'PASS', 'repeat': False, 'checksum': '62eb7a8d49745955ead7f1579e57ebfe42884d346ab0b2fb2170f14a95ed15e4', 'seatCountAndIdSum': '184\t17020', 'businessCounts': '13\t16\t16'}
+{'status': 'PASS', 'repeat': True, 'checksum': '62eb7a8d49745955ead7f1579e57ebfe42884d346ab0b2fb2170f14a95ed15e4', 'seatCountAndIdSum': '184\t17020', 'businessCounts': '13\t16\t16'}

@@ -1,4 +1,4 @@
-from runtime import port as mapped_port
+from runtime import port as mapped_port, evidence_dir
 """Round-three real MySQL/HTTP-Mock/ZooKeeper acceptance. Creates only isolated fixtures; never clears data."""
 from pathlib import Path
 from datetime import datetime,timedelta
@@ -101,4 +101,4 @@ if __name__=='__main__':
     try:run(report);report['status']='PASS'
     except Exception as ex:report['status']='FAIL';report['error']=str(ex);raise
     finally:
-        target=ROOT/'docs/evidence/round3'/f'acceptance-{datetime.now():%H%M%S}.json';target.write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8');print(report['status'],target.name)
+        target=evidence_dir('round3')/f'acceptance-{datetime.now():%H%M%S}.json';target.write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8');print(report['status'],target.name)

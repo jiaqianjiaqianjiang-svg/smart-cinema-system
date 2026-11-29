@@ -33,3 +33,6 @@ Thumbs.db
 !docs/evidence/**/*.log
 # Newly generated raw backup reports contain private absolute backup paths.
 docs/evidence/**/preflight-backup-*.json
+
+# Local member3 independent deliveries and extraction workspaces
+/delivery/

@@ -1,0 +1,77 @@
+{
+  "phase": "circuit",
+  "environment": "Docker Compose / shared MySQL 8.4 / loopback HTTP",
+  "started": "2026-11-29 17:55:26",
+  "result": {
+    "normal": {
+      "http": 200,
+      "body": {
+        "result": "normal-or-successful-probe",
+        "resource": "schedule-experiment"
+      },
+      "instance": null,
+      "blocked": null
+    },
+    "failures": [
+      {
+        "http": 503,
+        "body": {
+          "code": 503,
+          "message": "排期服务暂时不可用，请稍后重试",
+          "traceId": "6d9c8c09-5667-4507-9405-8a60e11fcddd"
+        },
+        "instance": null,
+        "blocked": null
+      },
+      {
+        "http": 503,
+        "body": {
+          "code": 503,
+          "message": "排期服务暂时不可用，请稍后重试",
+          "traceId": "90784df6-d414-418d-b806-190c701e17db"
+        },
+        "instance": null,
+        "blocked": null
+      },
+      {
+        "http": 503,
+        "body": {
+          "code": 503,
+          "message": "排期服务暂时不可用，请稍后重试",
+          "traceId": "9c20819a-fd3f-407e-8099-9b9d87712168"
+        },
+        "instance": null,
+        "blocked": null
+      }
+    ],
+    "openBlocked": {
+      "http": 503,
+      "body": {
+        "code": 503,
+        "message": "下游调用已熔断，稍后允许探测恢复",
+        "traceId": "930b247a-eb26-41c5-bb67-343c1a7bb14c"
+      },
+      "instance": null,
+      "blocked": "degrade"
+    },
+    "halfOpenSuccessfulProbe": {
+      "http": 200,
+      "body": {
+        "result": "normal-or-successful-probe",
+        "resource": "schedule-experiment"
+      },
+      "instance": null,
+      "blocked": null
+    },
+    "closedNormal": {
+      "http": 200,
+      "body": {
+        "result": "normal-or-successful-probe",
+        "resource": "schedule-experiment"
+      },
+      "instance": null,
+      "blocked": null
+    }
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,5 @@
+{
+  "sourceSha256": "c9a64bcb056f6755a909eebc74f98765857c38e5d5993a472904ef66bc3ede96",
+  "publishedSha256": "2df9798995a4576464ec6a9b332ccf6a221eac950a8b71bd7824df455e71b44d",
+  "policy": "paths, private addresses, usernames, emails, sessions, JWTs, Authorization values and known env secrets redacted; outcomes unchanged"
+}

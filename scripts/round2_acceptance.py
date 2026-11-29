@@ -1,4 +1,4 @@
-from runtime import port as mapped_port
+from runtime import port as mapped_port, settings, evidence_dir
 """Local-only round-two container acceptance. Preserves DB and restores faulted services."""
 import argparse
 import collections
@@ -115,7 +115,7 @@ def mock():
     final=state();assert len(final['audit'])>after_count;assert final['repairEffects']==3
     return dict(initial=initial,stableLeaderCalls=stable_calls,replay=replay,transitions=transitions,disconnectedAuditCount=count,afterWaitingAuditCount=after_count,disconnectedReadiness=readiness,restoredRoles=roles(),final=final)
 def dashboard():
-    env=dict(line.split('=',1) for line in (ROOT/'.env').read_text(encoding='utf-8-sig').splitlines() if line and not line.startswith('#') and '=' in line)
+    env=settings()
     ok(req(8858,'/auth/login','POST',form={'username':env['SENTINEL_USERNAME'],'password':env['SENTINEL_PASSWORD']}))
     ok(req(8081,'/api/showtimes'))
     def machine():
@@ -169,5 +169,5 @@ if __name__=='__main__':
     try:report['result']=phase();report['status']='PASS'
     except Exception as exc:report['status']='FAIL';report['error']=str(exc);raise
     finally:
-        path=ROOT/'docs/evidence/round2'/f'{args.phase}-{time.strftime("%H%M%S")}.json'
+        path=evidence_dir('round2')/f'{args.phase}-{time.strftime("%H%M%S")}.json'
         path.write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8');print(str(path),report['status'])

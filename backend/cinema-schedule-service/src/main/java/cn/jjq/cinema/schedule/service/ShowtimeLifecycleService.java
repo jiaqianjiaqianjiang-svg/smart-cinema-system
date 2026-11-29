@@ -20,19 +20,19 @@ public class ShowtimeLifecycleService {
     private final OrderIntegrationPort orders;
     private final BusinessRules rules;
     private final ObjectMapper json;
-    private final TransactionTemplate tx;
+    private final RetryingLocalTransactions tx;
     private final boolean allowMock;
     @Value("${cinema.cancellation.retry-age-seconds:30}") private int retryAge;
     public ShowtimeLifecycleService(JdbcTemplate db,ScheduleService schedule,OrderIntegrationPort orders,
             BusinessRules rules,ObjectMapper json,PlatformTransactionManager manager,@Value("${cinema.orders.allow-mock:false}") boolean allowMock){
         this.db=db;this.schedule=schedule;this.orders=orders;this.rules=rules;this.json=json;this.allowMock=allowMock;
-        tx=new TransactionTemplate(manager);tx.setIsolationLevel(org.springframework.transaction.TransactionDefinition.ISOLATION_READ_COMMITTED);
+        tx=new RetryingLocalTransactions(manager);
     }
-    private <T>T transaction(Supplier<T> work){return tx.execute(status->work.get());}
+    private <T>T transaction(Supplier<T> work){return tx.execute(work);}
     private <T>T prepare(String operation,Supplier<T> work){
         try{return transaction(work);}
         catch(ApiException ex){
-            if(db.queryForObject("SELECT COUNT(*) FROM operation_target WHERE operation_id=?",Integer.class,operation)==0)
+            if(ex.status().is4xxClientError()&&db.queryForObject("SELECT COUNT(*) FROM operation_target WHERE operation_id=?",Integer.class,operation)==0)
                 db.update("UPDATE business_operation SET status='REJECTED',error=? WHERE operation_id=? AND status='PENDING'",ex.getMessage(),operation);
             throw ex;
         }
@@ -42,7 +42,7 @@ public class ShowtimeLifecycleService {
     private String encode(Object value){try{return json.writeValueAsString(value);}catch(Exception ex){throw new IllegalStateException(ex);}}
     private <T>T decode(String value,Class<T> type){try{return json.readValue(value,type);}catch(Exception ex){throw new IllegalStateException(ex);}}
     private void claim(String id,String kind,long target,Object payload){
-        if(id==null||!id.matches("[A-Za-z0-9_-]{8,64}"))throw new ApiException(HttpStatus.BAD_REQUEST,"operationId应为8-64位字母数字下划线或短横线");
+        validateOperation(id);
         String encoded=encode(payload);
         transaction(()->{
             db.update("INSERT INTO business_operation(operation_id,kind,target_id,payload,status) VALUES(?,?,?,?,'PENDING') ON DUPLICATE KEY UPDATE operation_id=operation_id",id,kind,target,encoded);
@@ -77,6 +77,7 @@ public class ShowtimeLifecycleService {
         db.update("INSERT INTO operation_target(operation_id,showtime_id) VALUES(?,?) ON DUPLICATE KEY UPDATE showtime_id=showtime_id",id,value.id());
     }
     private OrderContracts.Result exchange(String root,String action,Models.Showtime value,List<OrderContracts.SeatRef> seats){
+        try(var trace=cn.jjq.cinema.schedule.support.TraceContext.tag("operationId",root)){
         String phaseId=root+"-"+value.id()+"-"+action;
         var request=new OrderContracts.Command(phaseId,value.version(),"course-v1-"+action,seats);
         OrderContracts.Result result="cancel".equals(action)?orders.progress(phaseId):null;
@@ -90,7 +91,9 @@ public class ShowtimeLifecycleService {
         }
         if("cancel".equals(action)&&(result.pendingOrders()!=0||result.paidOrders()!=0||result.refundedAmount()==null||result.refundedAmount().signum()<0))
             throw new ApiException(HttpStatus.BAD_GATEWAY,"订单仍有未完成项或退款回执不合法，禁止标记取消成功");
+        org.slf4j.LoggerFactory.getLogger(ShowtimeLifecycleService.class).info("order_phase operationId={} showtimeId={} phase={} mode={} status={}",root,value.id(),action,result.mode(),result.status());
         return result;
+        }
     }
     public Models.Showtime initialize(long id,String operation,Long expected){
         claim(operation,"INITIALIZE",id,Map.of("version",expected==null?-1:expected));
@@ -144,7 +147,9 @@ public class ShowtimeLifecycleService {
             if(result.pendingOrders()>0||result.paidOrders()>0)conflict("存在待支付或已支付订单，须取消退款后创建新场次");
             transaction(()->{
                 long previousMovie=schedule.showtime(id).movieId();
-                for(long movie:new java.util.TreeSet<>(java.util.List.of(previousMovie,input.movieId())))db.queryForObject("SELECT id FROM movie WHERE id=? FOR UPDATE",Long.class,movie);
+                // Uniform ordering: sorted movie IDs -> target hall -> showtime. Unlist also takes movie before showtime.
+                for(long movie:new java.util.TreeSet<>(java.util.List.of(previousMovie,input.movieId())))schedule.lockMovie(movie);
+                schedule.lockHall(input.hallId());
                 Models.Showtime current=lock(id);if(done(operation))return null;version(current,frozen.version());editable(current);
                 schedule.applyUpdateUnderLock(id,input);
                 db.update("UPDATE showtime SET initialization_mode='NONE',initialized_version=-1,updated_at=CURRENT_TIMESTAMP WHERE id=?",id);return null;
@@ -178,7 +183,8 @@ public class ShowtimeLifecycleService {
         claim(operation,"CANCEL",id,Map.of("version",expected==null?-1:expected));
         if(done(operation))return schedule.showtime(id);
         prepare(operation,()->{Models.Showtime value=lock(id);if(!"CANCELLING".equals(value.status()))version(value,expected);
-            if(!"CANCELLED".equals(value.status())&&(!value.startTime().isAfter(rules.now())||"FINISHED".equals(value.status())))conflict("已开场或已结束场次不能取消");
+            boolean accepted="CANCELLING".equals(value.status())&&db.queryForObject("SELECT COUNT(*) FROM operation_target WHERE operation_id=? AND showtime_id=?",Integer.class,operation,id)>0;
+            if(!accepted&&!"CANCELLED".equals(value.status())&&(!value.startTime().isAfter(rules.now())||"FINISHED".equals(value.status())))conflict("已开场或已结束场次不能取消");
             markCancelling(id,operation);return null;});
         resume(operation);return schedule.showtime(id);
     }
@@ -196,8 +202,13 @@ public class ShowtimeLifecycleService {
         resume(operation);return schedule.movie(movieId);
     }
     public Map<String,Object> resume(String operation){
-        Map<String,Object> op=db.queryForMap("SELECT * FROM business_operation WHERE operation_id=?",operation);
+        validateOperation(operation);
+        List<Map<String,Object>> found=db.queryForList("SELECT * FROM business_operation WHERE operation_id=?",operation);
+        if(found.isEmpty())throw new ApiException(HttpStatus.NOT_FOUND,"操作不存在");
+        Map<String,Object> op=found.get(0);
         if(!List.of("CANCEL","UNLIST").contains(op.get("kind")))conflict("仅取消/下架操作支持补偿重试");
+        if("SUCCEEDED".equals(op.get("status")))return progress(operation);
+        if(List.of("REJECTED","SUPERSEDED").contains(op.get("status")))conflict("操作已拒绝或被取代，不能标为补偿成功");
         List<Long> targets=db.query("SELECT showtime_id FROM operation_target WHERE operation_id=? ORDER BY showtime_id",(r,n)->r.getLong(1),operation);
         for(long id:targets){
             Models.Showtime value=schedule.showtime(id);
@@ -222,6 +233,7 @@ public class ShowtimeLifecycleService {
         return progress(operation);
     }
     public Map<String,Object> progress(String operation){
+        validateOperation(operation);
         List<Map<String,Object>> rows=db.queryForList("SELECT operation_id,kind,target_id,status,error,created_at,updated_at FROM business_operation WHERE operation_id=?",operation);
         if(rows.isEmpty())throw new ApiException(HttpStatus.NOT_FOUND,"操作不存在");
         var row=rows.get(0);var out=new LinkedHashMap<String,Object>();
@@ -230,6 +242,9 @@ public class ShowtimeLifecycleService {
         out.put("targets",db.query("SELECT s.id,s.status,s.sale_status,s.version,s.operation_id FROM operation_target t JOIN showtime s ON s.id=t.showtime_id WHERE t.operation_id=? ORDER BY s.id",(r,n)->Map.of("showtimeId",r.getLong(1),"status",r.getString(2),"saleStatus",r.getString(3),"version",r.getLong(4),"operationId",r.getString(5)),operation));
         out.put("phases",db.query("SELECT showtime_id,phase,response FROM operation_result WHERE operation_id=? AND phase<>'previous' ORDER BY showtime_id,phase",(r,n)->Map.of("showtimeId",r.getLong(1),"phase",r.getString(2),"response",decode(r.getString(3),Object.class)),operation));
         return out;
+    }
+    private void validateOperation(String id){
+        if(id==null||!id.matches("[A-Za-z0-9_-]{8,64}"))throw new ApiException(HttpStatus.BAD_REQUEST,"operationId应为8-64位字母数字下划线或短横线");
     }
     public List<String> pendingCancellations(){return db.query("SELECT DISTINCT o.operation_id FROM business_operation o JOIN operation_target t ON t.operation_id=o.operation_id JOIN showtime s ON s.id=t.showtime_id WHERE o.kind IN ('CANCEL','UNLIST') AND o.status='PENDING' AND s.status='CANCELLING' AND o.updated_at<=? ORDER BY o.operation_id LIMIT 100",(r,n)->r.getString(1),rules.now().minusSeconds(Math.max(0,retryAge)));}
 }

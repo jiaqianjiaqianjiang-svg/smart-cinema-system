@@ -2,6 +2,8 @@
 
 # ZooKeeper 对账选主与集成
 
+2026-11-29补偿客户端优先SCHEDULE_COORDINATOR_BEARER_TOKEN，未设时兼容原共享token。任务建立独立TraceId/requestId，逐操作保留operationId并清理上下文；失去领导权后的新请求检查保留。取消操作未知404/非法400，已受理可跨原开场时间重试；实际MySQL+Mock并发幂等及断连接管见[验收](member3/验收记录.md)，已发出的请求仍需对端事务幂等。
+
 两个 `cinema-coordinator` 实例连接相同 `ZK_CONNECT`，在 `/cinema/reconciliation/leader` 上用 Curator `LeaderLatch` 竞争领导权。`GET /internal/coordinator/status` 显示 `LEADER` 或 `FOLLOWER`。Follower 每轮仅记录 `scan=skipped`，Leader 才发起对账。
 
 `RECONCILE_DRY_RUN=true` 为默认模式，Leader 记录批次并返回 `scanned=0,repaired=0,skipped=0`，完全不调用订单服务。真实模式设为 `false`，并提供 `ORDER_RECONCILE_URL`（未来订单服务的完整 `POST /internal/orders/reconcile` 地址）。请求体：

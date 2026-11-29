@@ -37,7 +37,7 @@ public class ReconciliationScheduler {
         }
         if (!running.compareAndSet(false, true)) return;
         String requestId = "reconcile-" + (System.currentTimeMillis() / intervalMs);
-        try {
+        try (var trace=cn.jjq.cinema.coordinator.support.TraceContext.task(requestId)) {
             if (requestId.equals(lastSuccessfulRequestId)) return;
             for (int attempt = 1; attempt <= 3; attempt++) {
                 if (!leader.hasLeadership()) {
@@ -54,7 +54,7 @@ public class ReconciliationScheduler {
                             leader.instanceId(), requestId);
                     return;
                 } catch (Exception ex) {
-                    log.error("instance={} requestId={} attempt={} failed", leader.instanceId(), requestId, attempt, ex);
+                    log.error("instance={} requestId={} attempt={} failedType={}", leader.instanceId(), requestId, attempt, ex.getClass().getSimpleName());
                     if (attempt < 3) {
                         try { Thread.sleep(500); }
                         catch (InterruptedException interrupted) { Thread.currentThread().interrupt(); return; }

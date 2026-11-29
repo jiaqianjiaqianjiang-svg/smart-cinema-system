@@ -32,4 +32,10 @@ public class ApiExceptionHandler {
     public ResponseEntity<Models.ApiError> unreadable(Exception ex) {
         return ResponseEntity.badRequest().body(new Models.ApiError(400, "JSON 格式或字段值不合法"));
     }
+    @ExceptionHandler(Exception.class)
+    public ResponseEntity<Models.ApiError> unexpected(Exception ex){
+        if(ex instanceof org.springframework.web.ErrorResponse error)
+            return ResponseEntity.status(error.getStatusCode()).body(new Models.ApiError(error.getStatusCode().value(),"请求路径、方法或参数不合法"));
+        return ResponseEntity.internalServerError().body(new Models.ApiError(500,"请求暂时无法完成，请凭traceId与operationId核对"));
+    }
 }

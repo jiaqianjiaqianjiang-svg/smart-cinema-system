@@ -20,6 +20,7 @@
                 <module>member5</module>
             </modules>
         </profile>
+        <profile><id>member2-compat</id><properties><member3.compatibility-experiment>true</member3.compatibility-experiment></properties></profile>
     </profiles>
 
     <properties>

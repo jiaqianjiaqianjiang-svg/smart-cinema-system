@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "defaultJarContainsPeerComponents": false,
+  "defaultJarContainsOptionalAdminBridge": false,
+  "mavenMode": "default + team-handoff without member2-compat; peer modules are separate reactor applications"
+}

@@ -24,3 +24,7 @@ cinema:
     dry-run: ${RECONCILE_DRY_RUN:true}
     order-url: ${ORDER_RECONCILE_URL:}
 
+
+logging:
+  pattern:
+    level: "%5p traceId=%X{traceId:-none} operationId=%X{operationId:-none} requestId=%X{requestId:-none}"

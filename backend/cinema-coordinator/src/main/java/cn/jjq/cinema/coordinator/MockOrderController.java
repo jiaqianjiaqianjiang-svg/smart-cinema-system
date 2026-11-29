@@ -32,7 +32,8 @@ public class MockOrderController {
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST,"invalid batch/request ID");
         boolean duplicate=completed.containsKey(request.requestId());
         if(audit.size()>=1000) audit.remove(0);
-        audit.add(Map.of("at",Instant.now().toString(),"caller",caller,"requestId",request.requestId(),"duplicate",duplicate));
+        audit.add(Map.of("at",Instant.now().toString(),"caller",caller,"requestId",request.requestId(),"duplicate",duplicate,
+                "traceId",cn.jjq.cinema.coordinator.support.TraceContext.current()));
         if(duplicate) return completed.get(request.requestId());
         if(completed.size()>=10000) throw new ResponseStatusException(HttpStatus.SERVICE_UNAVAILABLE,"mock dedup capacity reached; restart disposable simulator");
         int scanned=0,repaired=0;

@@ -24,7 +24,8 @@ public class OrderReconciliationClient implements ReconciliationClient {
         var factory = new org.springframework.http.client.SimpleClientHttpRequestFactory();
         factory.setConnectTimeout(3000);
         factory.setReadTimeout(5000);
-        this.rest = RestClient.builder().requestFactory(factory).build();
+        this.rest = RestClient.builder().requestFactory(factory)
+                .requestInterceptor(cn.jjq.cinema.coordinator.support.TraceContext.propagation()).build();
         if (!dryRun && orderUrl.isBlank()) throw new IllegalArgumentException("ORDER_RECONCILE_URL is required outside dry-run");
     }
 

@@ -1,5 +1,7 @@
 # 智慧影院小组协作工程
 
+成员3本轮最终完善入口（2026-11-29）：[简明TXT](docs/member3/3其他组员_使用与统一集成说明.txt)、[完整技术与交接文档](docs/member3/成员3_完整技术与交接文档.md)、[本轮验收](docs/member3/验收记录.md)。默认构建仍不依赖其他成员；真实安全组件仅可选实验，白名单/CORS/内部身份阻塞已如实列明。个人源码ZIP由`python scripts/package_member3.py`按允许清单生成在忽略的delivery目录，不上传公开仓库，不承担最终全组组合。
+
 六人软件架构课程项目，目标为高并发订票与检票系统。目前包含蒋佳倩的排期与服务治理，并新导入成员2的认证/安全/日志组件、成员5的Shiro检票与搜索源码。**尚未完成全组业务联调**；新模块独立构建/演示，订单、前端和Kubernetes部署仍待负责人迁入。
 
 仓库：https://github.com/jiaqianjiaqianjiang-svg/smart-cinema-system

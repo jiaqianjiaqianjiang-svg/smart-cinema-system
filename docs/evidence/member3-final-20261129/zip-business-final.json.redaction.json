@@ -1,0 +1,5 @@
+{
+  "sourceSha256": "67058654d87c746810bfe58b41bbb41aa17e7c2ed2b3ce5715534c4b84bd05e5",
+  "publishedSha256": "692e3cc90026b00a04891c0dc9d9d474886f0eaaf3e10ec06f8f207df70f622c",
+  "policy": "private paths/addresses/identity/session/JWT/Authorization/env values redacted; test outcomes unchanged"
+}

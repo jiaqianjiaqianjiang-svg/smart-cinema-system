@@ -2,6 +2,8 @@
 
 # 排期 API（开发环境）
 
+2026-11-29当前补充优先见[成员3完整API及DTO](member3/成员3_完整技术与交接文档.md#13-完整实际api与dto)。错误新增traceId（code仍int）；SeatStatus新增可空seatId/showtimeSeatId/row/number，未接真实占用仍501；公众座位先检查全部可售条件。内部最小scope、操作400/404、CORS与真实安全组件阻塞见同文。下文第二/三轮文字保留历史，不再把旧100×100上限或旧修改钩子解释成当前规则。
+
 第三轮以 [integration-contract.md](integration-contract.md) 和 [business-rules.md](business-rules.md) 为当前规范；下文第二轮补充保留历史对照。
 
 基础路径 `/api`，JSON 使用 camelCase 字段，日期时间为 `yyyy-MM-dd'T'HH:mm:ss`（课程演示统一按 Asia/Shanghai 解释），金额为十进制元。业务错误统一 `{ "code": 409, "message": "..." }`。

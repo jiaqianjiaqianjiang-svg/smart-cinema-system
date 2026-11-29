@@ -1,6 +1,7 @@
 """Real MySQL operation replay across schedule JVM restart; requires the isolated round-three Mock setup."""
 from round3_acceptance import req,ok,wait,movie,hall,create,initialize_open,body,docker,progress,order_state,ROOT
 import uuid,json,datetime
+from runtime import evidence_dir
 if __name__=='__main__':
     report={'environment':'real MySQL durable local operations + unchanged HTTP MOCK; not formal order integration'}
     try:
@@ -15,4 +16,4 @@ if __name__=='__main__':
         ok(req(8081,f'/api/admin/showtimes/{value["id"]}/cancel','POST',headers={'X-Operation-Id':str(uuid.uuid4())}))
     except Exception as ex:report.update(status='FAIL',error=str(ex));raise
     finally:
-        file=ROOT/'docs/evidence/round3'/f'restart-replay-{datetime.datetime.now():%H%M%S}.json';file.write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8');print(report['status'],file.name)
+        file=evidence_dir('round3')/f'restart-replay-{datetime.datetime.now():%H%M%S}.json';file.write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8');print(report['status'],file.name)

@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-29",
+  "records": [
+    {
+      "failure": "verify-1: new test could not access package-private CORS bean factory",
+      "fix": "test moved into the API package; production visibility not widened",
+      "verification": "verify-3.log and final-team-2.log PASS"
+    },
+    {
+      "failure": "verify-2: restricted-environment Mockito/Spring startup wait interrupted",
+      "fix": "rerun with required local JVM attach/socket capabilities",
+      "verification": "verify-3 and later clean verify passed; interrupted run not counted"
+    },
+    {
+      "failure": "temporary export could not correlate old compensation logs after containers had been recreated",
+      "fix": "repeated a real Leader compensation using final built JAR and captured logs before recreation",
+      "verification": "compensation-final.json and compensation-trace.json PASS"
+    },
+    {
+      "failure": "temporary extraction checker used Windows default GBK to read UTF-8 SHA256 manifest",
+      "fix": "explicit encoding=utf-8; archive unchanged",
+      "verification": "all manifest entries verified, fresh ZIP Maven65 and Docker/Mock PASS"
+    }
+  ]
+}

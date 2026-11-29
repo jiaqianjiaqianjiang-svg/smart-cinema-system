@@ -1,7 +1,7 @@
 """Prove the real Nacos route using the isolated HTTP order simulator; restore registration/config on exit."""
 from round3_acceptance import ROOT,DOCKER,req,ok,wait,movie,hall,create,initialize_open
 import subprocess,urllib.request,urllib.parse,urllib.error,json,uuid,datetime,threading
-from runtime import port as mapped_port
+from runtime import port as mapped_port, evidence_dir
 EXTRA=['-f','compose.round3-nacos-mock.yml']
 BASE=DOCKER[:DOCKER.index('--profile')]
 TAIL=DOCKER[DOCKER.index('--profile'):]
@@ -44,4 +44,4 @@ if __name__=='__main__':
         finally:
             try:report['deregistration']=nacos('DELETE',params)
             except Exception as cleanup:report['cleanupError']=str(cleanup)
-        target=ROOT/'docs/evidence/round3'/f'nacos-orders-{datetime.datetime.now():%H%M%S}.json';target.write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8');print(report['status'],target.name)
+        target=evidence_dir('round3')/f'nacos-orders-{datetime.datetime.now():%H%M%S}.json';target.write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8');print(report['status'],target.name)

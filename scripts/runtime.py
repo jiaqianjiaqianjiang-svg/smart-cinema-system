@@ -2,6 +2,11 @@
 from pathlib import Path
 import os
 ROOT=Path(__file__).resolve().parents[1]
+SOURCE_ROOT=ROOT/'backend' if (ROOT/'backend'/'pom.xml').is_file() else ROOT
+def evidence_dir(phase):
+    folder=Path(os.environ.get('CINEMA_EVIDENCE_DIR',str(ROOT/'docs/evidence'/phase)))
+    folder.mkdir(parents=True,exist_ok=True)
+    return folder
 def settings():
     path=Path(os.environ.get('CINEMA_ENV_FILE',str(ROOT/'.env')))
     values={}

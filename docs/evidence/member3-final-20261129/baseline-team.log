@@ -1,0 +1,1196 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] cinema-jjq                                                         [pom]
+[INFO] cinema-schedule-service                                            [jar]
+[INFO] cinema-consumer-demo                                               [jar]
+[INFO] cinema-coordinator                                                 [jar]
+[INFO] member2-parent                                                     [pom]
+[INFO] cinema-observability                                               [jar]
+[INFO] cinema-security                                                    [jar]
+[INFO] auth-service                                                       [jar]
+[INFO] member5-parent                                                     [pom]
+[INFO] checkin-service                                                    [jar]
+[INFO] 
+[INFO] ----------------------< cn.jjq.cinema:cinema-jjq >----------------------
+[INFO] Building cinema-jjq 0.1.0-SNAPSHOT                                [1/10]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ cinema-jjq ---
+[INFO] 
+[INFO] ---------------< cn.jjq.cinema:cinema-schedule-service >----------------
+[INFO] Building cinema-schedule-service 0.1.0-SNAPSHOT                   [2/10]
+[INFO]   from cinema-schedule-service\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ cinema-schedule-service ---
+[INFO] Deleting <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ cinema-schedule-service ---
+[INFO] Copying 3 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ cinema-schedule-service ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 19 source files with javac [debug parameters release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ cinema-schedule-service ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ cinema-schedule-service ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 2 source files with javac [debug parameters release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ cinema-schedule-service ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running cn.jjq.cinema.schedule.Round3BusinessTest
+16:54:49.143 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [cn.jjq.cinema.schedule.Round3BusinessTest]: Round3BusinessTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+16:54:49.256 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration cn.jjq.cinema.schedule.ScheduleApplication for test class cn.jjq.cinema.schedule.Round3BusinessTest
+2026-11-29T16:54:49.784+08:00  INFO 39460 --- [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback12.LogbackNacosLoggingAdapterBuilder
+2026-11-29T16:54:49.790+08:00  INFO 39460 --- [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapterBuilder
+2026-11-29T16:54:49.791+08:00  INFO 39460 --- [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapter match ch.qos.logback.classic.Logger success.
+2026-11-29T16:54:49.799+08:00  INFO 39460 --- [           main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.log4j2.Log4j2NacosLoggingAdapterBuilder
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.9)
+
+2026-11-29T16:54:50.032+08:00  INFO 39460 --- [           main] c.j.cinema.schedule.Round3BusinessTest   : Starting Round3BusinessTest using Java 17.0.20.1 with PID 39460 (started by DEV_USER in <REDACTED_LOCAL_PATH>)
+2026-11-29T16:54:50.033+08:00  INFO 39460 --- [           main] c.j.cinema.schedule.Round3BusinessTest   : No active profile set, falling back to 1 default profile: "default"
+2026-11-29T16:54:51.177+08:00  INFO 39460 --- [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=906afbea-b07a-398f-be00-f07e3a5ceaed
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+2026-11-29T16:54:52.644+08:00  WARN 39460 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-11-29T16:54:52.650+08:00  WARN 39460 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-11-29T16:54:52.792+08:00  INFO 39460 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-29T16:54:52.997+08:00  INFO 39460 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:round3 user=SA
+2026-11-29T16:54:52.999+08:00  INFO 39460 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+INFO: Sentinel log output type is: file
+INFO: Sentinel log charset is: utf-8
+INFO: Sentinel log base directory is: <REDACTED_LOCAL_PATH>
+INFO: Sentinel log name use pid is: false
+INFO: Sentinel log level is: INFO
+2026-11-29T16:54:53.919+08:00  INFO 39460 --- [           main] c.a.c.sentinel.SentinelWebMvcConfigurer  : [Sentinel Starter] register SentinelWebInterceptor with urlPatterns: [/**].
+2026-11-29T16:54:55.056+08:00  WARN 39460 --- [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-11-29T16:54:55.065+08:00  INFO 39460 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-11-29T16:54:55.151+08:00  INFO 39460 --- [           main] c.j.cinema.schedule.Round3BusinessTest   : Started Round3BusinessTest in 5.765 seconds (process running for 6.658)
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.698 s -- in cn.jjq.cinema.schedule.Round3BusinessTest
+[INFO] Running cn.jjq.cinema.schedule.ScheduleServiceTest
+2026-11-29T16:54:55.704+08:00  INFO 39460 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [cn.jjq.cinema.schedule.ScheduleServiceTest]: ScheduleServiceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-29T16:54:55.714+08:00  INFO 39460 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration cn.jjq.cinema.schedule.ScheduleApplication for test class cn.jjq.cinema.schedule.ScheduleServiceTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.9)
+
+2026-11-29T16:54:55.905+08:00  INFO 39460 --- [           main] c.j.cinema.schedule.ScheduleServiceTest  : Starting ScheduleServiceTest using Java 17.0.20.1 with PID 39460 (started by DEV_USER in <REDACTED_LOCAL_PATH>)
+2026-11-29T16:54:55.905+08:00  INFO 39460 --- [           main] c.j.cinema.schedule.ScheduleServiceTest  : No active profile set, falling back to 1 default profile: "default"
+2026-11-29T16:54:56.350+08:00  INFO 39460 --- [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=b1955175-d762-3e20-acb2-61d88b7f3453
+2026-11-29T16:54:56.434+08:00  WARN 39460 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-11-29T16:54:56.437+08:00  WARN 39460 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-11-29T16:54:56.513+08:00  INFO 39460 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-11-29T16:54:56.516+08:00  INFO 39460 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn10: url=jdbc:h2:mem:cinema user=SA
+2026-11-29T16:54:56.516+08:00  INFO 39460 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-11-29T16:54:56.880+08:00  INFO 39460 --- [           main] c.a.c.sentinel.SentinelWebMvcConfigurer  : [Sentinel Starter] register SentinelWebInterceptor with urlPatterns: [/**].
+2026-11-29T16:54:57.316+08:00  INFO 39460 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-29T16:54:57.316+08:00  INFO 39460 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-29T16:54:57.324+08:00  INFO 39460 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-11-29T16:54:57.338+08:00  INFO 39460 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 20 ms
+2026-11-29T16:54:57.510+08:00  WARN 39460 --- [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-11-29T16:54:57.528+08:00  INFO 39460 --- [           main] c.j.cinema.schedule.ScheduleServiceTest  : Started ScheduleServiceTest in 1.81 seconds (process running for 9.034)
+2026-11-29T16:54:57.688+08:00  WARN 39460 --- [           main] c.j.c.schedule.api.PublicController      : Sentinel blocked showtimes-query movieId=null cinemaId=null hallId=null
+2026-11-29T16:54:57.798+08:00  WARN 39460 --- [           main] c.j.c.s.i.UnconnectedOrderAdapter        : MOCK-ONLY local classroom adapter action=freeze showtime=1 operation=f9257900-7815-4665-ab5a-f4bc5b38025a-1-freeze
+2026-11-29T16:54:57.802+08:00  WARN 39460 --- [           main] c.j.c.s.i.UnconnectedOrderAdapter        : MOCK-ONLY local classroom adapter action=cancel showtime=1 operation=f9257900-7815-4665-ab5a-f4bc5b38025a-1-cancel
+2026-11-29T16:54:57.834+08:00  WARN 39460 --- [           main] c.j.c.s.i.UnconnectedOrderAdapter        : MOCK-ONLY local classroom adapter action=freeze showtime=3 operation=56f33a6a-4ff0-4a62-9296-1d785cd851f4-3-freeze
+2026-11-29T16:54:58.160+08:00  WARN 39460 --- [           main] c.j.c.s.i.UnconnectedOrderAdapter        : MOCK-ONLY local classroom adapter action=freeze showtime=8 operation=old-test-init-8-freeze
+2026-11-29T16:54:58.161+08:00  WARN 39460 --- [           main] c.j.c.s.i.UnconnectedOrderAdapter        : MOCK-ONLY local classroom adapter action=initialize showtime=8 operation=old-test-init-8-initialize
+2026-11-29T16:54:58.170+08:00  WARN 39460 --- [           main] c.j.c.s.i.UnconnectedOrderAdapter        : MOCK-ONLY local classroom adapter action=unfreeze showtime=8 operation=old-test-open-8-unfreeze
+2026-11-29T16:54:59.207+08:00  INFO 39460 --- [           main] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 826 ms
+2026-11-29T16:54:59.251+08:00  WARN 39460 --- [           main] c.j.c.s.i.UnconnectedOrderAdapter        : MOCK-ONLY local classroom adapter action=freeze showtime=9 operation=22d7d581-7106-47a7-83a0-a4bd7ad7ced5-9-freeze
+2026-11-29T16:54:59.251+08:00  WARN 39460 --- [           main] c.j.c.s.i.UnconnectedOrderAdapter        : MOCK-ONLY local classroom adapter action=cancel showtime=9 operation=22d7d581-7106-47a7-83a0-a4bd7ad7ced5-9-cancel
+2026-11-29T16:54:59.271+08:00  WARN 39460 --- [           main] c.j.c.s.i.UnconnectedOrderAdapter        : MOCK-ONLY local classroom adapter action=freeze showtime=11 operation=e28e6936-3ec0-4ccf-a257-47aa2ab69d78-11-freeze
+2026-11-29T16:54:59.271+08:00  WARN 39460 --- [           main] c.j.c.s.i.UnconnectedOrderAdapter        : MOCK-ONLY local classroom adapter action=cancel showtime=11 operation=e28e6936-3ec0-4ccf-a257-47aa2ab69d78-11-cancel
+2026-11-29T16:54:59.272+08:00  WARN 39460 --- [           main] c.j.c.s.i.UnconnectedOrderAdapter        : MOCK-ONLY local classroom adapter action=freeze showtime=12 operation=e28e6936-3ec0-4ccf-a257-47aa2ab69d78-12-freeze
+2026-11-29T16:54:59.274+08:00  WARN 39460 --- [           main] c.j.c.s.i.UnconnectedOrderAdapter        : MOCK-ONLY local classroom adapter action=cancel showtime=12 operation=e28e6936-3ec0-4ccf-a257-47aa2ab69d78-12-cancel
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.599 s -- in cn.jjq.cinema.schedule.ScheduleServiceTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 25, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ cinema-schedule-service ---
+[INFO] Building jar: <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] --- spring-boot:3.2.9:repackage (default) @ cinema-schedule-service ---
+[INFO] Replacing main artifact <REDACTED_LOCAL_PATH> with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] -----------------< cn.jjq.cinema:cinema-consumer-demo >-----------------
+[INFO] Building cinema-consumer-demo 0.1.0-SNAPSHOT                      [3/10]
+[INFO]   from cinema-consumer-demo\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ cinema-consumer-demo ---
+[INFO] Deleting <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ cinema-consumer-demo ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ cinema-consumer-demo ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 5 source files with javac [debug parameters release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ cinema-consumer-demo ---
+[INFO] skip non existing resourceDirectory <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ cinema-consumer-demo ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 2 source files with javac [debug parameters release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ cinema-consumer-demo ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running cn.jjq.cinema.consumer.CallCircuitTest
+INFO: Sentinel log output type is: file
+INFO: Sentinel log charset is: utf-8
+INFO: Sentinel log base directory is: <REDACTED_LOCAL_PATH>
+INFO: Sentinel log name use pid is: false
+INFO: Sentinel log level is: INFO
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.391 s -- in cn.jjq.cinema.consumer.CallCircuitTest
+[INFO] Running cn.jjq.cinema.consumer.ConsumerFailureTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+16:55:07.791 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+16:55:07.793 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+16:55:07.796 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 3 ms
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.999 s -- in cn.jjq.cinema.consumer.ConsumerFailureTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ cinema-consumer-demo ---
+[INFO] Building jar: <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] --- spring-boot:3.2.9:repackage (default) @ cinema-consumer-demo ---
+[INFO] Replacing main artifact <REDACTED_LOCAL_PATH> with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] ------------------< cn.jjq.cinema:cinema-coordinator >------------------
+[INFO] Building cinema-coordinator 0.1.0-SNAPSHOT                        [4/10]
+[INFO]   from cinema-coordinator\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] 2 problems were encountered while building the effective model for org.apache.yetus:audience-annotations:jar:0.5.0 during dependency collection step for project (use -X to see details)
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ cinema-coordinator ---
+[INFO] Deleting <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ cinema-coordinator ---
+[INFO] Copying 2 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ cinema-coordinator ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 10 source files with javac [debug parameters release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ cinema-coordinator ---
+[INFO] skip non existing resourceDirectory <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ cinema-coordinator ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 5 source files with javac [debug parameters release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ cinema-coordinator ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running cn.jjq.cinema.coordinator.CancellationCompensatorTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+16:55:11.844 [main] INFO cn.jjq.cinema.coordinator.CancellationCompensator -- instance=test-A role=LEADER compensation operationId=first-operation
+16:55:11.850 [main] WARN cn.jjq.cinema.coordinator.CancellationCompensator -- instance=test-A compensation stopped after leadership lost
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.515 s -- in cn.jjq.cinema.coordinator.CancellationCompensatorTest
+[INFO] Running cn.jjq.cinema.coordinator.CoordinatorReadinessTest
+16:55:11.950 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [cn.jjq.cinema.coordinator.CoordinatorReadinessTest]: CoordinatorReadinessTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+16:55:12.091 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration cn.jjq.cinema.coordinator.CoordinatorApplication for test class cn.jjq.cinema.coordinator.CoordinatorReadinessTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.9)
+
+2026-11-29T16:55:12.468+08:00  INFO 17532 --- [cinema-coordinator] [           main] c.j.c.c.CoordinatorReadinessTest         : Starting CoordinatorReadinessTest using Java 17.0.20.1 with PID 17532 (started by DEV_USER in <REDACTED_LOCAL_PATH>)
+2026-11-29T16:55:12.470+08:00  INFO 17532 --- [cinema-coordinator] [           main] c.j.c.c.CoordinatorReadinessTest         : No active profile set, falling back to 1 default profile: "default"
+2026-11-29T16:55:13.336+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.c.f.imps.CuratorFrameworkImpl        : Starting
+2026-11-29T16:55:13.341+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:zookeeper.version=3.9.2-e454e8c7283100c7caec6dcae2bc82aaecb63023, built on 2024-02-12 20:59 UTC
+2026-11-29T16:55:13.341+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:host.name=win-4j40j1ofmqc.tailf7f1bf.ts.net.
+2026-11-29T16:55:13.341+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.version=17.0.20.1
+2026-11-29T16:55:13.341+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.vendor=Eclipse Adoptium
+2026-11-29T16:55:13.341+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.home=<REDACTED_LOCAL_PATH>
+2026-11-29T16:55:13.342+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.class.path=<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;
+2026-11-29T16:55:13.344+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.library.path=<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\powershell;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\powershell;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\libheif\libheif\bin;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\jxrlib\jxrlib\bin;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\poppler\Library\bin;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\tectonic;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\bin\override;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> Files\Git\cmd;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> Files\Tailscale\;<REDACTED_LOCAL_PATH> Files\nodejs\;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> Files\WSL\;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> VS Code\bin;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\bin\fallback;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\node\bin;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\git\cmd;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.Codex_26.1120.6357.0_x64__2p2nqsd0c76g0\app\resources;.
+2026-11-29T16:55:13.344+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.io.tmpdir=<REDACTED_LOCAL_PATH>
+2026-11-29T16:55:13.344+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:java.compiler=<NA>
+2026-11-29T16:55:13.344+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.name=Windows 11
+2026-11-29T16:55:13.344+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.arch=amd64
+2026-11-29T16:55:13.344+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.version=10.0
+2026-11-29T16:55:13.344+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:user.name=DEV_USER
+2026-11-29T16:55:13.344+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:user.home=<REDACTED_LOCAL_PATH>
+2026-11-29T16:55:13.344+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:user.dir=<REDACTED_LOCAL_PATH>
+2026-11-29T16:55:13.344+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.memory.free=34MB
+2026-11-29T16:55:13.344+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.memory.max=4036MB
+2026-11-29T16:55:13.344+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Client environment:os.memory.total=68MB
+2026-11-29T16:55:13.347+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Initiating client connection, connectString=127.0.0.1:1 sessionTimeout=6000 watcher=org.apache.curator.ConnectionState@738a39cc
+2026-11-29T16:55:13.353+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.common.X509Util     : Setting -D jdk.tls.rejectClientInitiatedRenegotiation=true to disable client-initiated TLS renegotiation
+2026-11-29T16:55:13.439+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.common.X509Util     : Default TLS protocol is TLSv1.3, supported TLS protocols are [TLSv1.3, TLSv1.2, TLSv1.1, TLSv1, SSLv3, SSLv2Hello]
+2026-11-29T16:55:13.445+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ClientCnxnSocket    : jute.maxbuffer value is 1048575 Bytes
+2026-11-29T16:55:13.454+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ClientCnxn          : zookeeper.request.timeout value is 0. feature enabled=false
+2026-11-29T16:55:13.462+08:00  INFO 17532 --- [cinema-coordinator] [ad(127.0.0.1:1)] org.apache.zookeeper.ClientCnxn          : Opening socket connection to server 127.0.0.1/127.0.0.1:1.
+2026-11-29T16:55:13.462+08:00  INFO 17532 --- [cinema-coordinator] [ad(127.0.0.1:1)] org.apache.zookeeper.ClientCnxn          : SASL config status: Will not attempt to authenticate using SASL (unknown error)
+2026-11-29T16:55:13.465+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.c.f.imps.CuratorFrameworkImpl        : Default schema
+2026-11-29T16:55:13.466+08:00  INFO 17532 --- [cinema-coordinator] [           main] c.j.c.coordinator.LeaderCoordinator      : instance=4f99ff3c-d4ab-4493-ba7b-f7dad391e263 election started; waiting for ZooKeeper
+2026-11-29T16:55:13.465+08:00  WARN 17532 --- [cinema-coordinator] [ad(127.0.0.1:1)] org.apache.zookeeper.ClientCnxn          : Session 0x0 for server 127.0.0.1/127.0.0.1:1, Closing socket connection. Attempting reconnect except it is a SessionExpiredException.
+
+java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method) ~[na:na]
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:684) ~[na:na]
+	at java.base/sun.nio.ch.SocketChannelImpl.finishConnect(SocketChannelImpl.java:946) ~[na:na]
+	at org.apache.zookeeper.ClientCnxnSocketNIO.doTransport(ClientCnxnSocketNIO.java:344) ~[zookeeper-3.9.2.jar:3.9.2]
+	at org.apache.zookeeper.ClientCnxn$SendThread.run(ClientCnxn.java:1274) ~[zookeeper-3.9.2.jar:3.9.2]
+
+2026-11-29T16:55:14.285+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+2026-11-29T16:55:14.349+08:00  INFO 17532 --- [cinema-coordinator] [           main] c.j.c.c.CoordinatorReadinessTest         : Started CoordinatorReadinessTest in 2.118 seconds (process running for 4.526)
+2026-11-29T16:55:14.367+08:00  INFO 17532 --- [cinema-coordinator] [   scheduling-1] c.j.c.c.ReconciliationScheduler          : instance=4f99ff3c-d4ab-4493-ba7b-f7dad391e263 role=FOLLOWER scan=skipped
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.539 s -- in cn.jjq.cinema.coordinator.CoordinatorReadinessTest
+[INFO] Running cn.jjq.cinema.coordinator.LeaderCoordinatorTest
+2026-11-29T16:55:14.447+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : Current configuration is at <REDACTED_LOCAL_PATH>
+2026-11-29T16:55:14.449+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.server.quorum.QuorumPeerConfig     : Reading configuration from: <REDACTED_LOCAL_PATH>
+2026-11-29T16:55:14.461+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.server.quorum.QuorumPeerConfig     : clientPortAddress is 0.0.0.0:0
+2026-11-29T16:55:14.461+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.server.quorum.QuorumPeerConfig     : secureClientPort is not set
+2026-11-29T16:55:14.461+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.server.quorum.QuorumPeerConfig     : observerMasterPort is not set
+2026-11-29T16:55:14.461+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.server.quorum.QuorumPeerConfig     : metricsProvider.className is org.apache.zookeeper.metrics.impl.DefaultMetricsProvider
+2026-11-29T16:55:14.461+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : ServerID:-1
+2026-11-29T16:55:14.463+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : DataDir:<REDACTED_LOCAL_PATH>
+2026-11-29T16:55:14.463+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : Servers:{}
+2026-11-29T16:55:14.463+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : ElectionPort:2182
+2026-11-29T16:55:14.463+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : SyncLimit:5
+2026-11-29T16:55:14.463+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : PeerType:PARTICIPANT
+2026-11-29T16:55:14.463+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : Distributed:false
+2026-11-29T16:55:14.463+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : SyncEnabled:true
+2026-11-29T16:55:14.463+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : MetricsProviderClassName:org.apache.zookeeper.metrics.impl.DefaultMetricsProvider
+2026-11-29T16:55:14.463+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.c.t.ZooKeeperServerEmbeddedAdapter   : Configure ZooKeeperServerEmbeddedAdapter with properties: {localSessionsUpgradingEnabled=false, admin.enableServer=false, dataDir=<REDACTED_LOCAL_PATH>, localSessionsEnabled=false, initLimit=10, clientPort=0, tickTime=1000, 4lw.commands.whitelist=*, syncLimit=5, minSessionTimeout=1000}
+2026-11-29T16:55:14.464+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : Running ZK Server in single STANDALONE MODE
+2026-11-29T16:55:14.466+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.server.DatadirCleanupManager       : autopurge.snapRetainCount set to 3
+2026-11-29T16:55:14.466+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.server.DatadirCleanupManager       : autopurge.purgeInterval set to 0
+2026-11-29T16:55:14.466+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.server.DatadirCleanupManager       : Purge task is not scheduled.
+2026-11-29T16:55:14.467+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : ZK server starting
+2026-11-29T16:55:14.467+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.ZooKeeperServerMain         : Starting server
+2026-11-29T16:55:14.478+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.apache.zookeeper.server.ServerMetrics  : ServerMetrics initialized with provider org.apache.zookeeper.metrics.impl.DefaultMetricsProvider@1dcbfec0
+2026-11-29T16:55:14.481+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.s.a.DigestAuthenticationProvider   : ACL digest algorithm is: SHA1
+2026-11-29T16:55:14.481+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.s.a.DigestAuthenticationProvider   : zookeeper.DigestAuthenticationProvider.enabled = true
+2026-11-29T16:55:14.484+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.persistence.FileTxnSnapLog  : zookeeper.snapshot.trust.empty : false
+2026-11-29T16:55:14.493+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : 
+2026-11-29T16:55:14.493+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     :   ______                  _                                          
+2026-11-29T16:55:14.493+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     :  |___  /                 | |                                         
+2026-11-29T16:55:14.493+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     :     / /    ___     ___   | | __   ___    ___   _ __     ___   _ __   
+2026-11-29T16:55:14.493+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     :    / /    / _ \   / _ \  | |/ /  / _ \  / _ \ | '_ \   / _ \ | '__|
+2026-11-29T16:55:14.493+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     :   / /__  | (_) | | (_) | |   <  |  __/ |  __/ | |_) | |  __/ | |    
+2026-11-29T16:55:14.493+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     :  /_____|  \___/   \___/  |_|\_\  \___|  \___| | .__/   \___| |_|
+2026-11-29T16:55:14.493+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     :                                               | |                     
+2026-11-29T16:55:14.493+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     :                                               |_|                     
+2026-11-29T16:55:14.493+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : 
+2026-11-29T16:55:14.493+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : Server environment:zookeeper.version=3.9.2-e454e8c7283100c7caec6dcae2bc82aaecb63023, built on 2024-02-12 20:59 UTC
+2026-11-29T16:55:14.493+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : Server environment:host.name=win-4j40j1ofmqc.tailf7f1bf.ts.net.
+2026-11-29T16:55:14.493+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : Server environment:java.version=17.0.20.1
+2026-11-29T16:55:14.493+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : Server environment:java.vendor=Eclipse Adoptium
+2026-11-29T16:55:14.493+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : Server environment:java.home=<REDACTED_LOCAL_PATH>
+2026-11-29T16:55:14.493+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : Server environment:java.class.path=<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;
+2026-11-29T16:55:14.495+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : Server environment:java.library.path=<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\powershell;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\powershell;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\libheif\libheif\bin;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\jxrlib\jxrlib\bin;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\poppler\Library\bin;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\tectonic;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\bin\override;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> Files\Git\cmd;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> Files\Tailscale\;<REDACTED_LOCAL_PATH> Files\nodejs\;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> Files\WSL\;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> VS Code\bin;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH>;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\bin\fallback;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\node\bin;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\git\cmd;<REDACTED_LOCAL_PATH> Files\WindowsApps\OpenAI.Codex_26.1120.6357.0_x64__2p2nqsd0c76g0\app\resources;.
+2026-11-29T16:55:14.495+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : Server environment:java.io.tmpdir=<REDACTED_LOCAL_PATH>
+2026-11-29T16:55:14.495+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : Server environment:java.compiler=<NA>
+2026-11-29T16:55:14.495+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : Server environment:os.name=Windows 11
+2026-11-29T16:55:14.495+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : Server environment:os.arch=amd64
+2026-11-29T16:55:14.495+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : Server environment:os.version=10.0
+2026-11-29T16:55:14.495+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : Server environment:user.name=DEV_USER
+2026-11-29T16:55:14.495+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : Server environment:user.home=<REDACTED_LOCAL_PATH>
+2026-11-29T16:55:14.495+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : Server environment:user.dir=<REDACTED_LOCAL_PATH>
+2026-11-29T16:55:14.496+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : Server environment:os.memory.free=32MB
+2026-11-29T16:55:14.496+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : Server environment:os.memory.max=4036MB
+2026-11-29T16:55:14.496+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : Server environment:os.memory.total=68MB
+2026-11-29T16:55:14.496+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : zookeeper.enableEagerACLCheck = false
+2026-11-29T16:55:14.496+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : zookeeper.digest.enabled = true
+2026-11-29T16:55:14.496+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : zookeeper.closeSessionTxn.enabled = true
+2026-11-29T16:55:14.496+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : zookeeper.serializeLastProcessedZxid.enabled = true
+2026-11-29T16:55:14.496+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : zookeeper.flushDelay = 0 ms
+2026-11-29T16:55:14.496+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : zookeeper.maxWriteQueuePollTime = 0 ms
+2026-11-29T16:55:14.496+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : zookeeper.maxBatchSize=1000
+2026-11-29T16:55:14.496+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : zookeeper.intBufferStartingSizeBytes = 1024
+2026-11-29T16:55:14.498+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.apache.zookeeper.server.BlueThrottle   : Weighed connection throttling is disabled
+2026-11-29T16:55:14.498+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.AuthenticationHelper        : zookeeper.enforce.auth.enabled = false
+2026-11-29T16:55:14.498+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.AuthenticationHelper        : zookeeper.enforce.auth.schemes = []
+2026-11-29T16:55:14.499+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : minSessionTimeout set to 1000 ms
+2026-11-29T16:55:14.499+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : maxSessionTimeout set to 20000 ms
+2026-11-29T16:55:14.500+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.apache.zookeeper.server.ResponseCache  : getData response cache size is initialized with value 400.
+2026-11-29T16:55:14.500+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.apache.zookeeper.server.ResponseCache  : getChildren response cache size is initialized with value 400.
+2026-11-29T16:55:14.502+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.s.u.RequestPathMetricsCollector    : zookeeper.pathStats.slotCapacity = 60
+2026-11-29T16:55:14.502+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.s.u.RequestPathMetricsCollector    : zookeeper.pathStats.slotDuration = 15
+2026-11-29T16:55:14.502+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.s.u.RequestPathMetricsCollector    : zookeeper.pathStats.maxDepth = 6
+2026-11-29T16:55:14.502+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.s.u.RequestPathMetricsCollector    : zookeeper.pathStats.initialDelay = 5
+2026-11-29T16:55:14.502+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.s.u.RequestPathMetricsCollector    : zookeeper.pathStats.delay = 5
+2026-11-29T16:55:14.502+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.s.u.RequestPathMetricsCollector    : zookeeper.pathStats.enabled = false
+2026-11-29T16:55:14.503+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : The max bytes for all large requests are set to 104857600
+2026-11-29T16:55:14.503+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : The large request threshold is set to -1
+2026-11-29T16:55:14.503+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : Created server with tickTime 1000 ms minSessionTimeout 1000 ms maxSessionTimeout 20000 ms clientPortListenBacklog -1 dataLogdir <REDACTED_LOCAL_PATH> snapdir <REDACTED_LOCAL_PATH>
+2026-11-29T16:55:14.509+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ServerCnxnFactory   : Using org.apache.zookeeper.server.NIOServerCnxnFactory as server connection factory
+2026-11-29T16:55:14.509+08:00  WARN 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ServerCnxnFactory   : maxCnxns is not configured, using default value 0.
+2026-11-29T16:55:14.511+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.NIOServerCnxnFactory        : Configuring NIO connection handler with 10s sessionless connection timeout, 2 selector thread(s), 24 worker threads, and 64 kB direct buffers.
+2026-11-29T16:55:14.515+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.NIOServerCnxnFactory        : binding to port 0.0.0.0/0.0.0.0:0
+2026-11-29T16:55:14.516+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.NIOServerCnxnFactory        : bound to port /[0:0:0:0:0:0:0:0]:60479
+2026-11-29T16:55:14.535+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.watch.WatchManagerFactory   : Using org.apache.zookeeper.server.watch.WatchManager as watch manager
+2026-11-29T16:55:14.535+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.watch.WatchManagerFactory   : Using org.apache.zookeeper.server.watch.WatchManager as watch manager
+2026-11-29T16:55:14.535+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] org.apache.zookeeper.server.ZKDatabase   : zookeeper.snapshotSizeFactor = 0.33
+2026-11-29T16:55:14.535+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] org.apache.zookeeper.server.ZKDatabase   : zookeeper.commitLogCount=500
+2026-11-29T16:55:14.541+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.persistence.SnapStream      : zookeeper.snapshot.compression.method = CHECKED
+2026-11-29T16:55:14.541+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.persistence.FileTxnSnapLog  : Snapshotting: 0x0 to <REDACTED_LOCAL_PATH>
+2026-11-29T16:55:14.545+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] org.apache.zookeeper.server.ZKDatabase   : Snapshot loaded in 10 ms, highest zxid is 0x0, digest is 1371985504
+2026-11-29T16:55:14.547+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.persistence.FileTxnSnapLog  : Snapshotting: 0x0 to <REDACTED_LOCAL_PATH>
+2026-11-29T16:55:14.547+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : Snapshot taken in 1 ms
+2026-11-29T16:55:14.555+08:00  INFO 17532 --- [cinema-coordinator] [0 cport:60479):] o.a.z.server.PrepRequestProcessor        : PrepRequestProcessor (sid:0) started, reconfigEnabled=false
+2026-11-29T16:55:14.556+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.RequestThrottler    : zookeeper.request_throttler.shutdownTimeout = 10000 ms
+2026-11-29T16:55:14.565+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ContainerManager    : Using checkIntervalMs=60000 maxPerMinute=10000 maxNeverUsedIntervalMs=0
+2026-11-29T16:55:14.567+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.audit.ZKAuditProvider      : ZooKeeper audit is disabled.
+2026-11-29T16:55:14.567+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : ZK Server started
+2026-11-29T16:55:14.568+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.c.f.imps.CuratorFrameworkImpl        : Starting
+2026-11-29T16:55:14.568+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Initiating client connection, connectString=127.0.0.1:60479 sessionTimeout=6000 watcher=org.apache.curator.ConnectionState@5c459194
+2026-11-29T16:55:14.570+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ClientCnxnSocket    : jute.maxbuffer value is 1048575 Bytes
+2026-11-29T16:55:14.571+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ClientCnxn          : zookeeper.request.timeout value is 0. feature enabled=false
+2026-11-29T16:55:14.571+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.c.f.imps.CuratorFrameworkImpl        : Default schema
+2026-11-29T16:55:14.572+08:00  INFO 17532 --- [cinema-coordinator] [           main] c.j.c.coordinator.LeaderCoordinator      : instance=test-A election started; waiting for ZooKeeper
+2026-11-29T16:55:14.572+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.c.f.imps.CuratorFrameworkImpl        : Starting
+2026-11-29T16:55:14.572+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Initiating client connection, connectString=127.0.0.1:60479 sessionTimeout=6000 watcher=org.apache.curator.ConnectionState@270097ce
+2026-11-29T16:55:14.572+08:00  INFO 17532 --- [cinema-coordinator] [27.0.0.1:60479)] org.apache.zookeeper.ClientCnxn          : Opening socket connection to server 127.0.0.1/127.0.0.1:60479.
+2026-11-29T16:55:14.574+08:00  INFO 17532 --- [cinema-coordinator] [27.0.0.1:60479)] org.apache.zookeeper.ClientCnxn          : SASL config status: Will not attempt to authenticate using SASL (unknown error)
+2026-11-29T16:55:14.574+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ClientCnxnSocket    : jute.maxbuffer value is 1048575 Bytes
+2026-11-29T16:55:14.575+08:00  INFO 17532 --- [cinema-coordinator] [27.0.0.1:60479)] org.apache.zookeeper.ClientCnxn          : Socket connection established, initiating session, client: /127.0.0.1:60480, server: 127.0.0.1/127.0.0.1:60479
+2026-11-29T16:55:14.575+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ClientCnxn          : zookeeper.request.timeout value is 0. feature enabled=false
+2026-11-29T16:55:14.575+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.c.f.imps.CuratorFrameworkImpl        : Default schema
+2026-11-29T16:55:14.575+08:00  INFO 17532 --- [cinema-coordinator] [           main] c.j.c.coordinator.LeaderCoordinator      : instance=test-B election started; waiting for ZooKeeper
+2026-11-29T16:55:14.577+08:00  INFO 17532 --- [cinema-coordinator] [27.0.0.1:60479)] org.apache.zookeeper.ClientCnxn          : Opening socket connection to server 127.0.0.1/127.0.0.1:60479.
+2026-11-29T16:55:14.577+08:00  INFO 17532 --- [cinema-coordinator] [27.0.0.1:60479)] org.apache.zookeeper.ClientCnxn          : SASL config status: Will not attempt to authenticate using SASL (unknown error)
+2026-11-29T16:55:14.577+08:00  INFO 17532 --- [cinema-coordinator] [27.0.0.1:60479)] org.apache.zookeeper.ClientCnxn          : Socket connection established, initiating session, client: /127.0.0.1:60481, server: 127.0.0.1/127.0.0.1:60479
+2026-11-29T16:55:14.581+08:00  INFO 17532 --- [cinema-coordinator] [   SyncThread:0] o.a.z.server.persistence.FileTxnLog      : Creating new log file: log.1
+2026-11-29T16:55:14.586+08:00  INFO 17532 --- [cinema-coordinator] [ad(127.0.0.1:1)] org.apache.zookeeper.ClientCnxn          : Opening socket connection to server 127.0.0.1/127.0.0.1:1.
+2026-11-29T16:55:14.586+08:00  INFO 17532 --- [cinema-coordinator] [ad(127.0.0.1:1)] org.apache.zookeeper.ClientCnxn          : SASL config status: Will not attempt to authenticate using SASL (unknown error)
+2026-11-29T16:55:14.587+08:00  WARN 17532 --- [cinema-coordinator] [ad(127.0.0.1:1)] org.apache.zookeeper.ClientCnxn          : Session 0x0 for server 127.0.0.1/127.0.0.1:1, Closing socket connection. Attempting reconnect except it is a SessionExpiredException.
+
+java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method) ~[na:na]
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:684) ~[na:na]
+	at java.base/sun.nio.ch.SocketChannelImpl.finishConnect(SocketChannelImpl.java:946) ~[na:na]
+	at org.apache.zookeeper.ClientCnxnSocketNIO.doTransport(ClientCnxnSocketNIO.java:344) ~[zookeeper-3.9.2.jar:3.9.2]
+	at org.apache.zookeeper.ClientCnxn$SendThread.run(ClientCnxn.java:1274) ~[zookeeper-3.9.2.jar:3.9.2]
+
+2026-11-29T16:55:14.593+08:00  INFO 17532 --- [cinema-coordinator] [27.0.0.1:60479)] org.apache.zookeeper.ClientCnxn          : Session establishment complete on server 127.0.0.1/127.0.0.1:60479, session id = 0x1000ed17f290000, negotiated timeout = 6000
+2026-11-29T16:55:14.593+08:00  INFO 17532 --- [cinema-coordinator] [27.0.0.1:60479)] org.apache.zookeeper.ClientCnxn          : Session establishment complete on server 127.0.0.1/127.0.0.1:60479, session id = 0x1000ed17f290001, negotiated timeout = 6000
+2026-11-29T16:55:14.600+08:00  INFO 17532 --- [cinema-coordinator] [ain-EventThread] o.a.c.f.state.ConnectionStateManager     : State change: CONNECTED
+2026-11-29T16:55:14.600+08:00  INFO 17532 --- [cinema-coordinator] [ain-EventThread] o.a.c.f.state.ConnectionStateManager     : State change: CONNECTED
+2026-11-29T16:55:14.603+08:00  INFO 17532 --- [cinema-coordinator] [nStateManager-0] c.j.c.coordinator.LeaderCoordinator      : instance=test-A ZooKeeper state=CONNECTED
+2026-11-29T16:55:14.609+08:00  INFO 17532 --- [cinema-coordinator] [nStateManager-0] c.j.c.coordinator.LeaderCoordinator      : instance=test-B ZooKeeper state=CONNECTED
+2026-11-29T16:55:14.621+08:00  INFO 17532 --- [cinema-coordinator] [ain-EventThread] o.a.c.framework.imps.EnsembleTracker     : New config event received: {}
+2026-11-29T16:55:14.621+08:00  INFO 17532 --- [cinema-coordinator] [ain-EventThread] o.a.c.framework.imps.EnsembleTracker     : New config event received: {}
+2026-11-29T16:55:14.621+08:00  INFO 17532 --- [cinema-coordinator] [ain-EventThread] o.a.c.framework.imps.EnsembleTracker     : New config event received: {}
+2026-11-29T16:55:14.621+08:00  INFO 17532 --- [cinema-coordinator] [ain-EventThread] o.a.c.framework.imps.EnsembleTracker     : New config event received: {}
+2026-11-29T16:55:14.696+08:00  INFO 17532 --- [cinema-coordinator] [ain-EventThread] c.j.c.coordinator.LeaderCoordinator      : instance=test-B role=LEADER
+2026-11-29T16:55:14.778+08:00  INFO 17532 --- [cinema-coordinator] [           main] c.j.c.c.ReconciliationScheduler          : instance=test-A role=FOLLOWER scan=skipped
+2026-11-29T16:55:14.779+08:00  INFO 17532 --- [cinema-coordinator] [           main] c.j.c.c.ReconciliationScheduler          : instance=test-B role=LEADER requestId=reconcile-1795942514 scanned=0 repaired=0 skipped=0
+2026-11-29T16:55:14.782+08:00  INFO 17532 --- [cinema-coordinator] [tor-Framework-0] o.a.c.f.imps.CuratorFrameworkImpl        : backgroundOperationsLoop exiting
+2026-11-29T16:55:14.793+08:00  INFO 17532 --- [cinema-coordinator] [ain-EventThread] c.j.c.coordinator.LeaderCoordinator      : instance=test-A role=LEADER
+2026-11-29T16:55:14.893+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Session: 0x1000ed17f290000 closed
+2026-11-29T16:55:14.893+08:00  INFO 17532 --- [cinema-coordinator] [ain-EventThread] org.apache.zookeeper.ClientCnxn          : EventThread shut down for session: 0x1000ed17f290000
+2026-11-29T16:55:14.893+08:00  INFO 17532 --- [cinema-coordinator] [           main] c.j.c.c.ReconciliationScheduler          : instance=test-A role=LEADER requestId=reconcile-1795942514 scanned=0 repaired=0 skipped=0
+2026-11-29T16:55:14.894+08:00  INFO 17532 --- [cinema-coordinator] [tor-Framework-0] o.a.c.f.imps.CuratorFrameworkImpl        : backgroundOperationsLoop exiting
+2026-11-29T16:55:15.012+08:00  INFO 17532 --- [cinema-coordinator] [ain-EventThread] org.apache.zookeeper.ClientCnxn          : EventThread shut down for session: 0x1000ed17f290001
+2026-11-29T16:55:15.012+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Session: 0x1000ed17f290001 closed
+2026-11-29T16:55:15.012+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : Stopping ZK Server
+2026-11-29T16:55:15.012+08:00  INFO 17532 --- [cinema-coordinator] [nnectionExpirer] o.a.z.server.NIOServerCnxnFactory        : ConnnectionExpirerThread interrupted
+2026-11-29T16:55:15.012+08:00  INFO 17532 --- [cinema-coordinator] [electorThread-1] o.a.z.server.NIOServerCnxnFactory        : selector thread exitted run method
+2026-11-29T16:55:15.014+08:00  INFO 17532 --- [cinema-coordinator] [electorThread-0] o.a.z.server.NIOServerCnxnFactory        : selector thread exitted run method
+2026-11-29T16:55:15.014+08:00  INFO 17532 --- [cinema-coordinator] [0.0.0/0.0.0.0:0] o.a.z.server.NIOServerCnxnFactory        : accept thread exitted run method
+2026-11-29T16:55:15.014+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : shutting down
+2026-11-29T16:55:15.014+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.RequestThrottler    : Shutting down
+2026-11-29T16:55:15.014+08:00  INFO 17532 --- [cinema-coordinator] [equestThrottler] o.a.zookeeper.server.RequestThrottler    : Draining request throttler queue
+2026-11-29T16:55:15.014+08:00  INFO 17532 --- [cinema-coordinator] [equestThrottler] o.a.zookeeper.server.RequestThrottler    : RequestThrottler shutdown. Dropped 0 requests
+2026-11-29T16:55:15.014+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.SessionTrackerImpl  : Shutting down
+2026-11-29T16:55:15.014+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.PrepRequestProcessor        : Shutting down
+2026-11-29T16:55:15.014+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.SyncRequestProcessor        : Shutting down
+2026-11-29T16:55:15.014+08:00  INFO 17532 --- [cinema-coordinator] [0 cport:60479):] o.a.z.server.PrepRequestProcessor        : PrepRequestProcessor exited loop!
+2026-11-29T16:55:15.014+08:00  INFO 17532 --- [cinema-coordinator] [   SyncThread:0] o.a.z.server.SyncRequestProcessor        : SyncRequestProcessor exited!
+2026-11-29T16:55:15.014+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.FinalRequestProcessor       : shutdown of request processor complete
+2026-11-29T16:55:15.021+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : ZK server died. Requesting stop on JVM
+2026-11-29T16:55:15.024+08:00  INFO 17532 --- [cinema-coordinator] [           main] c.j.c.c.OrderReconciliationClient        : dry-run reconcile requestId=reconcile-demo-001 batchSize=100
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.603 s -- in cn.jjq.cinema.coordinator.LeaderCoordinatorTest
+[INFO] Running cn.jjq.cinema.coordinator.Round2CoordinatorTest
+2026-11-29T16:55:15.113+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : Current configuration is at <REDACTED_LOCAL_PATH>
+2026-11-29T16:55:15.113+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.server.quorum.QuorumPeerConfig     : Reading configuration from: <REDACTED_LOCAL_PATH>
+2026-11-29T16:55:15.122+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.server.quorum.QuorumPeerConfig     : clientPortAddress is 0.0.0.0:0
+2026-11-29T16:55:15.122+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.server.quorum.QuorumPeerConfig     : secureClientPort is not set
+2026-11-29T16:55:15.122+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.server.quorum.QuorumPeerConfig     : observerMasterPort is not set
+2026-11-29T16:55:15.122+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.server.quorum.QuorumPeerConfig     : metricsProvider.className is org.apache.zookeeper.metrics.impl.DefaultMetricsProvider
+2026-11-29T16:55:15.122+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : ServerID:-1
+2026-11-29T16:55:15.122+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : DataDir:<REDACTED_LOCAL_PATH>
+2026-11-29T16:55:15.122+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : Servers:{}
+2026-11-29T16:55:15.122+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : ElectionPort:2182
+2026-11-29T16:55:15.122+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : SyncLimit:5
+2026-11-29T16:55:15.122+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : PeerType:PARTICIPANT
+2026-11-29T16:55:15.122+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : Distributed:false
+2026-11-29T16:55:15.122+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : SyncEnabled:true
+2026-11-29T16:55:15.122+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : MetricsProviderClassName:org.apache.zookeeper.metrics.impl.DefaultMetricsProvider
+2026-11-29T16:55:15.122+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.c.t.ZooKeeperServerEmbeddedAdapter   : Configure ZooKeeperServerEmbeddedAdapter with properties: {localSessionsUpgradingEnabled=false, admin.enableServer=false, dataDir=<REDACTED_LOCAL_PATH>, localSessionsEnabled=false, initLimit=10, clientPort=0, tickTime=1000, 4lw.commands.whitelist=*, syncLimit=5, minSessionTimeout=1000}
+2026-11-29T16:55:15.122+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : Running ZK Server in single STANDALONE MODE
+2026-11-29T16:55:15.122+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.server.DatadirCleanupManager       : autopurge.snapRetainCount set to 3
+2026-11-29T16:55:15.122+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.server.DatadirCleanupManager       : autopurge.purgeInterval set to 0
+2026-11-29T16:55:15.122+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.server.DatadirCleanupManager       : Purge task is not scheduled.
+2026-11-29T16:55:15.123+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : ZK server starting
+2026-11-29T16:55:15.123+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.ZooKeeperServerMain         : Starting server
+2026-11-29T16:55:15.123+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.apache.zookeeper.server.ServerMetrics  : ServerMetrics initialized with provider org.apache.zookeeper.metrics.impl.DefaultMetricsProvider@6965ef12
+2026-11-29T16:55:15.123+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.s.a.DigestAuthenticationProvider   : zookeeper.DigestAuthenticationProvider.enabled = true
+2026-11-29T16:55:15.123+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.persistence.FileTxnSnapLog  : zookeeper.snapshot.trust.empty : false
+2026-11-29T16:55:15.125+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.AuthenticationHelper        : zookeeper.enforce.auth.enabled = false
+2026-11-29T16:55:15.125+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.AuthenticationHelper        : zookeeper.enforce.auth.schemes = []
+2026-11-29T16:55:15.125+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : minSessionTimeout set to 1000 ms
+2026-11-29T16:55:15.125+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : maxSessionTimeout set to 20000 ms
+2026-11-29T16:55:15.125+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.apache.zookeeper.server.ResponseCache  : getData response cache size is initialized with value 400.
+2026-11-29T16:55:15.125+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.apache.zookeeper.server.ResponseCache  : getChildren response cache size is initialized with value 400.
+2026-11-29T16:55:15.125+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.s.u.RequestPathMetricsCollector    : zookeeper.pathStats.slotCapacity = 60
+2026-11-29T16:55:15.125+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.s.u.RequestPathMetricsCollector    : zookeeper.pathStats.slotDuration = 15
+2026-11-29T16:55:15.125+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.s.u.RequestPathMetricsCollector    : zookeeper.pathStats.maxDepth = 6
+2026-11-29T16:55:15.125+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.s.u.RequestPathMetricsCollector    : zookeeper.pathStats.initialDelay = 5
+2026-11-29T16:55:15.125+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.s.u.RequestPathMetricsCollector    : zookeeper.pathStats.delay = 5
+2026-11-29T16:55:15.125+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.s.u.RequestPathMetricsCollector    : zookeeper.pathStats.enabled = false
+2026-11-29T16:55:15.125+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : The max bytes for all large requests are set to 104857600
+2026-11-29T16:55:15.125+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : The large request threshold is set to -1
+2026-11-29T16:55:15.125+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : Created server with tickTime 1000 ms minSessionTimeout 1000 ms maxSessionTimeout 20000 ms clientPortListenBacklog -1 dataLogdir <REDACTED_LOCAL_PATH> snapdir <REDACTED_LOCAL_PATH>
+2026-11-29T16:55:15.125+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ServerCnxnFactory   : Using org.apache.zookeeper.server.NIOServerCnxnFactory as server connection factory
+2026-11-29T16:55:15.125+08:00  WARN 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ServerCnxnFactory   : maxCnxns is not configured, using default value 0.
+2026-11-29T16:55:15.125+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.NIOServerCnxnFactory        : Configuring NIO connection handler with 10s sessionless connection timeout, 2 selector thread(s), 24 worker threads, and 64 kB direct buffers.
+2026-11-29T16:55:15.126+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.NIOServerCnxnFactory        : binding to port 0.0.0.0/0.0.0.0:0
+2026-11-29T16:55:15.128+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.NIOServerCnxnFactory        : bound to port /[0:0:0:0:0:0:0:0]:60487
+2026-11-29T16:55:15.129+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.watch.WatchManagerFactory   : Using org.apache.zookeeper.server.watch.WatchManager as watch manager
+2026-11-29T16:55:15.129+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.watch.WatchManagerFactory   : Using org.apache.zookeeper.server.watch.WatchManager as watch manager
+2026-11-29T16:55:15.129+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] org.apache.zookeeper.server.ZKDatabase   : zookeeper.snapshotSizeFactor = 0.33
+2026-11-29T16:55:15.129+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] org.apache.zookeeper.server.ZKDatabase   : zookeeper.commitLogCount=500
+2026-11-29T16:55:15.131+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.persistence.FileTxnSnapLog  : Snapshotting: 0x0 to <REDACTED_LOCAL_PATH>
+2026-11-29T16:55:15.131+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] org.apache.zookeeper.server.ZKDatabase   : Snapshot loaded in 2 ms, highest zxid is 0x0, digest is 1371985504
+2026-11-29T16:55:15.131+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.persistence.FileTxnSnapLog  : Snapshotting: 0x0 to <REDACTED_LOCAL_PATH>
+2026-11-29T16:55:15.132+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : Snapshot taken in 0 ms
+2026-11-29T16:55:15.132+08:00  INFO 17532 --- [cinema-coordinator] [0 cport:60487):] o.a.z.server.PrepRequestProcessor        : PrepRequestProcessor (sid:0) started, reconfigEnabled=false
+2026-11-29T16:55:15.132+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ContainerManager    : Using checkIntervalMs=60000 maxPerMinute=10000 maxNeverUsedIntervalMs=0
+2026-11-29T16:55:15.132+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : ZK Server started
+2026-11-29T16:55:15.132+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.c.f.imps.CuratorFrameworkImpl        : Starting
+2026-11-29T16:55:15.134+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Initiating client connection, connectString=127.0.0.1:60487 sessionTimeout=6000 watcher=org.apache.curator.ConnectionState@169d1f92
+2026-11-29T16:55:15.134+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ClientCnxnSocket    : jute.maxbuffer value is 1048575 Bytes
+2026-11-29T16:55:15.134+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ClientCnxn          : zookeeper.request.timeout value is 0. feature enabled=false
+2026-11-29T16:55:15.135+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.c.f.imps.CuratorFrameworkImpl        : Default schema
+2026-11-29T16:55:15.135+08:00  INFO 17532 --- [cinema-coordinator] [           main] c.j.c.coordinator.LeaderCoordinator      : instance=outage-test election started; waiting for ZooKeeper
+2026-11-29T16:55:15.135+08:00  INFO 17532 --- [cinema-coordinator] [27.0.0.1:60487)] org.apache.zookeeper.ClientCnxn          : Opening socket connection to server 127.0.0.1/127.0.0.1:60487.
+2026-11-29T16:55:15.135+08:00  INFO 17532 --- [cinema-coordinator] [27.0.0.1:60487)] org.apache.zookeeper.ClientCnxn          : SASL config status: Will not attempt to authenticate using SASL (unknown error)
+2026-11-29T16:55:15.137+08:00  INFO 17532 --- [cinema-coordinator] [27.0.0.1:60487)] org.apache.zookeeper.ClientCnxn          : Socket connection established, initiating session, client: /127.0.0.1:60488, server: 127.0.0.1/127.0.0.1:60487
+2026-11-29T16:55:15.137+08:00  INFO 17532 --- [cinema-coordinator] [   SyncThread:0] o.a.z.server.persistence.FileTxnLog      : Creating new log file: log.1
+2026-11-29T16:55:15.140+08:00  INFO 17532 --- [cinema-coordinator] [27.0.0.1:60487)] org.apache.zookeeper.ClientCnxn          : Session establishment complete on server 127.0.0.1/127.0.0.1:60487, session id = 0x1000ed181710000, negotiated timeout = 6000
+2026-11-29T16:55:15.140+08:00  INFO 17532 --- [cinema-coordinator] [ain-EventThread] o.a.c.f.state.ConnectionStateManager     : State change: CONNECTED
+2026-11-29T16:55:15.141+08:00  INFO 17532 --- [cinema-coordinator] [nStateManager-0] c.j.c.coordinator.LeaderCoordinator      : instance=outage-test ZooKeeper state=CONNECTED
+2026-11-29T16:55:15.143+08:00  INFO 17532 --- [cinema-coordinator] [ain-EventThread] o.a.c.framework.imps.EnsembleTracker     : New config event received: {}
+2026-11-29T16:55:15.143+08:00  INFO 17532 --- [cinema-coordinator] [ain-EventThread] o.a.c.framework.imps.EnsembleTracker     : New config event received: {}
+2026-11-29T16:55:15.164+08:00  INFO 17532 --- [cinema-coordinator] [ain-EventThread] c.j.c.coordinator.LeaderCoordinator      : instance=outage-test role=LEADER
+2026-11-29T16:55:15.239+08:00  INFO 17532 --- [cinema-coordinator] [           main] c.j.c.c.ReconciliationScheduler          : instance=outage-test role=LEADER requestId=reconcile-1795942515 scanned=0 repaired=0 skipped=0
+2026-11-29T16:55:15.240+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : Stopping ZK Server
+2026-11-29T16:55:15.240+08:00  INFO 17532 --- [cinema-coordinator] [nnectionExpirer] o.a.z.server.NIOServerCnxnFactory        : ConnnectionExpirerThread interrupted
+2026-11-29T16:55:15.240+08:00  INFO 17532 --- [cinema-coordinator] [0.0.0/0.0.0.0:0] o.a.z.server.NIOServerCnxnFactory        : accept thread exitted run method
+2026-11-29T16:55:15.241+08:00  INFO 17532 --- [cinema-coordinator] [electorThread-0] o.a.z.server.NIOServerCnxnFactory        : selector thread exitted run method
+2026-11-29T16:55:15.241+08:00  INFO 17532 --- [cinema-coordinator] [electorThread-1] o.a.z.server.NIOServerCnxnFactory        : selector thread exitted run method
+2026-11-29T16:55:15.241+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : shutting down
+2026-11-29T16:55:15.241+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.RequestThrottler    : Shutting down
+2026-11-29T16:55:15.241+08:00  WARN 17532 --- [cinema-coordinator] [27.0.0.1:60487)] org.apache.zookeeper.ClientCnxn          : Session 0x1000ed181710000 for server 127.0.0.1/127.0.0.1:60487, Closing socket connection. Attempting reconnect except it is a SessionExpiredException.
+
+org.apache.zookeeper.ClientCnxn$EndOfStreamException: Unable to read additional data from server sessionid 0x1000ed181710000, likely server has closed socket
+	at org.apache.zookeeper.ClientCnxnSocketNIO.doIO(ClientCnxnSocketNIO.java:77) ~[zookeeper-3.9.2.jar:3.9.2]
+	at org.apache.zookeeper.ClientCnxnSocketNIO.doTransport(ClientCnxnSocketNIO.java:350) ~[zookeeper-3.9.2.jar:3.9.2]
+	at org.apache.zookeeper.ClientCnxn$SendThread.run(ClientCnxn.java:1274) ~[zookeeper-3.9.2.jar:3.9.2]
+
+2026-11-29T16:55:15.241+08:00  INFO 17532 --- [cinema-coordinator] [equestThrottler] o.a.zookeeper.server.RequestThrottler    : Draining request throttler queue
+2026-11-29T16:55:15.241+08:00  INFO 17532 --- [cinema-coordinator] [equestThrottler] o.a.zookeeper.server.RequestThrottler    : RequestThrottler shutdown. Dropped 0 requests
+2026-11-29T16:55:15.241+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.SessionTrackerImpl  : Shutting down
+2026-11-29T16:55:15.241+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.PrepRequestProcessor        : Shutting down
+2026-11-29T16:55:15.241+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.SyncRequestProcessor        : Shutting down
+2026-11-29T16:55:15.241+08:00  INFO 17532 --- [cinema-coordinator] [0 cport:60487):] o.a.z.server.PrepRequestProcessor        : PrepRequestProcessor exited loop!
+2026-11-29T16:55:15.241+08:00  INFO 17532 --- [cinema-coordinator] [   SyncThread:0] o.a.z.server.SyncRequestProcessor        : SyncRequestProcessor exited!
+2026-11-29T16:55:15.241+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.FinalRequestProcessor       : shutdown of request processor complete
+2026-11-29T16:55:15.253+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : ZK server died. Requesting stop on JVM
+2026-11-29T16:55:15.343+08:00  INFO 17532 --- [cinema-coordinator] [ain-EventThread] o.a.c.f.state.ConnectionStateManager     : State change: SUSPENDED
+2026-11-29T16:55:15.343+08:00  INFO 17532 --- [cinema-coordinator] [nStateManager-0] c.j.c.coordinator.LeaderCoordinator      : instance=outage-test role=FOLLOWER
+2026-11-29T16:55:15.343+08:00  WARN 17532 --- [cinema-coordinator] [nStateManager-0] c.j.c.coordinator.LeaderCoordinator      : instance=outage-test ZooKeeper state=SUSPENDED scan disabled
+2026-11-29T16:55:15.355+08:00  INFO 17532 --- [cinema-coordinator] [           main] c.j.c.c.ReconciliationScheduler          : instance=outage-test role=FOLLOWER scan=skipped
+2026-11-29T16:55:15.356+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : Current configuration is at <REDACTED_LOCAL_PATH>
+2026-11-29T16:55:15.357+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.server.quorum.QuorumPeerConfig     : Reading configuration from: <REDACTED_LOCAL_PATH>
+2026-11-29T16:55:15.364+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.server.quorum.QuorumPeerConfig     : clientPortAddress is 0.0.0.0:60487
+2026-11-29T16:55:15.365+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.server.quorum.QuorumPeerConfig     : secureClientPort is not set
+2026-11-29T16:55:15.365+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.server.quorum.QuorumPeerConfig     : observerMasterPort is not set
+2026-11-29T16:55:15.365+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.server.quorum.QuorumPeerConfig     : metricsProvider.className is org.apache.zookeeper.metrics.impl.DefaultMetricsProvider
+2026-11-29T16:55:15.365+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : ServerID:-1
+2026-11-29T16:55:15.365+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : DataDir:<REDACTED_LOCAL_PATH>
+2026-11-29T16:55:15.365+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : Servers:{}
+2026-11-29T16:55:15.365+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : ElectionPort:2182
+2026-11-29T16:55:15.365+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : SyncLimit:5
+2026-11-29T16:55:15.365+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : PeerType:PARTICIPANT
+2026-11-29T16:55:15.365+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : Distributed:false
+2026-11-29T16:55:15.365+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : SyncEnabled:true
+2026-11-29T16:55:15.365+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : MetricsProviderClassName:org.apache.zookeeper.metrics.impl.DefaultMetricsProvider
+2026-11-29T16:55:15.365+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.c.t.ZooKeeperServerEmbeddedAdapter   : Configure ZooKeeperServerEmbeddedAdapter with properties: {localSessionsUpgradingEnabled=false, admin.enableServer=false, dataDir=<REDACTED_LOCAL_PATH>, localSessionsEnabled=false, initLimit=10, clientPort=60487, tickTime=1000, 4lw.commands.whitelist=*, syncLimit=5, minSessionTimeout=1000}
+2026-11-29T16:55:15.365+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : Running ZK Server in single STANDALONE MODE
+2026-11-29T16:55:15.365+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.server.DatadirCleanupManager       : autopurge.snapRetainCount set to 3
+2026-11-29T16:55:15.365+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.server.DatadirCleanupManager       : autopurge.purgeInterval set to 0
+2026-11-29T16:55:15.365+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.server.DatadirCleanupManager       : Purge task is not scheduled.
+2026-11-29T16:55:15.365+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : ZK server starting
+2026-11-29T16:55:15.365+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.ZooKeeperServerMain         : Starting server
+2026-11-29T16:55:15.365+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.apache.zookeeper.server.ServerMetrics  : ServerMetrics initialized with provider org.apache.zookeeper.metrics.impl.DefaultMetricsProvider@32dc542c
+2026-11-29T16:55:15.366+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.s.a.DigestAuthenticationProvider   : zookeeper.DigestAuthenticationProvider.enabled = true
+2026-11-29T16:55:15.366+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.persistence.FileTxnSnapLog  : zookeeper.snapshot.trust.empty : false
+2026-11-29T16:55:15.366+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.AuthenticationHelper        : zookeeper.enforce.auth.enabled = false
+2026-11-29T16:55:15.366+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.AuthenticationHelper        : zookeeper.enforce.auth.schemes = []
+2026-11-29T16:55:15.366+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : minSessionTimeout set to 1000 ms
+2026-11-29T16:55:15.366+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : maxSessionTimeout set to 20000 ms
+2026-11-29T16:55:15.366+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.apache.zookeeper.server.ResponseCache  : getData response cache size is initialized with value 400.
+2026-11-29T16:55:15.366+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.apache.zookeeper.server.ResponseCache  : getChildren response cache size is initialized with value 400.
+2026-11-29T16:55:15.366+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.s.u.RequestPathMetricsCollector    : zookeeper.pathStats.slotCapacity = 60
+2026-11-29T16:55:15.366+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.s.u.RequestPathMetricsCollector    : zookeeper.pathStats.slotDuration = 15
+2026-11-29T16:55:15.366+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.s.u.RequestPathMetricsCollector    : zookeeper.pathStats.maxDepth = 6
+2026-11-29T16:55:15.366+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.s.u.RequestPathMetricsCollector    : zookeeper.pathStats.initialDelay = 5
+2026-11-29T16:55:15.366+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.s.u.RequestPathMetricsCollector    : zookeeper.pathStats.delay = 5
+2026-11-29T16:55:15.366+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.s.u.RequestPathMetricsCollector    : zookeeper.pathStats.enabled = false
+2026-11-29T16:55:15.366+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : The max bytes for all large requests are set to 104857600
+2026-11-29T16:55:15.366+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : The large request threshold is set to -1
+2026-11-29T16:55:15.366+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : Created server with tickTime 1000 ms minSessionTimeout 1000 ms maxSessionTimeout 20000 ms clientPortListenBacklog -1 dataLogdir <REDACTED_LOCAL_PATH> snapdir <REDACTED_LOCAL_PATH>
+2026-11-29T16:55:15.366+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ServerCnxnFactory   : Using org.apache.zookeeper.server.NIOServerCnxnFactory as server connection factory
+2026-11-29T16:55:15.366+08:00  WARN 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ServerCnxnFactory   : maxCnxns is not configured, using default value 0.
+2026-11-29T16:55:15.366+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.NIOServerCnxnFactory        : Configuring NIO connection handler with 10s sessionless connection timeout, 2 selector thread(s), 24 worker threads, and 64 kB direct buffers.
+2026-11-29T16:55:15.368+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.NIOServerCnxnFactory        : binding to port 0.0.0.0/0.0.0.0:60487
+2026-11-29T16:55:15.370+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.watch.WatchManagerFactory   : Using org.apache.zookeeper.server.watch.WatchManager as watch manager
+2026-11-29T16:55:15.370+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.watch.WatchManagerFactory   : Using org.apache.zookeeper.server.watch.WatchManager as watch manager
+2026-11-29T16:55:15.370+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] org.apache.zookeeper.server.ZKDatabase   : zookeeper.snapshotSizeFactor = 0.33
+2026-11-29T16:55:15.370+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] org.apache.zookeeper.server.ZKDatabase   : zookeeper.commitLogCount=500
+2026-11-29T16:55:15.371+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.persistence.FileSnap        : Reading snapshot <REDACTED_LOCAL_PATH>
+2026-11-29T16:55:15.371+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] org.apache.zookeeper.server.DataTree     : The digest value is empty in snapshot
+2026-11-29T16:55:15.373+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.persistence.FileTxnSnapLog  : 6 txns loaded in 0 ms
+2026-11-29T16:55:15.373+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] org.apache.zookeeper.server.ZKDatabase   : Snapshot loaded in 2 ms, highest zxid is 0x6, digest is 11114175633
+2026-11-29T16:55:15.373+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.persistence.FileTxnSnapLog  : Snapshotting: 0x6 to <REDACTED_LOCAL_PATH>
+2026-11-29T16:55:15.373+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : Snapshot taken in 1 ms
+2026-11-29T16:55:15.374+08:00  INFO 17532 --- [cinema-coordinator] [0 cport:60487):] o.a.z.server.PrepRequestProcessor        : PrepRequestProcessor (sid:0) started, reconfigEnabled=false
+2026-11-29T16:55:15.374+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ContainerManager    : Using checkIntervalMs=60000 maxPerMinute=10000 maxNeverUsedIntervalMs=0
+2026-11-29T16:55:15.374+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : ZK Server started
+2026-11-29T16:55:15.690+08:00  INFO 17532 --- [cinema-coordinator] [ad(127.0.0.1:1)] org.apache.zookeeper.ClientCnxn          : Opening socket connection to server 127.0.0.1/127.0.0.1:1.
+2026-11-29T16:55:15.691+08:00  INFO 17532 --- [cinema-coordinator] [ad(127.0.0.1:1)] org.apache.zookeeper.ClientCnxn          : SASL config status: Will not attempt to authenticate using SASL (unknown error)
+2026-11-29T16:55:15.692+08:00  WARN 17532 --- [cinema-coordinator] [ad(127.0.0.1:1)] org.apache.zookeeper.ClientCnxn          : Session 0x0 for server 127.0.0.1/127.0.0.1:1, Closing socket connection. Attempting reconnect except it is a SessionExpiredException.
+
+java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method) ~[na:na]
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:684) ~[na:na]
+	at java.base/sun.nio.ch.SocketChannelImpl.finishConnect(SocketChannelImpl.java:946) ~[na:na]
+	at org.apache.zookeeper.ClientCnxnSocketNIO.doTransport(ClientCnxnSocketNIO.java:344) ~[zookeeper-3.9.2.jar:3.9.2]
+	at org.apache.zookeeper.ClientCnxn$SendThread.run(ClientCnxn.java:1274) ~[zookeeper-3.9.2.jar:3.9.2]
+
+2026-11-29T16:55:15.949+08:00  INFO 17532 --- [cinema-coordinator] [ SessionTracker] o.a.zookeeper.server.SessionTrackerImpl  : SessionTrackerImpl exited loop!
+2026-11-29T16:55:15.949+08:00  INFO 17532 --- [cinema-coordinator] [ SessionTracker] o.a.zookeeper.server.SessionTrackerImpl  : SessionTrackerImpl exited loop!
+2026-11-29T16:55:16.674+08:00  INFO 17532 --- [cinema-coordinator] [27.0.0.1:60487)] org.apache.zookeeper.ClientCnxn          : Opening socket connection to server 127.0.0.1/127.0.0.1:60487.
+2026-11-29T16:55:16.675+08:00  INFO 17532 --- [cinema-coordinator] [27.0.0.1:60487)] org.apache.zookeeper.ClientCnxn          : SASL config status: Will not attempt to authenticate using SASL (unknown error)
+2026-11-29T16:55:16.677+08:00  INFO 17532 --- [cinema-coordinator] [27.0.0.1:60487)] org.apache.zookeeper.ClientCnxn          : Socket connection established, initiating session, client: /127.0.0.1:55202, server: 127.0.0.1/127.0.0.1:60487
+2026-11-29T16:55:16.681+08:00  INFO 17532 --- [cinema-coordinator] [27.0.0.1:60487)] org.apache.zookeeper.ClientCnxn          : Session establishment complete on server 127.0.0.1/127.0.0.1:60487, session id = 0x1000ed181710000, negotiated timeout = 6000
+2026-11-29T16:55:16.681+08:00  INFO 17532 --- [cinema-coordinator] [ain-EventThread] o.a.c.f.state.ConnectionStateManager     : State change: RECONNECTED
+2026-11-29T16:55:16.681+08:00  INFO 17532 --- [cinema-coordinator] [nStateManager-0] c.j.c.coordinator.LeaderCoordinator      : instance=outage-test ZooKeeper state=RECONNECTED
+2026-11-29T16:55:16.686+08:00  INFO 17532 --- [cinema-coordinator] [ain-EventThread] o.a.c.framework.imps.EnsembleTracker     : New config event received: {}
+2026-11-29T16:55:16.689+08:00  INFO 17532 --- [cinema-coordinator] [ain-EventThread] c.j.c.coordinator.LeaderCoordinator      : instance=outage-test role=LEADER
+2026-11-29T16:55:16.796+08:00  INFO 17532 --- [cinema-coordinator] [ad(127.0.0.1:1)] org.apache.zookeeper.ClientCnxn          : Opening socket connection to server 127.0.0.1/127.0.0.1:1.
+2026-11-29T16:55:16.796+08:00  INFO 17532 --- [cinema-coordinator] [ad(127.0.0.1:1)] org.apache.zookeeper.ClientCnxn          : SASL config status: Will not attempt to authenticate using SASL (unknown error)
+2026-11-29T16:55:16.797+08:00  WARN 17532 --- [cinema-coordinator] [ad(127.0.0.1:1)] org.apache.zookeeper.ClientCnxn          : Session 0x0 for server 127.0.0.1/127.0.0.1:1, Closing socket connection. Attempting reconnect except it is a SessionExpiredException.
+
+java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method) ~[na:na]
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:684) ~[na:na]
+	at java.base/sun.nio.ch.SocketChannelImpl.finishConnect(SocketChannelImpl.java:946) ~[na:na]
+	at org.apache.zookeeper.ClientCnxnSocketNIO.doTransport(ClientCnxnSocketNIO.java:344) ~[zookeeper-3.9.2.jar:3.9.2]
+	at org.apache.zookeeper.ClientCnxn$SendThread.run(ClientCnxn.java:1274) ~[zookeeper-3.9.2.jar:3.9.2]
+
+2026-11-29T16:55:17.887+08:00  INFO 17532 --- [cinema-coordinator] [           main] c.j.c.c.ReconciliationScheduler          : instance=outage-test role=LEADER requestId=reconcile-1795942517 scanned=0 repaired=0 skipped=0
+2026-11-29T16:55:17.887+08:00  INFO 17532 --- [cinema-coordinator] [tor-Framework-0] o.a.c.f.imps.CuratorFrameworkImpl        : backgroundOperationsLoop exiting
+2026-11-29T16:55:17.887+08:00  INFO 17532 --- [cinema-coordinator] [   SyncThread:0] o.a.z.server.persistence.FileTxnLog      : Creating new log file: log.7
+2026-11-29T16:55:17.900+08:00  INFO 17532 --- [cinema-coordinator] [ad(127.0.0.1:1)] org.apache.zookeeper.ClientCnxn          : Opening socket connection to server 127.0.0.1/127.0.0.1:1.
+2026-11-29T16:55:17.900+08:00  INFO 17532 --- [cinema-coordinator] [ad(127.0.0.1:1)] org.apache.zookeeper.ClientCnxn          : SASL config status: Will not attempt to authenticate using SASL (unknown error)
+2026-11-29T16:55:17.900+08:00  WARN 17532 --- [cinema-coordinator] [ad(127.0.0.1:1)] org.apache.zookeeper.ClientCnxn          : Session 0x0 for server 127.0.0.1/127.0.0.1:1, Closing socket connection. Attempting reconnect except it is a SessionExpiredException.
+
+java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method) ~[na:na]
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:684) ~[na:na]
+	at java.base/sun.nio.ch.SocketChannelImpl.finishConnect(SocketChannelImpl.java:946) ~[na:na]
+	at org.apache.zookeeper.ClientCnxnSocketNIO.doTransport(ClientCnxnSocketNIO.java:344) ~[zookeeper-3.9.2.jar:3.9.2]
+	at org.apache.zookeeper.ClientCnxn$SendThread.run(ClientCnxn.java:1274) ~[zookeeper-3.9.2.jar:3.9.2]
+
+2026-11-29T16:55:17.993+08:00  INFO 17532 --- [cinema-coordinator] [           main] org.apache.zookeeper.ZooKeeper           : Session: 0x1000ed181710000 closed
+2026-11-29T16:55:17.993+08:00  INFO 17532 --- [cinema-coordinator] [ain-EventThread] org.apache.zookeeper.ClientCnxn          : EventThread shut down for session: 0x1000ed181710000
+2026-11-29T16:55:17.993+08:00  INFO 17532 --- [cinema-coordinator] [           main] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : Stopping ZK Server
+2026-11-29T16:55:17.993+08:00  INFO 17532 --- [cinema-coordinator] [nnectionExpirer] o.a.z.server.NIOServerCnxnFactory        : ConnnectionExpirerThread interrupted
+2026-11-29T16:55:17.993+08:00  INFO 17532 --- [cinema-coordinator] [electorThread-0] o.a.z.server.NIOServerCnxnFactory        : selector thread exitted run method
+2026-11-29T16:55:17.994+08:00  INFO 17532 --- [cinema-coordinator] [electorThread-1] o.a.z.server.NIOServerCnxnFactory        : selector thread exitted run method
+2026-11-29T16:55:17.994+08:00  INFO 17532 --- [cinema-coordinator] [0/0.0.0.0:60487] o.a.z.server.NIOServerCnxnFactory        : accept thread exitted run method
+2026-11-29T16:55:17.994+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.ZooKeeperServer     : shutting down
+2026-11-29T16:55:17.994+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.RequestThrottler    : Shutting down
+2026-11-29T16:55:17.994+08:00  INFO 17532 --- [cinema-coordinator] [equestThrottler] o.a.zookeeper.server.RequestThrottler    : Draining request throttler queue
+2026-11-29T16:55:17.994+08:00  INFO 17532 --- [cinema-coordinator] [equestThrottler] o.a.zookeeper.server.RequestThrottler    : RequestThrottler shutdown. Dropped 0 requests
+2026-11-29T16:55:17.994+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.zookeeper.server.SessionTrackerImpl  : Shutting down
+2026-11-29T16:55:17.994+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.PrepRequestProcessor        : Shutting down
+2026-11-29T16:55:17.994+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.SyncRequestProcessor        : Shutting down
+2026-11-29T16:55:17.994+08:00  INFO 17532 --- [cinema-coordinator] [0 cport:60487):] o.a.z.server.PrepRequestProcessor        : PrepRequestProcessor exited loop!
+2026-11-29T16:55:17.994+08:00  INFO 17532 --- [cinema-coordinator] [   SyncThread:0] o.a.z.server.SyncRequestProcessor        : SyncRequestProcessor exited!
+2026-11-29T16:55:17.994+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.server.FinalRequestProcessor       : shutdown of request processor complete
+2026-11-29T16:55:18.001+08:00  INFO 17532 --- [cinema-coordinator] [ervermainrunner] o.a.z.s.e.ZooKeeperServerEmbeddedImpl    : ZK server died. Requesting stop on JVM
+2026-11-29T16:55:18.006+08:00 ERROR 17532 --- [cinema-coordinator] [           main] c.j.c.c.ReconciliationScheduler          : instance=test requestId=reconcile-1795942518 attempt=1 failed
+
+java.lang.IllegalStateException: in flight failed
+	at cn.jjq.cinema.coordinator.Round2CoordinatorTest.lambda$lostLeadershipStopsRetryAfterInFlightFailure$2(Round2CoordinatorTest.java:39) ~[test-classes/:na]
+	at cn.jjq.cinema.coordinator.ReconciliationScheduler.scan(ReconciliationScheduler.java:48) ~[classes/:na]
+	at cn.jjq.cinema.coordinator.Round2CoordinatorTest.lostLeadershipStopsRetryAfterInFlightFailure(Round2CoordinatorTest.java:41) ~[test-classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569) ~[na:na]
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728) ~[junit-platform-commons-1.10.3.jar:1.10.3]
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60) ~[junit-jupiter-engine-5.10.3.jar:5.10.3]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131) ~[junit-jupiter-engine-5.10.3.jar:5.10.3]
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156) ~[junit-jupiter-engine-5.10.3.jar:5.10.3]
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147) ~[junit-jupiter-engine-5.10.3.jar:5.10.3]
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86) ~[junit-jupiter-engine-5.10.3.jar:5.10.3]
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103) ~[junit-jupiter-engine-5.10.3.jar:5.10.3]
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93) ~[junit-jupiter-engine-5.10.3.jar:5.10.3]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106) ~[junit-jupiter-engine-5.10.3.jar:5.10.3]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64) ~[junit-jupiter-engine-5.10.3.jar:5.10.3]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45) ~[junit-jupiter-engine-5.10.3.jar:5.10.3]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37) ~[junit-jupiter-engine-5.10.3.jar:5.10.3]
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92) ~[junit-jupiter-engine-5.10.3.jar:5.10.3]
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86) ~[junit-jupiter-engine-5.10.3.jar:5.10.3]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218) ~[junit-jupiter-engine-5.10.3.jar:5.10.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.10.3.jar:1.10.3]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214) ~[junit-jupiter-engine-5.10.3.jar:5.10.3]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139) ~[junit-jupiter-engine-5.10.3.jar:5.10.3]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69) ~[junit-jupiter-engine-5.10.3.jar:5.10.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151) ~[junit-platform-engine-1.10.3.jar:1.10.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.10.3.jar:1.10.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141) ~[junit-platform-engine-1.10.3.jar:1.10.3]
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137) ~[junit-platform-engine-1.10.3.jar:1.10.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139) ~[junit-platform-engine-1.10.3.jar:1.10.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.10.3.jar:1.10.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138) ~[junit-platform-engine-1.10.3.jar:1.10.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95) ~[junit-platform-engine-1.10.3.jar:1.10.3]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511) ~[na:na]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41) ~[junit-platform-engine-1.10.3.jar:1.10.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155) ~[junit-platform-engine-1.10.3.jar:1.10.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.10.3.jar:1.10.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141) ~[junit-platform-engine-1.10.3.jar:1.10.3]
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137) ~[junit-platform-engine-1.10.3.jar:1.10.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139) ~[junit-platform-engine-1.10.3.jar:1.10.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.10.3.jar:1.10.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138) ~[junit-platform-engine-1.10.3.jar:1.10.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95) ~[junit-platform-engine-1.10.3.jar:1.10.3]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511) ~[na:na]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41) ~[junit-platform-engine-1.10.3.jar:1.10.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155) ~[junit-platform-engine-1.10.3.jar:1.10.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.10.3.jar:1.10.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141) ~[junit-platform-engine-1.10.3.jar:1.10.3]
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137) ~[junit-platform-engine-1.10.3.jar:1.10.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139) ~[junit-platform-engine-1.10.3.jar:1.10.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.10.3.jar:1.10.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138) ~[junit-platform-engine-1.10.3.jar:1.10.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95) ~[junit-platform-engine-1.10.3.jar:1.10.3]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35) ~[junit-platform-engine-1.10.3.jar:1.10.3]
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57) ~[junit-platform-engine-1.10.3.jar:1.10.3]
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54) ~[junit-platform-engine-1.10.3.jar:1.10.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198) ~[junit-platform-launcher-1.10.3.jar:1.10.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169) ~[junit-platform-launcher-1.10.3.jar:1.10.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93) ~[junit-platform-launcher-1.10.3.jar:1.10.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58) ~[junit-platform-launcher-1.10.3.jar:1.10.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141) ~[junit-platform-launcher-1.10.3.jar:1.10.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57) ~[junit-platform-launcher-1.10.3.jar:1.10.3]
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103) ~[junit-platform-launcher-1.10.3.jar:1.10.3]
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85) ~[junit-platform-launcher-1.10.3.jar:1.10.3]
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47) ~[junit-platform-launcher-1.10.3.jar:1.10.3]
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56) ~[surefire-junit-platform-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184) ~[surefire-junit-platform-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148) ~[surefire-junit-platform-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122) ~[surefire-junit-platform-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385) ~[surefire-booter-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162) ~[surefire-booter-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507) ~[surefire-booter-3.2.5.jar:3.2.5]
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495) ~[surefire-booter-3.2.5.jar:3.2.5]
+
+2026-11-29T16:55:18.509+08:00  WARN 17532 --- [cinema-coordinator] [           main] c.j.c.c.ReconciliationScheduler          : instance=test leadership lost; requestId=reconcile-1795942518 retry stopped
+2026-11-29T16:55:18.509+08:00  INFO 17532 --- [cinema-coordinator] [           main] c.j.c.c.ReconciliationScheduler          : instance=test role=FOLLOWER scan=skipped
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.483 s -- in cn.jjq.cinema.coordinator.Round2CoordinatorTest
+[INFO] Running cn.jjq.cinema.coordinator.Round3MockTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 s -- in cn.jjq.cinema.coordinator.Round3MockTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ cinema-coordinator ---
+[INFO] Building jar: <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] --- spring-boot:3.2.9:repackage (default) @ cinema-coordinator ---
+[INFO] Replacing main artifact <REDACTED_LOCAL_PATH> with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] ---------------------< edu.cinema:member2-parent >----------------------
+[INFO] Building member2-parent 1.0.0                                     [5/10]
+[INFO]   from member2\pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ member2-parent ---
+[INFO] 
+[INFO] ------------------< edu.cinema:cinema-observability >-------------------
+[INFO] Building cinema-observability 1.0.0                               [6/10]
+[INFO]   from member2\cinema-observability\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ cinema-observability ---
+[INFO] Deleting <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ cinema-observability ---
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] Copying 2 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ cinema-observability ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 2 source files with javac [debug parameters release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ cinema-observability ---
+[INFO] skip non existing resourceDirectory <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ cinema-observability ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ cinema-observability ---
+[INFO] No tests to run.
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ cinema-observability ---
+[INFO] Building jar: <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] ---------------------< edu.cinema:cinema-security >---------------------
+[INFO] Building cinema-security 1.0.0                                    [7/10]
+[INFO]   from member2\cinema-security\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ cinema-security ---
+[INFO] Deleting <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ cinema-security ---
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ cinema-security ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 4 source files with javac [debug parameters release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ cinema-security ---
+[INFO] skip non existing resourceDirectory <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ cinema-security ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ cinema-security ---
+[INFO] No tests to run.
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ cinema-security ---
+[INFO] Building jar: <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] ----------------------< edu.cinema:auth-service >-----------------------
+[INFO] Building auth-service 1.0.0                                       [8/10]
+[INFO]   from member2\auth-service\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ auth-service ---
+[INFO] Deleting <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ auth-service ---
+[INFO] Copying 2 resources from src\main\resources to target\classes
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ auth-service ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 7 source files with javac [debug parameters release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ auth-service ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ auth-service ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 3 source files with javac [debug parameters release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ auth-service ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running edu.cinema.auth.ExternalBusinessTest
+[WARNING] Tests run: 3, Failures: 0, Errors: 0, Skipped: 3, Time elapsed: 0.002 s -- in edu.cinema.auth.ExternalBusinessTest
+[INFO] Running edu.cinema.auth.LoggingTest
+16:55:26.456 [main] INFO edu.cinema.observability.TraceFilter -- http_request method=POST status=200 durationMs=0
+16:55:26.563 [main] INFO edu.cinema.observability.TraceFilter -- http_request method=GET status=200 durationMs=0
+16:55:26.674 [main] INFO edu.cinema.observability.TraceFilter -- http_request method=GET status=200 durationMs=0
+16:55:26.678 [main] ERROR edu.cinema.observability.TraceFilter -- request_failed method=GET exceptionType=java.lang.IllegalStateException
+16:55:26.678 [main] INFO edu.cinema.observability.TraceFilter -- http_request method=GET status=200 durationMs=0
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.391 s -- in edu.cinema.auth.LoggingTest
+[INFO] Running edu.cinema.auth.SecurityIntegrationTest
+16:55:26.822 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [edu.cinema.auth.SecurityIntegrationTest]: SecurityIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+16:55:26.997 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration edu.cinema.auth.AuthApplication for test class edu.cinema.auth.SecurityIntegrationTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.5)
+
+2026-11-29T16:55:27.617+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=o.h.validator.internal.util.Version HV000001: Hibernate Validator 8.0.1.Final
+2026-11-29T16:55:27.687+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=e.c.auth.SecurityIntegrationTest Starting SecurityIntegrationTest using Java 17.0.20.1 with PID 18488 (started by DEV_USER in <REDACTED_LOCAL_PATH>)
+2026-11-29T16:55:27.688+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=e.c.auth.SecurityIntegrationTest The following 1 profile is active: "test"
+2026-11-29T16:55:29.424+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=com.zaxxer.hikari.HikariDataSource HikariPool-1 - Starting...
+2026-11-29T16:55:29.650+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=com.zaxxer.hikari.pool.HikariPool HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:cinema_test user=SA
+2026-11-29T16:55:29.652+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=com.zaxxer.hikari.HikariDataSource HikariPool-1 - Start completed.
+2026-11-29T16:55:31.133+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=o.s.b.a.e.web.EndpointLinksResolver Exposing 1 endpoint beneath base path '/actuator'
+2026-11-29T16:55:31.408+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=o.s.b.t.m.w.SpringBootMockServletContext Initializing Spring TestDispatcherServlet ''
+2026-11-29T16:55:31.408+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=o.s.t.w.s.TestDispatcherServlet Initializing Servlet ''
+2026-11-29T16:55:31.409+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=o.s.t.w.s.TestDispatcherServlet Completed initialization in 1 ms
+2026-11-29T16:55:31.480+08:00 level=INFO service=cinema-auth-service traceId=none orderId=none logger=e.c.auth.SecurityIntegrationTest Started SecurityIntegrationTest in 4.289 seconds (process running for 5.804)
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+2026-11-29T16:55:33.564+08:00 level=INFO service=cinema-auth-service traceId=e67768c9-5c52-4ef3-8ddb-629b2dabfcc7 orderId=none logger=edu.cinema.auth.AuthController login_success userId=1 role=USER
+2026-11-29T16:55:33.582+08:00 level=INFO service=cinema-auth-service traceId=e67768c9-5c52-4ef3-8ddb-629b2dabfcc7 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=784
+2026-11-29T16:55:33.850+08:00 level=INFO service=cinema-auth-service traceId=1c17f0d4-b6cc-4bc1-bfd5-5593edce2aff orderId=none logger=edu.cinema.auth.AuthController login_success userId=2 role=USER
+2026-11-29T16:55:33.852+08:00 level=INFO service=cinema-auth-service traceId=1c17f0d4-b6cc-4bc1-bfd5-5593edce2aff orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=251
+2026-11-29T16:55:34.099+08:00 level=INFO service=cinema-auth-service traceId=032fbe41-49c8-48a8-b8fb-a0fec1867ad8 orderId=none logger=edu.cinema.auth.AuthController login_success userId=3 role=ADMIN
+2026-11-29T16:55:34.101+08:00 level=INFO service=cinema-auth-service traceId=032fbe41-49c8-48a8-b8fb-a0fec1867ad8 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=247
+2026-11-29T16:55:34.345+08:00 level=INFO service=cinema-auth-service traceId=8cd05b1a-a4ae-4734-98c8-5ce3dd01428b orderId=none logger=edu.cinema.auth.AuthController login_success userId=4 role=CHECKER
+2026-11-29T16:55:34.346+08:00 level=INFO service=cinema-auth-service traceId=8cd05b1a-a4ae-4734-98c8-5ce3dd01428b orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=245
+2026-11-29T16:55:34.360+08:00 level=INFO service=cinema-auth-service traceId=5183b9c3-b7be-4946-8504-6fb86bc4f5e8 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=400 durationMs=11
+2026-11-29T16:55:34.364+08:00 level=INFO service=cinema-auth-service traceId=e0f85529-e31a-4897-bda9-5745f0486d71 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=4
+2026-11-29T16:55:34.881+08:00 level=INFO service=cinema-auth-service traceId=d4b31b03-7a7d-4c46-b69f-80b9260e631f orderId=none logger=edu.cinema.auth.AuthController login_success userId=5 role=USER
+2026-11-29T16:55:34.881+08:00 level=INFO service=cinema-auth-service traceId=d4b31b03-7a7d-4c46-b69f-80b9260e631f orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=239
+2026-11-29T16:55:35.128+08:00 level=INFO service=cinema-auth-service traceId=0cfb95cc-18eb-4cf7-8cef-2b6be90e506b orderId=none logger=edu.cinema.auth.AuthController login_success userId=6 role=USER
+2026-11-29T16:55:35.130+08:00 level=INFO service=cinema-auth-service traceId=0cfb95cc-18eb-4cf7-8cef-2b6be90e506b orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=248
+2026-11-29T16:55:35.373+08:00 level=INFO service=cinema-auth-service traceId=88e32b86-da22-4262-abc6-978971d82e26 orderId=none logger=edu.cinema.auth.AuthController login_success userId=7 role=ADMIN
+2026-11-29T16:55:35.374+08:00 level=INFO service=cinema-auth-service traceId=88e32b86-da22-4262-abc6-978971d82e26 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=242
+2026-11-29T16:55:35.614+08:00 level=INFO service=cinema-auth-service traceId=50805810-4b17-47f8-9da3-8af47ad39808 orderId=none logger=edu.cinema.auth.AuthController login_success userId=8 role=CHECKER
+2026-11-29T16:55:35.615+08:00 level=INFO service=cinema-auth-service traceId=50805810-4b17-47f8-9da3-8af47ad39808 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=240
+2026-11-29T16:55:35.620+08:00 level=INFO service=cinema-auth-service traceId=43d0abd7-4193-48a5-a277-076657bf5e5b orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=401 durationMs=4
+2026-11-29T16:55:36.128+08:00 level=INFO service=cinema-auth-service traceId=47c7cd29-ac2d-4311-8b4b-bfe4e62abf83 orderId=none logger=edu.cinema.auth.AuthController login_success userId=9 role=USER
+2026-11-29T16:55:36.129+08:00 level=INFO service=cinema-auth-service traceId=47c7cd29-ac2d-4311-8b4b-bfe4e62abf83 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=253
+2026-11-29T16:55:36.377+08:00 level=INFO service=cinema-auth-service traceId=0ddeeeac-a437-483c-a305-4eb7ec7b0621 orderId=none logger=edu.cinema.auth.AuthController login_success userId=10 role=USER
+2026-11-29T16:55:36.378+08:00 level=INFO service=cinema-auth-service traceId=0ddeeeac-a437-483c-a305-4eb7ec7b0621 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=248
+2026-11-29T16:55:36.657+08:00 level=INFO service=cinema-auth-service traceId=d32b8c36-6cf8-4cd9-9630-4fcccbd14da5 orderId=none logger=edu.cinema.auth.AuthController login_success userId=11 role=ADMIN
+2026-11-29T16:55:36.660+08:00 level=INFO service=cinema-auth-service traceId=d32b8c36-6cf8-4cd9-9630-4fcccbd14da5 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=279
+2026-11-29T16:55:36.931+08:00 level=INFO service=cinema-auth-service traceId=17b75cf0-1b79-4cb2-b06b-fd654427b42d orderId=none logger=edu.cinema.auth.AuthController login_success userId=12 role=CHECKER
+2026-11-29T16:55:36.931+08:00 level=INFO service=cinema-auth-service traceId=17b75cf0-1b79-4cb2-b06b-fd654427b42d orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=270
+2026-11-29T16:55:36.935+08:00 level=INFO service=cinema-auth-service traceId=059d3bf5-eec7-4c95-8bc6-81f09b821db2 orderId=none logger=e.cinema.observability.TraceFilter http_request method=GET status=200 durationMs=3
+2026-11-29T16:55:36.940+08:00 level=INFO service=cinema-auth-service traceId=17adf00c-e2ca-49fc-a539-ae688b6e1ee4 orderId=none logger=e.cinema.observability.TraceFilter http_request method=GET status=200 durationMs=2
+2026-11-29T16:55:36.946+08:00 level=INFO service=cinema-auth-service traceId=e1b9a0f3-1f91-4b7b-820f-cf4384354e95 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=403 durationMs=5
+2026-11-29T16:55:37.471+08:00 level=INFO service=cinema-auth-service traceId=6cd9d3a3-50b1-4623-b1c2-0a9ac00e9cff orderId=none logger=edu.cinema.auth.AuthController login_success userId=13 role=USER
+2026-11-29T16:55:37.471+08:00 level=INFO service=cinema-auth-service traceId=6cd9d3a3-50b1-4623-b1c2-0a9ac00e9cff orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=263
+2026-11-29T16:55:37.712+08:00 level=INFO service=cinema-auth-service traceId=658a1e34-a7d0-465c-8198-06a02be560e4 orderId=none logger=edu.cinema.auth.AuthController login_success userId=14 role=USER
+2026-11-29T16:55:37.713+08:00 level=INFO service=cinema-auth-service traceId=658a1e34-a7d0-465c-8198-06a02be560e4 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=240
+2026-11-29T16:55:37.954+08:00 level=INFO service=cinema-auth-service traceId=8400489d-f418-478a-8d3d-1aec667fa1fa orderId=none logger=edu.cinema.auth.AuthController login_success userId=15 role=ADMIN
+2026-11-29T16:55:37.955+08:00 level=INFO service=cinema-auth-service traceId=8400489d-f418-478a-8d3d-1aec667fa1fa orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=240
+2026-11-29T16:55:38.197+08:00 level=INFO service=cinema-auth-service traceId=b8060ee7-fc10-49a4-a939-73907d6fb3d4 orderId=none logger=edu.cinema.auth.AuthController login_success userId=16 role=CHECKER
+2026-11-29T16:55:38.199+08:00 level=INFO service=cinema-auth-service traceId=b8060ee7-fc10-49a4-a939-73907d6fb3d4 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=243
+2026-11-29T16:55:38.236+08:00 level=INFO service=cinema-auth-service traceId=502cb086-0d96-4e92-af27-eee21269b7b3 orderId=none logger=e.cinema.observability.TraceFilter http_request method=GET status=200 durationMs=35
+2026-11-29T16:55:38.239+08:00 level=INFO service=cinema-auth-service traceId=a52346be-bad0-4dfd-ba38-e434f36170f7 orderId=none logger=e.cinema.observability.TraceFilter http_request method=GET status=403 durationMs=2
+2026-11-29T16:55:38.242+08:00 level=INFO service=cinema-auth-service traceId=6baf3890-5e23-4ffd-81f8-3a2fe97f5900 orderId=none logger=e.cinema.observability.TraceFilter http_request method=GET status=403 durationMs=2
+2026-11-29T16:55:38.740+08:00 level=INFO service=cinema-auth-service traceId=73d10d5b-7a97-4f5e-9818-21336e541956 orderId=none logger=edu.cinema.auth.AuthController login_success userId=17 role=USER
+2026-11-29T16:55:38.742+08:00 level=INFO service=cinema-auth-service traceId=73d10d5b-7a97-4f5e-9818-21336e541956 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=245
+2026-11-29T16:55:38.988+08:00 level=INFO service=cinema-auth-service traceId=c6f57a1c-7a9a-439c-8db4-bd0aa9031f20 orderId=none logger=edu.cinema.auth.AuthController login_success userId=18 role=USER
+2026-11-29T16:55:38.990+08:00 level=INFO service=cinema-auth-service traceId=c6f57a1c-7a9a-439c-8db4-bd0aa9031f20 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=247
+2026-11-29T16:55:39.234+08:00 level=INFO service=cinema-auth-service traceId=ae3550c9-6d6f-4400-955a-46add1f1868d orderId=none logger=edu.cinema.auth.AuthController login_success userId=19 role=ADMIN
+2026-11-29T16:55:39.235+08:00 level=INFO service=cinema-auth-service traceId=ae3550c9-6d6f-4400-955a-46add1f1868d orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=243
+2026-11-29T16:55:39.487+08:00 level=INFO service=cinema-auth-service traceId=2bd41520-c5ef-4207-850e-4e3a6b017afe orderId=none logger=edu.cinema.auth.AuthController login_success userId=20 role=CHECKER
+2026-11-29T16:55:39.487+08:00 level=INFO service=cinema-auth-service traceId=2bd41520-c5ef-4207-850e-4e3a6b017afe orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=252
+2026-11-29T16:55:39.490+08:00 level=INFO service=cinema-auth-service traceId=4405c1d2-c099-4d3a-afdd-5979fcc844df orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=2
+2026-11-29T16:55:39.494+08:00 level=INFO service=cinema-auth-service traceId=4002f48f-c5ea-449d-beee-af2d786b73e4 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=409 durationMs=1
+2026-11-29T16:55:39.497+08:00 level=INFO service=cinema-auth-service traceId=4e1f22fa-0835-437a-a7d1-436e3dc25839 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=409 durationMs=2
+2026-11-29T16:55:39.499+08:00 level=INFO service=cinema-auth-service traceId=912bf2b0-ed27-4d63-bbcd-b3f578e2f598 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=1
+2026-11-29T16:55:39.502+08:00 level=INFO service=cinema-auth-service traceId=b1bc27db-51c6-4967-bd90-1510d2239104 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=409 durationMs=2
+2026-11-29T16:55:40.005+08:00 level=INFO service=cinema-auth-service traceId=1115bb39-5fe1-4299-bd38-f1571230a700 orderId=none logger=edu.cinema.auth.AuthController login_success userId=21 role=USER
+2026-11-29T16:55:40.006+08:00 level=INFO service=cinema-auth-service traceId=1115bb39-5fe1-4299-bd38-f1571230a700 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=261
+2026-11-29T16:55:40.267+08:00 level=INFO service=cinema-auth-service traceId=b7dafb4e-b405-4e0a-b109-4d4cb3e90b06 orderId=none logger=edu.cinema.auth.AuthController login_success userId=22 role=USER
+2026-11-29T16:55:40.268+08:00 level=INFO service=cinema-auth-service traceId=b7dafb4e-b405-4e0a-b109-4d4cb3e90b06 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=262
+2026-11-29T16:55:40.534+08:00 level=INFO service=cinema-auth-service traceId=6388b790-5ab5-41b3-81d8-8e42464da947 orderId=none logger=edu.cinema.auth.AuthController login_success userId=23 role=ADMIN
+2026-11-29T16:55:40.535+08:00 level=INFO service=cinema-auth-service traceId=6388b790-5ab5-41b3-81d8-8e42464da947 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=266
+2026-11-29T16:55:40.823+08:00 level=INFO service=cinema-auth-service traceId=afbdb78b-af6e-46f4-874f-e44952102243 orderId=none logger=edu.cinema.auth.AuthController login_success userId=24 role=CHECKER
+2026-11-29T16:55:40.824+08:00 level=INFO service=cinema-auth-service traceId=afbdb78b-af6e-46f4-874f-e44952102243 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=286
+2026-11-29T16:55:40.835+08:00 level=INFO service=cinema-auth-service traceId=42926967-62d2-4731-b04b-509cccef8f99 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=7
+2026-11-29T16:55:40.837+08:00 level=INFO service=cinema-auth-service traceId=90af8143-605f-4edc-874b-9f6e7ba679c8 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=409 durationMs=9
+2026-11-29T16:55:41.381+08:00 level=INFO service=cinema-auth-service traceId=900f8d04-f7da-4523-a86c-32fceffc2f1a orderId=none logger=edu.cinema.auth.AuthController login_success userId=25 role=USER
+2026-11-29T16:55:41.383+08:00 level=INFO service=cinema-auth-service traceId=900f8d04-f7da-4523-a86c-32fceffc2f1a orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=259
+2026-11-29T16:55:41.660+08:00 level=INFO service=cinema-auth-service traceId=ec6aed25-24f4-44f2-997a-7a13c8a4f626 orderId=none logger=edu.cinema.auth.AuthController login_success userId=26 role=USER
+2026-11-29T16:55:41.662+08:00 level=INFO service=cinema-auth-service traceId=ec6aed25-24f4-44f2-997a-7a13c8a4f626 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=276
+2026-11-29T16:55:41.911+08:00 level=INFO service=cinema-auth-service traceId=45634e9c-07ff-4b91-ae98-119d490ac10c orderId=none logger=edu.cinema.auth.AuthController login_success userId=27 role=ADMIN
+2026-11-29T16:55:41.912+08:00 level=INFO service=cinema-auth-service traceId=45634e9c-07ff-4b91-ae98-119d490ac10c orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=250
+2026-11-29T16:55:42.174+08:00 level=INFO service=cinema-auth-service traceId=93504153-b562-4f10-8c5e-005df6dbb30c orderId=none logger=edu.cinema.auth.AuthController login_success userId=28 role=CHECKER
+2026-11-29T16:55:42.174+08:00 level=INFO service=cinema-auth-service traceId=93504153-b562-4f10-8c5e-005df6dbb30c orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=261
+2026-11-29T16:55:42.180+08:00 level=INFO service=cinema-auth-service traceId=a17203f2-38a1-437d-974c-7c6176c0265e orderId=none logger=e.cinema.observability.TraceFilter http_request method=GET status=200 durationMs=4
+2026-11-29T16:55:42.685+08:00 level=INFO service=cinema-auth-service traceId=123fae59-b284-45de-9b1d-cac3078982ce orderId=none logger=edu.cinema.auth.AuthController login_success userId=29 role=USER
+2026-11-29T16:55:42.687+08:00 level=INFO service=cinema-auth-service traceId=123fae59-b284-45de-9b1d-cac3078982ce orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=240
+2026-11-29T16:55:42.930+08:00 level=INFO service=cinema-auth-service traceId=030f5f43-8f01-467e-a387-7f7173ad313d orderId=none logger=edu.cinema.auth.AuthController login_success userId=30 role=USER
+2026-11-29T16:55:42.931+08:00 level=INFO service=cinema-auth-service traceId=030f5f43-8f01-467e-a387-7f7173ad313d orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=242
+2026-11-29T16:55:43.172+08:00 level=INFO service=cinema-auth-service traceId=5372b0ca-812b-4bd3-b98a-7583c7cd90a3 orderId=none logger=edu.cinema.auth.AuthController login_success userId=31 role=ADMIN
+2026-11-29T16:55:43.174+08:00 level=INFO service=cinema-auth-service traceId=5372b0ca-812b-4bd3-b98a-7583c7cd90a3 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=242
+2026-11-29T16:55:43.418+08:00 level=INFO service=cinema-auth-service traceId=ce4e7506-5d2d-478a-9516-75b6e6e509e8 orderId=none logger=edu.cinema.auth.AuthController login_success userId=32 role=CHECKER
+2026-11-29T16:55:43.418+08:00 level=INFO service=cinema-auth-service traceId=ce4e7506-5d2d-478a-9516-75b6e6e509e8 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=243
+2026-11-29T16:55:43.431+08:00 level=INFO service=cinema-auth-service traceId=6bd88d5e-4395-420a-b271-cce0d8e83ed8 orderId=none logger=e.cinema.observability.TraceFilter http_request method=GET status=401 durationMs=3
+2026-11-29T16:55:43.938+08:00 level=INFO service=cinema-auth-service traceId=bab690cd-7a31-40d0-91ae-7144d1057280 orderId=none logger=edu.cinema.auth.AuthController login_success userId=33 role=USER
+2026-11-29T16:55:43.938+08:00 level=INFO service=cinema-auth-service traceId=bab690cd-7a31-40d0-91ae-7144d1057280 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=254
+2026-11-29T16:55:44.198+08:00 level=INFO service=cinema-auth-service traceId=7734621a-f9a6-4976-b804-075178218dea orderId=none logger=edu.cinema.auth.AuthController login_success userId=34 role=USER
+2026-11-29T16:55:44.198+08:00 level=INFO service=cinema-auth-service traceId=7734621a-f9a6-4976-b804-075178218dea orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=259
+2026-11-29T16:55:44.443+08:00 level=INFO service=cinema-auth-service traceId=518ae895-a7a2-4b39-8525-76dd5d008100 orderId=none logger=edu.cinema.auth.AuthController login_success userId=35 role=ADMIN
+2026-11-29T16:55:44.444+08:00 level=INFO service=cinema-auth-service traceId=518ae895-a7a2-4b39-8525-76dd5d008100 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=245
+2026-11-29T16:55:44.686+08:00 level=INFO service=cinema-auth-service traceId=0b65d0dc-18a5-4384-ab6b-721f9b5202e0 orderId=none logger=edu.cinema.auth.AuthController login_success userId=36 role=CHECKER
+2026-11-29T16:55:44.688+08:00 level=INFO service=cinema-auth-service traceId=0b65d0dc-18a5-4384-ab6b-721f9b5202e0 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=242
+2026-11-29T16:55:44.691+08:00 level=INFO service=cinema-auth-service traceId=276ced4c-e8f0-424d-a9ed-3692d18583ad orderId=none logger=e.cinema.observability.TraceFilter http_request method=GET status=401 durationMs=1
+2026-11-29T16:55:45.204+08:00 level=INFO service=cinema-auth-service traceId=ed6955c0-a685-4d50-ac06-aedf1a166068 orderId=none logger=edu.cinema.auth.AuthController login_success userId=37 role=USER
+2026-11-29T16:55:45.204+08:00 level=INFO service=cinema-auth-service traceId=ed6955c0-a685-4d50-ac06-aedf1a166068 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=241
+2026-11-29T16:55:45.441+08:00 level=INFO service=cinema-auth-service traceId=55d4cd2f-7fec-451f-9c34-c2990c76ddb6 orderId=none logger=edu.cinema.auth.AuthController login_success userId=38 role=USER
+2026-11-29T16:55:45.444+08:00 level=INFO service=cinema-auth-service traceId=55d4cd2f-7fec-451f-9c34-c2990c76ddb6 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=239
+2026-11-29T16:55:45.692+08:00 level=INFO service=cinema-auth-service traceId=c5c92bac-cf2d-4a36-9f64-eb69694c2215 orderId=none logger=edu.cinema.auth.AuthController login_success userId=39 role=ADMIN
+2026-11-29T16:55:45.694+08:00 level=INFO service=cinema-auth-service traceId=c5c92bac-cf2d-4a36-9f64-eb69694c2215 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=249
+2026-11-29T16:55:45.943+08:00 level=INFO service=cinema-auth-service traceId=405a3851-0b4f-4a9e-b1e6-cc3b105aa181 orderId=none logger=edu.cinema.auth.AuthController login_success userId=40 role=CHECKER
+2026-11-29T16:55:45.944+08:00 level=INFO service=cinema-auth-service traceId=405a3851-0b4f-4a9e-b1e6-cc3b105aa181 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=248
+2026-11-29T16:55:45.948+08:00 level=INFO service=cinema-auth-service traceId=2bd88bd7-7157-4809-8c42-ad19e7861b91 orderId=none logger=e.cinema.observability.TraceFilter http_request method=GET status=401 durationMs=1
+2026-11-29T16:55:46.421+08:00 level=INFO service=cinema-auth-service traceId=cca91877-cc1f-4ade-bb5c-c1c0a4b74d4b orderId=none logger=edu.cinema.auth.AuthController login_success userId=41 role=USER
+2026-11-29T16:55:46.423+08:00 level=INFO service=cinema-auth-service traceId=cca91877-cc1f-4ade-bb5c-c1c0a4b74d4b orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=232
+2026-11-29T16:55:46.656+08:00 level=INFO service=cinema-auth-service traceId=8f015051-7afc-4f49-949c-22a13d7285fb orderId=none logger=edu.cinema.auth.AuthController login_success userId=42 role=USER
+2026-11-29T16:55:46.658+08:00 level=INFO service=cinema-auth-service traceId=8f015051-7afc-4f49-949c-22a13d7285fb orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=234
+2026-11-29T16:55:46.913+08:00 level=INFO service=cinema-auth-service traceId=e1dfab67-12f6-433e-9a21-27df5fa86d0f orderId=none logger=edu.cinema.auth.AuthController login_success userId=43 role=ADMIN
+2026-11-29T16:55:46.914+08:00 level=INFO service=cinema-auth-service traceId=e1dfab67-12f6-433e-9a21-27df5fa86d0f orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=255
+2026-11-29T16:55:47.156+08:00 level=INFO service=cinema-auth-service traceId=2498a5d3-a705-4e77-b506-1bbc3cffeae8 orderId=none logger=edu.cinema.auth.AuthController login_success userId=44 role=CHECKER
+2026-11-29T16:55:47.157+08:00 level=INFO service=cinema-auth-service traceId=2498a5d3-a705-4e77-b506-1bbc3cffeae8 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=242
+2026-11-29T16:55:47.159+08:00 level=INFO service=cinema-auth-service traceId=84807516-8c43-4b08-b2b8-8cc2b9d2858b orderId=none logger=e.cinema.observability.TraceFilter http_request method=GET status=401 durationMs=1
+2026-11-29T16:55:47.643+08:00 level=INFO service=cinema-auth-service traceId=7ee61fe6-dd2e-4ada-b938-2ad4a8ddfb6c orderId=none logger=edu.cinema.auth.AuthController login_success userId=45 role=USER
+2026-11-29T16:55:47.645+08:00 level=INFO service=cinema-auth-service traceId=7ee61fe6-dd2e-4ada-b938-2ad4a8ddfb6c orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=240
+2026-11-29T16:55:47.893+08:00 level=INFO service=cinema-auth-service traceId=c72856bc-711c-4167-a6d2-3396bfcd89f0 orderId=none logger=edu.cinema.auth.AuthController login_success userId=46 role=USER
+2026-11-29T16:55:47.894+08:00 level=INFO service=cinema-auth-service traceId=c72856bc-711c-4167-a6d2-3396bfcd89f0 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=249
+2026-11-29T16:55:48.136+08:00 level=INFO service=cinema-auth-service traceId=eb660dab-46e9-4183-a25f-49c038d343c8 orderId=none logger=edu.cinema.auth.AuthController login_success userId=47 role=ADMIN
+2026-11-29T16:55:48.137+08:00 level=INFO service=cinema-auth-service traceId=eb660dab-46e9-4183-a25f-49c038d343c8 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=242
+2026-11-29T16:55:48.375+08:00 level=INFO service=cinema-auth-service traceId=26bf6a79-8bdc-4c7c-871a-1119977a18c2 orderId=none logger=edu.cinema.auth.AuthController login_success userId=48 role=CHECKER
+2026-11-29T16:55:48.375+08:00 level=INFO service=cinema-auth-service traceId=26bf6a79-8bdc-4c7c-871a-1119977a18c2 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=238
+2026-11-29T16:55:48.378+08:00 level=INFO service=cinema-auth-service traceId=56380c6f-0854-4b90-8592-ef55f310232e orderId=none logger=e.cinema.observability.TraceFilter http_request method=GET status=401 durationMs=1
+2026-11-29T16:55:48.864+08:00 level=INFO service=cinema-auth-service traceId=aa8a6865-f92d-42af-b558-b6aba9619f52 orderId=none logger=edu.cinema.auth.AuthController login_success userId=49 role=USER
+2026-11-29T16:55:48.864+08:00 level=INFO service=cinema-auth-service traceId=aa8a6865-f92d-42af-b558-b6aba9619f52 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=243
+2026-11-29T16:55:49.108+08:00 level=INFO service=cinema-auth-service traceId=beee4512-92ee-49b0-98db-3a264c1aecf8 orderId=none logger=edu.cinema.auth.AuthController login_success userId=50 role=USER
+2026-11-29T16:55:49.109+08:00 level=INFO service=cinema-auth-service traceId=beee4512-92ee-49b0-98db-3a264c1aecf8 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=243
+2026-11-29T16:55:49.344+08:00 level=INFO service=cinema-auth-service traceId=856134ba-e4ec-48d9-bbbb-671eabc70327 orderId=none logger=edu.cinema.auth.AuthController login_success userId=51 role=ADMIN
+2026-11-29T16:55:49.344+08:00 level=INFO service=cinema-auth-service traceId=856134ba-e4ec-48d9-bbbb-671eabc70327 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=236
+2026-11-29T16:55:49.586+08:00 level=INFO service=cinema-auth-service traceId=a22c7702-d9a3-40f5-90a4-e7d854271943 orderId=none logger=edu.cinema.auth.AuthController login_success userId=52 role=CHECKER
+2026-11-29T16:55:49.586+08:00 level=INFO service=cinema-auth-service traceId=a22c7702-d9a3-40f5-90a4-e7d854271943 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=240
+2026-11-29T16:55:49.589+08:00 level=WARN service=cinema-auth-service traceId=c6fff445-6ce7-40db-aec4-52c81d2a9745 orderId=none logger=edu.cinema.auth.AuthController login_failed reason=bad_credentials
+2026-11-29T16:55:49.592+08:00 level=INFO service=cinema-auth-service traceId=c6fff445-6ce7-40db-aec4-52c81d2a9745 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=401 durationMs=3
+2026-11-29T16:55:50.092+08:00 level=INFO service=cinema-auth-service traceId=e7183bfc-1693-4431-8da0-080a9148797f orderId=none logger=edu.cinema.auth.AuthController login_success userId=53 role=USER
+2026-11-29T16:55:50.093+08:00 level=INFO service=cinema-auth-service traceId=e7183bfc-1693-4431-8da0-080a9148797f orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=260
+2026-11-29T16:55:50.334+08:00 level=INFO service=cinema-auth-service traceId=ce973c27-6350-4188-a554-9a74aa4d0e79 orderId=none logger=edu.cinema.auth.AuthController login_success userId=54 role=USER
+2026-11-29T16:55:50.337+08:00 level=INFO service=cinema-auth-service traceId=ce973c27-6350-4188-a554-9a74aa4d0e79 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=242
+2026-11-29T16:55:50.586+08:00 level=INFO service=cinema-auth-service traceId=8e4f423f-b91a-44e5-a17b-37a51e5b4e5d orderId=none logger=edu.cinema.auth.AuthController login_success userId=55 role=ADMIN
+2026-11-29T16:55:50.586+08:00 level=INFO service=cinema-auth-service traceId=8e4f423f-b91a-44e5-a17b-37a51e5b4e5d orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=250
+2026-11-29T16:55:50.819+08:00 level=INFO service=cinema-auth-service traceId=430af8f4-a904-498d-a133-6d74c4b93bcb orderId=none logger=edu.cinema.auth.AuthController login_success userId=56 role=CHECKER
+2026-11-29T16:55:50.820+08:00 level=INFO service=cinema-auth-service traceId=430af8f4-a904-498d-a133-6d74c4b93bcb orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=232
+2026-11-29T16:55:50.822+08:00 level=INFO service=cinema-auth-service traceId=43411a0f-aa7b-4f2f-9716-147c5f0c02d8 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=400 durationMs=1
+2026-11-29T16:55:50.837+08:00 level=INFO service=cinema-auth-service traceId=3f9f6997-6fd4-4baa-b81a-f8422afb00ba orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=400 durationMs=13
+2026-11-29T16:55:50.839+08:00 level=INFO service=cinema-auth-service traceId=ae13bc5f-0d00-4772-8649-0f8724de5aba orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=400 durationMs=1
+2026-11-29T16:55:51.318+08:00 level=INFO service=cinema-auth-service traceId=862c2afd-89a9-4042-b118-f24d730c9acf orderId=none logger=edu.cinema.auth.AuthController login_success userId=57 role=USER
+2026-11-29T16:55:51.319+08:00 level=INFO service=cinema-auth-service traceId=862c2afd-89a9-4042-b118-f24d730c9acf orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=233
+2026-11-29T16:55:51.555+08:00 level=INFO service=cinema-auth-service traceId=8ce52b7d-0f96-4be7-8d3a-bee943e0a82e orderId=none logger=edu.cinema.auth.AuthController login_success userId=58 role=USER
+2026-11-29T16:55:51.556+08:00 level=INFO service=cinema-auth-service traceId=8ce52b7d-0f96-4be7-8d3a-bee943e0a82e orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=236
+2026-11-29T16:55:51.802+08:00 level=INFO service=cinema-auth-service traceId=01de4ef5-48f0-4de2-9cce-079207f4d535 orderId=none logger=edu.cinema.auth.AuthController login_success userId=59 role=ADMIN
+2026-11-29T16:55:51.803+08:00 level=INFO service=cinema-auth-service traceId=01de4ef5-48f0-4de2-9cce-079207f4d535 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=246
+2026-11-29T16:55:52.054+08:00 level=INFO service=cinema-auth-service traceId=318c2c29-8a50-44a0-8b62-44a3c4d64482 orderId=none logger=edu.cinema.auth.AuthController login_success userId=60 role=CHECKER
+2026-11-29T16:55:52.056+08:00 level=INFO service=cinema-auth-service traceId=318c2c29-8a50-44a0-8b62-44a3c4d64482 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=252
+2026-11-29T16:55:52.062+08:00 level=INFO service=cinema-auth-service traceId=4f02fdce-10fc-4f38-bc6c-54b64cbf1c58 orderId=none logger=e.cinema.observability.TraceFilter http_request method=GET status=403 durationMs=2
+2026-11-29T16:55:52.066+08:00 level=INFO service=cinema-auth-service traceId=53448fac-b0ff-4ad0-8ba0-6ca4eb675795 orderId=none logger=e.cinema.observability.TraceFilter http_request method=GET status=200 durationMs=3
+2026-11-29T16:55:52.069+08:00 level=INFO service=cinema-auth-service traceId=0d3b739b-f97b-4cc9-9e1d-2cf1c4dac235 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=403 durationMs=2
+2026-11-29T16:55:52.072+08:00 level=INFO service=cinema-auth-service traceId=daf65f15-41f4-431e-9b5c-e2f463ed777c orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=403 durationMs=2
+2026-11-29T16:55:52.076+08:00 level=INFO service=cinema-auth-service traceId=31bb5393-d0d7-48a3-abda-ce9ac67ed77d orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=403 durationMs=2
+2026-11-29T16:55:52.079+08:00 level=INFO service=cinema-auth-service traceId=d316bf3e-3c30-4f26-a519-0dac376d37c9 orderId=none logger=e.cinema.observability.TraceFilter http_request method=GET status=403 durationMs=2
+2026-11-29T16:55:52.566+08:00 level=INFO service=cinema-auth-service traceId=0a326f53-d4e7-48c8-af71-faa1b4d5785a orderId=none logger=edu.cinema.auth.AuthController login_success userId=61 role=USER
+2026-11-29T16:55:52.567+08:00 level=INFO service=cinema-auth-service traceId=0a326f53-d4e7-48c8-af71-faa1b4d5785a orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=235
+2026-11-29T16:55:52.804+08:00 level=INFO service=cinema-auth-service traceId=bb930927-a183-4ba8-9c29-cc4ccbecd205 orderId=none logger=edu.cinema.auth.AuthController login_success userId=62 role=USER
+2026-11-29T16:55:52.804+08:00 level=INFO service=cinema-auth-service traceId=bb930927-a183-4ba8-9c29-cc4ccbecd205 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=237
+2026-11-29T16:55:53.047+08:00 level=INFO service=cinema-auth-service traceId=b1d4013b-6e80-4885-b75a-62dba375be8b orderId=none logger=edu.cinema.auth.AuthController login_success userId=63 role=ADMIN
+2026-11-29T16:55:53.047+08:00 level=INFO service=cinema-auth-service traceId=b1d4013b-6e80-4885-b75a-62dba375be8b orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=242
+2026-11-29T16:55:53.294+08:00 level=INFO service=cinema-auth-service traceId=966bcd18-74ca-47a1-b67d-8648ad2e6ee3 orderId=none logger=edu.cinema.auth.AuthController login_success userId=64 role=CHECKER
+2026-11-29T16:55:53.294+08:00 level=INFO service=cinema-auth-service traceId=966bcd18-74ca-47a1-b67d-8648ad2e6ee3 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=245
+2026-11-29T16:55:53.530+08:00 level=WARN service=cinema-auth-service traceId=d06c365f-0615-4b23-ac7a-38a0c6432253 orderId=none logger=edu.cinema.auth.AuthController login_failed reason=bad_credentials
+2026-11-29T16:55:53.532+08:00 level=INFO service=cinema-auth-service traceId=d06c365f-0615-4b23-ac7a-38a0c6432253 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=401 durationMs=236
+2026-11-29T16:55:53.772+08:00 level=WARN service=cinema-auth-service traceId=2320a2b0-8c41-476e-8724-62f17bddc529 orderId=none logger=edu.cinema.auth.AuthController login_failed reason=bad_credentials
+2026-11-29T16:55:53.773+08:00 level=INFO service=cinema-auth-service traceId=2320a2b0-8c41-476e-8724-62f17bddc529 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=401 durationMs=241
+2026-11-29T16:55:54.267+08:00 level=INFO service=cinema-auth-service traceId=531a7c74-ff39-4de7-b246-69b145126be1 orderId=none logger=edu.cinema.auth.AuthController login_success userId=65 role=USER
+2026-11-29T16:55:54.267+08:00 level=INFO service=cinema-auth-service traceId=531a7c74-ff39-4de7-b246-69b145126be1 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=249
+2026-11-29T16:55:54.527+08:00 level=INFO service=cinema-auth-service traceId=08a3fcb9-ba2c-419a-8ec9-44e40aa77dde orderId=none logger=edu.cinema.auth.AuthController login_success userId=66 role=USER
+2026-11-29T16:55:54.528+08:00 level=INFO service=cinema-auth-service traceId=08a3fcb9-ba2c-419a-8ec9-44e40aa77dde orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=259
+2026-11-29T16:55:54.766+08:00 level=INFO service=cinema-auth-service traceId=321e507c-6c13-47da-8a5d-ac3357d0bfda orderId=none logger=edu.cinema.auth.AuthController login_success userId=67 role=ADMIN
+2026-11-29T16:55:54.766+08:00 level=INFO service=cinema-auth-service traceId=321e507c-6c13-47da-8a5d-ac3357d0bfda orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=238
+2026-11-29T16:55:55.004+08:00 level=INFO service=cinema-auth-service traceId=2b34747c-9b07-4de6-891e-b82630a9ec20 orderId=none logger=edu.cinema.auth.AuthController login_success userId=68 role=CHECKER
+2026-11-29T16:55:55.006+08:00 level=INFO service=cinema-auth-service traceId=2b34747c-9b07-4de6-891e-b82630a9ec20 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=238
+2026-11-29T16:55:55.007+08:00 level=INFO service=cinema-auth-service traceId=c4fe1cbf-adef-48e0-890b-40140207b683 orderId=none logger=e.cinema.observability.TraceFilter http_request method=OPTIONS status=200 durationMs=1
+2026-11-29T16:55:55.010+08:00 level=INFO service=cinema-auth-service traceId=04c08d79-23ee-45cf-9571-cf9ae9dd1cc5 orderId=none logger=e.cinema.observability.TraceFilter http_request method=OPTIONS status=403 durationMs=0
+2026-11-29T16:55:55.487+08:00 level=INFO service=cinema-auth-service traceId=08e23d4b-54c5-4ea3-89a6-fb2f4a97a817 orderId=none logger=edu.cinema.auth.AuthController login_success userId=69 role=USER
+2026-11-29T16:55:55.489+08:00 level=INFO service=cinema-auth-service traceId=08e23d4b-54c5-4ea3-89a6-fb2f4a97a817 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=239
+2026-11-29T16:55:55.725+08:00 level=INFO service=cinema-auth-service traceId=bdb5a76a-7356-4043-b40b-8aa88f4a5566 orderId=none logger=edu.cinema.auth.AuthController login_success userId=70 role=USER
+2026-11-29T16:55:55.725+08:00 level=INFO service=cinema-auth-service traceId=bdb5a76a-7356-4043-b40b-8aa88f4a5566 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=235
+2026-11-29T16:55:55.964+08:00 level=INFO service=cinema-auth-service traceId=7f62432b-6637-4336-9164-53db94fe80be orderId=none logger=edu.cinema.auth.AuthController login_success userId=71 role=ADMIN
+2026-11-29T16:55:55.965+08:00 level=INFO service=cinema-auth-service traceId=7f62432b-6637-4336-9164-53db94fe80be orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=239
+2026-11-29T16:55:56.211+08:00 level=INFO service=cinema-auth-service traceId=18eb90d7-61fb-41b2-9ea9-78b9eaa8ed07 orderId=none logger=edu.cinema.auth.AuthController login_success userId=72 role=CHECKER
+2026-11-29T16:55:56.213+08:00 level=INFO service=cinema-auth-service traceId=18eb90d7-61fb-41b2-9ea9-78b9eaa8ed07 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=246
+2026-11-29T16:55:56.462+08:00 level=INFO service=cinema-auth-service traceId=71f32980-cd6d-4e3e-832e-ef93c3f410c5 orderId=none logger=edu.cinema.auth.AuthController registration_success userId=73 role=USER
+2026-11-29T16:55:56.462+08:00 level=INFO service=cinema-auth-service traceId=71f32980-cd6d-4e3e-832e-ef93c3f410c5 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=201 durationMs=248
+2026-11-29T16:55:56.716+08:00 level=INFO service=cinema-auth-service traceId=ebaf3bca-e79d-4f32-8ac6-95c8029b19d8 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=400 durationMs=2
+2026-11-29T16:55:56.996+08:00 level=INFO service=cinema-auth-service traceId=9915878a-10c1-49bf-8652-ab333934e316 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=409 durationMs=280
+2026-11-29T16:55:57.483+08:00 level=INFO service=cinema-auth-service traceId=ba047e18-7a71-45b6-baa0-5d70547e97e5 orderId=none logger=edu.cinema.auth.AuthController login_success userId=75 role=USER
+2026-11-29T16:55:57.483+08:00 level=INFO service=cinema-auth-service traceId=ba047e18-7a71-45b6-baa0-5d70547e97e5 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=238
+2026-11-29T16:55:57.720+08:00 level=INFO service=cinema-auth-service traceId=e2f7f163-6d68-48c7-b8c1-42466fcb46b1 orderId=none logger=edu.cinema.auth.AuthController login_success userId=76 role=USER
+2026-11-29T16:55:57.720+08:00 level=INFO service=cinema-auth-service traceId=e2f7f163-6d68-48c7-b8c1-42466fcb46b1 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=237
+2026-11-29T16:55:57.964+08:00 level=INFO service=cinema-auth-service traceId=d9e3ea66-8ae5-481e-8a4c-65979cdb1141 orderId=none logger=edu.cinema.auth.AuthController login_success userId=77 role=ADMIN
+2026-11-29T16:55:57.964+08:00 level=INFO service=cinema-auth-service traceId=d9e3ea66-8ae5-481e-8a4c-65979cdb1141 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=242
+2026-11-29T16:55:58.203+08:00 level=INFO service=cinema-auth-service traceId=7eea46c6-d3bb-497a-b496-2d8363655cae orderId=none logger=edu.cinema.auth.AuthController login_success userId=78 role=CHECKER
+2026-11-29T16:55:58.205+08:00 level=INFO service=cinema-auth-service traceId=7eea46c6-d3bb-497a-b496-2d8363655cae orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=240
+2026-11-29T16:55:58.206+08:00 level=INFO service=cinema-auth-service traceId=d521932e-3393-44c7-bb1d-9a52f3bb45d6 orderId=none logger=e.cinema.observability.TraceFilter http_request method=GET status=401 durationMs=0
+2026-11-29T16:55:58.208+08:00 level=INFO service=cinema-auth-service traceId=127d9b8e-5145-415f-90d0-a34b66e77607 orderId=none logger=e.cinema.observability.TraceFilter http_request method=GET status=401 durationMs=0
+2026-11-29T16:55:58.702+08:00 level=INFO service=cinema-auth-service traceId=dd6e37bb-fe29-4e14-9951-2fd96e8d6230 orderId=none logger=edu.cinema.auth.AuthController login_success userId=79 role=USER
+2026-11-29T16:55:58.704+08:00 level=INFO service=cinema-auth-service traceId=dd6e37bb-fe29-4e14-9951-2fd96e8d6230 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=243
+2026-11-29T16:55:58.940+08:00 level=INFO service=cinema-auth-service traceId=80a9ab0e-e7c9-4a3e-8c4d-dab931cdecd5 orderId=none logger=edu.cinema.auth.AuthController login_success userId=80 role=USER
+2026-11-29T16:55:58.940+08:00 level=INFO service=cinema-auth-service traceId=80a9ab0e-e7c9-4a3e-8c4d-dab931cdecd5 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=236
+2026-11-29T16:55:59.175+08:00 level=INFO service=cinema-auth-service traceId=13fd867c-9333-4a78-a105-4272361a2540 orderId=none logger=edu.cinema.auth.AuthController login_success userId=81 role=ADMIN
+2026-11-29T16:55:59.176+08:00 level=INFO service=cinema-auth-service traceId=13fd867c-9333-4a78-a105-4272361a2540 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=235
+2026-11-29T16:55:59.412+08:00 level=INFO service=cinema-auth-service traceId=78c19d48-c327-44a0-98bf-a74255372b55 orderId=none logger=edu.cinema.auth.AuthController login_success userId=82 role=CHECKER
+2026-11-29T16:55:59.414+08:00 level=INFO service=cinema-auth-service traceId=78c19d48-c327-44a0-98bf-a74255372b55 orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=200 durationMs=236
+2026-11-29T16:55:59.415+08:00 level=INFO service=cinema-auth-service traceId=b50db7b0-cc47-4f64-adc2-faf7c5782e46 orderId=none logger=e.cinema.observability.TraceFilter http_request method=GET status=200 durationMs=2
+2026-11-29T16:55:59.417+08:00 level=INFO service=cinema-auth-service traceId=7a336f5a-0b5d-4911-919a-018327a9771b orderId=none logger=e.cinema.observability.TraceFilter http_request method=GET status=403 durationMs=1
+2026-11-29T16:55:59.419+08:00 level=INFO service=cinema-auth-service traceId=1cc9bf47-3efc-42e7-9002-93066ee5f7da orderId=none logger=e.cinema.observability.TraceFilter http_request method=GET status=200 durationMs=0
+2026-11-29T16:55:59.420+08:00 level=INFO service=cinema-auth-service traceId=6bd56543-ce54-46f7-9d2d-ff804ca4867e orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=403 durationMs=1
+2026-11-29T16:55:59.423+08:00 level=INFO service=cinema-auth-service traceId=7d1987fb-0636-41d7-92a1-7dd59e2255dd orderId=none logger=e.cinema.observability.TraceFilter http_request method=POST status=403 durationMs=2
+[INFO] Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 32.71 s -- in edu.cinema.auth.SecurityIntegrationTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[WARNING] Tests run: 26, Failures: 0, Errors: 0, Skipped: 3
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ auth-service ---
+[INFO] Building jar: <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] --- spring-boot:3.3.5:repackage (repackage) @ auth-service ---
+[INFO] Replacing main artifact <REDACTED_LOCAL_PATH> with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] ---------------------< edu.cinema:member5-parent >----------------------
+[INFO] Building member5-parent 1.0.0                                     [9/10]
+[INFO]   from member5\pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ member5-parent ---
+[INFO] 
+[INFO] ---------------------< edu.cinema:checkin-service >---------------------
+[INFO] Building checkin-service 1.0.0                                   [10/10]
+[INFO]   from member5\checkin-service\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ checkin-service ---
+[INFO] Deleting <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ checkin-service ---
+[INFO] Copying 2 resources from src\main\resources to target\classes
+[INFO] Copying 6 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ checkin-service ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 26 source files with javac [debug parameters release 17] to target\classes
+[INFO] /<REDACTED_LOCAL_PATH> <REDACTED_LOCAL_PATH>
+[INFO] /<REDACTED_LOCAL_PATH> �й���ϸ��Ϣ, ��ʹ�� -Xlint:unchecked ���±��롣
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ checkin-service ---
+[INFO] skip non existing resourceDirectory <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ checkin-service ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 3 source files with javac [debug parameters release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ checkin-service ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running edu.cinema.checkin.service.CheckinConcurrencyTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+16:56:08.213 [pool-2-thread-7] INFO edu.cinema.checkin.service.CheckinService -- checkin.success ticketCode=TKT-CONCURRENT-0001 orderNo=ORD-CONCURRENT-0001 checkinNo=CK20261129165608187-64A8B4BA operator=checker01 traceId=null
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.313 s -- in edu.cinema.checkin.service.CheckinConcurrencyTest
+[INFO] Running edu.cinema.checkin.service.CheckinServiceTest
+16:56:08.291 [main] INFO edu.cinema.checkin.service.CheckinService -- checkin.success ticketCode=T1 orderNo=O1 checkinNo=CK20261129165608290-ECE6E695 operator=checker01 traceId=null
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.029 s -- in edu.cinema.checkin.service.CheckinServiceTest
+[INFO] Running edu.cinema.checkin.service.ExternalBusinessTest
+[WARNING] Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0 s -- in edu.cinema.checkin.service.ExternalBusinessTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[WARNING] Tests run: 6, Failures: 0, Errors: 0, Skipped: 1
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ checkin-service ---
+[INFO] Building jar: <REDACTED_LOCAL_PATH>
+[INFO] 
+[INFO] --- spring-boot:3.3.5:repackage (repackage) @ checkin-service ---
+[INFO] Replacing main artifact <REDACTED_LOCAL_PATH> with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to <REDACTED_LOCAL_PATH>
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary:
+[INFO] 
+[INFO] cinema-jjq 0.1.0-SNAPSHOT .......................... SUCCESS [  0.080 s]
+[INFO] cinema-schedule-service 0.1.0-SNAPSHOT ............. SUCCESS [ 15.958 s]
+[INFO] cinema-consumer-demo 0.1.0-SNAPSHOT ................ SUCCESS [  7.863 s]
+[INFO] cinema-coordinator 0.1.0-SNAPSHOT .................. SUCCESS [ 10.701 s]
+[INFO] member2-parent 1.0.0 ............................... SUCCESS [  0.189 s]
+[INFO] cinema-observability 1.0.0 ......................... SUCCESS [  2.683 s]
+[INFO] cinema-security 1.0.0 .............................. SUCCESS [  0.868 s]
+[INFO] auth-service 1.0.0 ................................. SUCCESS [ 37.622 s]
+[INFO] member5-parent 1.0.0 ............................... SUCCESS [  0.000 s]
+[INFO] checkin-service 1.0.0 .............................. SUCCESS [  8.338 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:25 min
+[INFO] Finished at: 2026-11-29T16:56:09+08:00
+[INFO] ------------------------------------------------------------------------

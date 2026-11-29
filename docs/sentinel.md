@@ -2,6 +2,8 @@
 
 # Sentinel 流控演示
 
+2026-11-29保持5QPS、消费者DegradeRule及启动恢复规则，错误响应增加traceId。本轮独立环境实测正常/异常/熔断/探测、Dashboard调整与重启，证据见[验收](member3/验收记录.md)。后台和HTTP追踪不改变限流/熔断判断，ticket-entry仍预留。
+
 排期查询资源名 `showtimes-query`，默认每实例 5 QPS。预留订单抢票入口资源名 `ticket-entry`，默认每实例 10 QPS；未来订单模块在进入抢票路径时调用 `SentinelRules.checkTicketEntry()` 并在结束后 `Entry.exit()`。当前模块不实现占座。
 
 规则通过 `SHOWTIME_QUERY_QPS` 和 `TICKET_ENTRY_QPS` 配置，服务启动时加载。超限的场次查询返回 HTTP 429 和 `{ "code": 429, "message": "当前请求较多，请稍后重试" }`，同时写 WARN 日志。Sentinel Dashboard 1.8.8 地址由 `SENTINEL_DASHBOARD` 配置，客户端命令端口由 `SENTINEL_CLIENT_PORT` 配置；Dashboard 只负责管理，真正限流发生在排期服务 JVM 中。

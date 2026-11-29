@@ -2,6 +2,8 @@
 
 # 小组内部接口契约 v1（第三轮暂定版）
 
+2026-11-29兼容补充：内部scope为订单读场次/物理座位、检票只读场次、协调器查进度及retry；新增三个SCHEDULE_*_BEARER_TOKEN与旧共享凭据迁移开关，用户/ADMIN JWT不能执行内部任务。SeatStatus增加稳定物理seatId及可空订单showtimeSeatId/row/number，真实占用仍未接入。未知operationId404、非法400，已受理取消可越过开场时间继续原操作。成员5的12字段快照和候选检票窗、真实成员2安全链阻塞及事务锁序详见[完整交接](member3/成员3_完整技术与交接文档.md)。实际组件固定规则尚不支持内部身份共存，未宣称正式集成完成。
+
 排期服务名 `cinema-schedule-service`；订单服务名暂定 `cinema-order-service`，由全组统一后配置替换。本文是代码已支持的对接规范，不代表代光金的正式订单模块已经实现。HTTP Mock 只证明接口和流程可运行。
 
 ## 基础约定

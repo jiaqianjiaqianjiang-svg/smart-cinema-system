@@ -1,6 +1,7 @@
 .env
 .git
 .scratch
+delivery/
 docs/
 scripts/
 database/

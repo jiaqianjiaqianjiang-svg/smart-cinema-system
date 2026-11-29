@@ -45,6 +45,7 @@ management:
 info:
   module: cinema-schedule-service
 cinema:
+  security-mode: ${CINEMA_SECURITY_MODE:standalone}
   admin-development-enabled: ${CINEMA_ADMIN_DEVELOPMENT_ENABLED:false}
   demo-allow-update-without-order-check: ${CINEMA_DEMO_ALLOW_UPDATE_WITHOUT_ORDER_CHECK:false}
   demo-allow-cancel-without-order-check: ${CINEMA_DEMO_ALLOW_CANCEL_WITHOUT_ORDER_CHECK:false}
@@ -52,3 +53,7 @@ cinema:
     showtime-qps: ${SHOWTIME_QUERY_QPS:5}
     ticket-qps: ${TICKET_ENTRY_QPS:10}
 
+
+logging:
+  pattern:
+    level: "%5p traceId=%X{traceId:-none} operationId=%X{operationId:-none} requestId=%X{requestId:-none}"

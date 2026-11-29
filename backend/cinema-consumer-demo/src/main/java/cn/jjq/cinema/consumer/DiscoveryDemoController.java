@@ -54,7 +54,9 @@ public class DiscoveryDemoController {
             var factory = new org.springframework.http.client.SimpleClientHttpRequestFactory();
             factory.setConnectTimeout(3000);
             factory.setReadTimeout(5000);
-            return new RestTemplate(factory);
+            var client=new RestTemplate(factory);
+            client.getInterceptors().add(cn.jjq.cinema.consumer.support.TraceContext.propagation());
+            return client;
         }
     }
 }

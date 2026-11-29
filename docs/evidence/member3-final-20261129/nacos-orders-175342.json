@@ -1,0 +1,72 @@
+{
+  "environment": "real Nacos discovery -> HTTP MOCK order simulator; not formal order integration",
+  "serviceName": "cinema-order-service",
+  "mockIp": "192.0.2.1",
+  "registration": "ok",
+  "instances": {
+    "name": "DEFAULT_GROUP@@cinema-order-service",
+    "groupName": "DEFAULT_GROUP",
+    "clusters": "",
+    "cacheMillis": 10000,
+    "hosts": [
+      {
+        "instanceId": "192.0.2.1#8090#DEFAULT#DEFAULT_GROUP@@cinema-order-service",
+        "ip": "192.0.2.1",
+        "port": 8090,
+        "weight": 1.0,
+        "healthy": true,
+        "enabled": true,
+        "ephemeral": true,
+        "clusterName": "DEFAULT",
+        "serviceName": "DEFAULT_GROUP@@cinema-order-service",
+        "metadata": {},
+        "instanceIdGenerator": "simple",
+        "instanceHeartBeatInterval": 5000,
+        "instanceHeartBeatTimeOut": 15000,
+        "ipDeleteTimeout": 30000
+      }
+    ],
+    "lastRefTime": 1795946008601,
+    "checksum": "",
+    "allIPs": false,
+    "reachProtectionThreshold": false,
+    "valid": true
+  },
+  "opened": {
+    "id": 16,
+    "movieId": 13,
+    "cinemaId": 1,
+    "hallId": 16,
+    "startTime": "2027-01-03T10:00:00",
+    "endTime": "2027-01-03T12:00:00",
+    "price": 35.0,
+    "status": "SCHEDULED",
+    "createdAt": "2026-11-29T17:53:38.202",
+    "saleStatus": "OPEN",
+    "version": 2,
+    "initializationMode": "MOCK",
+    "initializedVersion": 2,
+    "saleCutoff": "2027-01-03T09:55:00",
+    "operationId": "c9f1d24f-412e-4b80-ab56-4a21b35124f3"
+  },
+  "cancelled": {
+    "id": 16,
+    "movieId": 13,
+    "cinemaId": 1,
+    "hallId": 16,
+    "startTime": "2027-01-03T10:00:00",
+    "endTime": "2027-01-03T12:00:00",
+    "price": 35.0,
+    "status": "CANCELLED",
+    "createdAt": "2026-11-29T17:53:38.202",
+    "saleStatus": "CLOSED",
+    "version": 4,
+    "initializationMode": "MOCK",
+    "initializedVersion": 2,
+    "saleCutoff": "2027-01-03T09:55:00",
+    "operationId": "2e935f62-9ef8-4784-abba-870c17a294dc"
+  },
+  "status": "PASS",
+  "heartbeatCount": 3,
+  "deregistration": "ok"
+}

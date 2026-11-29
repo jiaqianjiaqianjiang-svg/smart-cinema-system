@@ -13,4 +13,5 @@
         <dependency><groupId>org.springframework.boot</groupId><artifactId>spring-boot-starter-test</artifactId><scope>test</scope></dependency>
     </dependencies>
     <build><plugins><plugin><groupId>org.springframework.boot</groupId><artifactId>spring-boot-maven-plugin</artifactId><configuration><mainClass>cn.jjq.cinema.consumer.ConsumerApplication</mainClass></configuration></plugin></plugins></build>
+    <profiles><profile><id>member2-compat</id><dependencies><dependency><groupId>edu.cinema</groupId><artifactId>cinema-observability</artifactId><version>1.0.0</version></dependency></dependencies></profile></profiles>
 </project>

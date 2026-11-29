@@ -133,3 +133,8 @@ Public仓库与三分支/标签已推送。GitHub真实Actions运行46227410922�
 
 
 - 第三轮最终交付复核：`final-delivery-health.json` 记录最终36项构建部署后八服务全healthy、单Leader、默认初始化503且无FORMAL标记、原182座及迁移checksum不变；`delivery-audit.json`记录36项JUnit XML汇总、源码凭据扫描、文档链接和交付排除规则通过。
+
+
+## 2026-11-29成员3最终完善
+
+本轮在审查基线92a81332上保留原36项，成员3现65项全过，联合97项含4项原外部跳过；真实成员2可选实验102项含4跳过。真实JWT/ADMIN部分兼容及固定安全链阻塞已实测，未修改成员2/5源码，未承担全组最终组合。独立MySQL/Compose、迁移幂等、Nacos双实例、Sentinel限流/熔断/规则恢复、ZooKeeper断连/接管与Mock取消补偿的新证据见[本轮验收](member3/验收记录.md)、[完整交接](member3/成员3_完整技术与交接文档.md)。最终ZIP解压构建另有后置证据，旧历史记录均保留。

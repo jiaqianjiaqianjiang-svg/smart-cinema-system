@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "date": "2026-11-29 Asia/Shanghai",
+  "archive": {
+    "status": "PASS",
+    "files": 189,
+    "bytes": 233429,
+    "sha256": "70d6a3e3222959eb8fdc4cb16be8ff5daf1aafbbcc7466fb61df011554e49a62",
+    "peerSources": false,
+    "compiledArtifacts": false
+  },
+  "freshExtraction": true,
+  "copiedEnvOrTarget": false,
+  "manifest": "all entries checked using UTF-8 before build",
+  "mavenCommand": "mvn clean verify (Java17; public dependency cache reused; no copied target or peer artifact needed)",
+  "junit": {
+    "tests": 65,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "setupCommand": "python scripts/setup_env.py --project-name member3-final-zip --port-offset 30000",
+  "newPrivateEnvGenerated": true,
+  "isolatedProject": "member3-final-zip",
+  "newVolumes": [
+    "member3-final-zip_mysql-data",
+    "member3-final-zip_nacos-data",
+    "member3-final-zip_zk-data",
+    "member3-final-zip_zk-log"
+  ],
+  "defaultHealthyServices": 8,
+  "mockHealthyServices": 9,
+  "nacosDiscovery": "consumer -> cinema-schedule-service actual call and instance header",
+  "zookeeper": "two coordinators, exactly one Leader; Mock cancellation kill/takeover repeated from extracted scripts",
+  "sentinel": {
+    "requests": 20,
+    "success": 4,
+    "limited": 16,
+    "other": 0,
+    "meanMs": 51.9,
+    "maxMs": 108.39,
+    "p95Ms": 75.63,
+    "httpStatuses": {
+      "429": 16,
+      "200": 4
+    },
+    "errors": {}
+  },
+  "defaultUnconnectedGuard": {
+    "initialize": 503,
+    "open": 409,
+    "formalRows": 0
+  },
+  "mockBusinessAndFinalBoundaryScripts": "PASS (real MySQL and HTTP MOCK; no formal orders/refunds)",
+  "optionalPeerDependenciesAbsentFromDefaultJar": true,
+  "stoppedOnlyNewProjects": [
+    "member3-final-local",
+    "member3-final-zip"
+  ],
+  "newProjectContainersStopped": true,
+  "volumesDeleted": false,
+  "oldProjectsStillHealthy": {
+    "cinema-jjq": 8,
+    "smart-cinema-round4": 8
+  },
+  "evidence": "zip-junit.json, zip-default-smoke.json, zip-default-guard.json, zip-*containers.json, zip-acceptance-*.json, zip-business-final.json, zip-stop.log"
+}

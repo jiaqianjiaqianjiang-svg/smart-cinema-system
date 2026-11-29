@@ -1,5 +1,6 @@
 """Apply/recheck V3 on Docker MySQL. Requires a verified preflight backup; no table/data deletion."""
 from pathlib import Path
+from runtime import evidence_dir
 import subprocess,json,hashlib,sys,argparse,datetime
 ROOT=Path(__file__).resolve().parents[1]
 parser=argparse.ArgumentParser();parser.add_argument('version',nargs='?',default='V3',choices=['V3','V4']);parser.add_argument('--backup-report',type=Path,required=True);ARGS=parser.parse_args();VERSION=ARGS.version
@@ -22,6 +23,6 @@ if __name__=='__main__':
     after=mysql('SELECT COUNT(*),COALESCE(SUM(id),0) FROM seat')
     if before:assert before==after,'Repeat migration changed stable seats'
     result={'status':'PASS','repeat':bool(prior),'checksum':checksum,'seatCountAndIdSum':after,'businessCounts':mysql('SELECT (SELECT COUNT(*) FROM movie),(SELECT COUNT(*) FROM hall),(SELECT COUNT(*) FROM showtime)')}
-    target=ROOT/'docs/evidence/round3'/(('migration-repeat.json' if prior else 'migration-first.json') if VERSION=='V3' else ('V4-repeat.json' if prior else 'V4-first.json'))
+    target=evidence_dir('round3')/(('migration-repeat.json' if prior else 'migration-first.json') if VERSION=='V3' else ('V4-repeat.json' if prior else 'V4-first.json'))
     if target.exists():target=target.with_name(target.stem+'-'+datetime.datetime.now().strftime('%Y%m%d-%H%M%S')+'.json')
     target.write_text(json.dumps(result,indent=2),encoding='utf-8');print(result)

@@ -1,0 +1,62 @@
+{
+  "environment": "member3 standalone real HTTP strict random scoped credentials; real isolated MySQL; no JWT/security peer dependency",
+  "credentialsRecorded": false,
+  "checks": {
+    "orderShowtime": {
+      "http": 200,
+      "traceId": "strict-services-trace"
+    },
+    "orderSeats": {
+      "http": 200,
+      "traceId": "strict-services-trace"
+    },
+    "checkinShowtime": {
+      "http": 200,
+      "traceId": "strict-services-trace"
+    },
+    "checkinSeatsDenied": {
+      "http": 403,
+      "traceId": "strict-services-trace"
+    },
+    "jobPending": {
+      "http": 200,
+      "traceId": "strict-services-trace"
+    },
+    "jobShowtimeDenied": {
+      "http": 403,
+      "traceId": "strict-services-trace"
+    },
+    "missing": {
+      "http": 401,
+      "traceId": "strict-services-trace"
+    },
+    "bad": {
+      "http": 401,
+      "traceId": "strict-services-trace"
+    },
+    "jwt": {
+      "http": 401,
+      "traceId": "strict-services-trace"
+    },
+    "legacyDisabled": {
+      "http": 401,
+      "traceId": "strict-services-trace"
+    },
+    "adminClosed": {
+      "http": 503,
+      "traceId": "strict-services-trace"
+    },
+    "malformed": {
+      "http": 400,
+      "traceId": "strict-services-trace"
+    },
+    "unknown": {
+      "http": 404,
+      "traceId": "strict-services-trace"
+    }
+  },
+  "configuredCorsSixHeaders": 200,
+  "wrongOrigin": 403,
+  "status": "PASS",
+  "temporaryJvmStopped": true
+}

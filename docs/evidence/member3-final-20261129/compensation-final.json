@@ -1,0 +1,112 @@
+{
+  "status": "PASS",
+  "operationId": "492a9269-671a-4b90-9e79-db52c89045cc",
+  "progress": {
+    "operationId": "492a9269-671a-4b90-9e79-db52c89045cc",
+    "kind": "CANCEL",
+    "targetId": 17,
+    "status": "SUCCEEDED",
+    "error": null,
+    "createdAt": "2026-11-29T18:01:54.796",
+    "updatedAt": "2026-11-29T18:01:55",
+    "targets": [
+      {
+        "operationId": "492a9269-671a-4b90-9e79-db52c89045cc",
+        "status": "CANCELLED",
+        "saleStatus": "CLOSED",
+        "showtimeId": 17,
+        "version": 2
+      }
+    ],
+    "phases": [
+      {
+        "showtimeId": 17,
+        "response": {
+          "operationId": "492a9269-671a-4b90-9e79-db52c89045cc-17-cancel",
+          "version": 1,
+          "mode": "MOCK",
+          "status": "SUCCEEDED",
+          "seatCount": 0,
+          "pendingOrders": 0,
+          "paidOrders": 0,
+          "cancelledOrders": 1,
+          "refundedOrders": 1,
+          "voidedTickets": 1,
+          "anomalies": [],
+          "refundedAmount": 42.5
+        },
+        "phase": "cancel"
+      },
+      {
+        "showtimeId": 17,
+        "response": {
+          "operationId": "492a9269-671a-4b90-9e79-db52c89045cc-17-freeze",
+          "version": 1,
+          "mode": "MOCK",
+          "status": "SUCCEEDED",
+          "seatCount": 0,
+          "pendingOrders": 1,
+          "paidOrders": 1,
+          "cancelledOrders": 0,
+          "refundedOrders": 0,
+          "voidedTickets": 0,
+          "anomalies": [],
+          "refundedAmount": 0.0
+        },
+        "phase": "freeze"
+      }
+    ]
+  },
+  "effects": {
+    "version": 1,
+    "frozen": true,
+    "seatIds": [],
+    "orders": [
+      "CANCELLED",
+      "REFUNDED",
+      "CANCELLED",
+      "REFUNDED"
+    ],
+    "refundEffects": 1,
+    "cancelEffects": 1,
+    "voidEffects": 1,
+    "refundedTotal": 42.5,
+    "failCancel": 0,
+    "mode": "MOCK-only-volatile",
+    "orderDetails": [
+      {
+        "paidAmount": 0,
+        "seatStatus": "AVAILABLE",
+        "ticketStatus": "NONE",
+        "refundedAmount": 0,
+        "status": "CANCELLED",
+        "orderId": "mock-17-0"
+      },
+      {
+        "paidAmount": 42.5,
+        "seatStatus": "AVAILABLE",
+        "ticketStatus": "VOID",
+        "refundedAmount": 42.5,
+        "status": "REFUNDED",
+        "orderId": "mock-17-1"
+      },
+      {
+        "paidAmount": 0,
+        "seatStatus": "AVAILABLE",
+        "ticketStatus": "NONE",
+        "refundedAmount": 0,
+        "status": "CANCELLED",
+        "orderId": "mock-17-2"
+      },
+      {
+        "paidAmount": 42.5,
+        "seatStatus": "AVAILABLE",
+        "ticketStatus": "VOID",
+        "refundedAmount": 42.5,
+        "status": "REFUNDED",
+        "orderId": "mock-17-3"
+      }
+    ]
+  },
+  "environment": "final compiled member3 JAR; real MySQL/ZooKeeper Leader -> schedule -> HTTP Mock"
+}

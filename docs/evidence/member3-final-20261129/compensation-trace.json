@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "chain": "coordinator task -> schedule compensation -> HTTP mock orders",
+  "samples": [
+    {
+      "traceId": "24387e6e-4973-4344-bc40-a179b792fe84",
+      "scheduleObserved": true,
+      "mockOrderObserved": true,
+      "matchingLines": 11
+    }
+  ],
+  "sensitiveValuesRecorded": false
+}

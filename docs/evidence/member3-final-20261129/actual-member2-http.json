@@ -1,0 +1,36 @@
+{
+  "environment": "real member2 auth-service Boot3.3.5 JWT -> real member2 cinema-security/observability inside member3 Boot3.2.9; isolated MySQL; loopback only",
+  "tokensRecorded": false,
+  "admin": {
+    "anonymous": {
+      "http": 401,
+      "traceId": "member2-actual-http",
+      "code": "UNAUTHORIZED"
+    },
+    "USER": {
+      "http": 403,
+      "traceId": "member2-actual-http",
+      "code": "FORBIDDEN"
+    },
+    "ADMIN": {
+      "http": 200,
+      "traceId": "member2-actual-http",
+      "code": null
+    }
+  },
+  "developmentFlagCannotBypass": true,
+  "publicBlockers": {
+    "/api/cinemas": 401,
+    "/api/halls": 401,
+    "/api/halls/1/seats": 401,
+    "/api/showtimes/1": 401
+  },
+  "internal": {
+    "userJwt": 401,
+    "adminJwt": 401,
+    "validOpaquePeerBlocker": 401
+  },
+  "corsBlocker": 403,
+  "status": "PASS_WITH_DOCUMENTED_INTEGRATION_BLOCKERS",
+  "temporaryJvmStopped": true
+}

@@ -38,6 +38,11 @@ public final class Models {
     public record Seat(long seatId,String seatCode,String seatNo,int row,int number) {}
     public record OperationCommand(@NotBlank @Pattern(regexp="[A-Za-z0-9_-]{8,64}") String operationId,
                                    @NotNull @PositiveOrZero Long version) {}
-    public record SeatStatus(String seatNo, String status) {}
-    public record ApiError(int code, String message) {}
+    /** Order-owned occupancy contract. Null IDs mean unavailable, never a fabricated initialized record. */
+    public record SeatStatus(String seatNo, String status, Long seatId, Long showtimeSeatId, Integer row, Integer number) {
+        public SeatStatus(String seatNo,String status){this(seatNo,status,null,null,null,null);}
+    }
+    public record ApiError(int code, String message, String traceId) {
+        public ApiError(int code,String message){this(code,message,cn.jjq.cinema.schedule.support.TraceContext.current());}
+    }
 }

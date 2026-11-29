@@ -1,0 +1,180 @@
+{
+  "environment": "real MySQL and Compose; order effects are explicit in-memory MOCK, not formal integration",
+  "started": "2026-11-29T18:08:54.708809",
+  "eligibility": {
+    "NOT_OPEN": {
+      "publicSeats": 404,
+      "admin": 200,
+      "internal": 200,
+      "showtimeId": 8,
+      "tracePresent": true
+    },
+    "CANCELLING": {
+      "publicSeats": 404,
+      "admin": 200,
+      "internal": 200,
+      "showtimeId": 9,
+      "tracePresent": true
+    },
+    "CANCELLED": {
+      "publicSeats": 404,
+      "admin": 200,
+      "internal": 200,
+      "showtimeId": 10,
+      "tracePresent": true
+    },
+    "FINISHED": {
+      "publicSeats": 404,
+      "admin": 200,
+      "internal": 200,
+      "showtimeId": 11,
+      "tracePresent": true
+    },
+    "UNLISTED": {
+      "publicSeats": 404,
+      "admin": 200,
+      "internal": 200,
+      "showtimeId": 12,
+      "tracePresent": true
+    },
+    "CUTOFF": {
+      "publicSeats": 404,
+      "admin": 200,
+      "internal": 200,
+      "showtimeId": 13,
+      "tracePresent": true
+    }
+  },
+  "operations": {
+    "malformedGet": 400,
+    "malformedRetry": 400,
+    "missingGet": 404,
+    "missingRetry": 404
+  },
+  "pastStartConcurrentRetries": {
+    "operationId": "f454979b-3f5d-4227-96af-fc78cbc8544c",
+    "responses": [
+      200,
+      200,
+      200
+    ],
+    "progress": {
+      "operationId": "f454979b-3f5d-4227-96af-fc78cbc8544c",
+      "kind": "CANCEL",
+      "targetId": 14,
+      "status": "SUCCEEDED",
+      "error": null,
+      "createdAt": "2026-11-29T18:08:57.487",
+      "updatedAt": "2026-11-29T18:08:57",
+      "targets": [
+        {
+          "status": "CANCELLED",
+          "operationId": "f454979b-3f5d-4227-96af-fc78cbc8544c",
+          "version": 2,
+          "showtimeId": 14,
+          "saleStatus": "CLOSED"
+        }
+      ],
+      "phases": [
+        {
+          "showtimeId": 14,
+          "phase": "cancel",
+          "response": {
+            "operationId": "f454979b-3f5d-4227-96af-fc78cbc8544c-14-cancel",
+            "version": 1,
+            "mode": "MOCK",
+            "status": "SUCCEEDED",
+            "seatCount": 0,
+            "pendingOrders": 0,
+            "paidOrders": 0,
+            "cancelledOrders": 1,
+            "refundedOrders": 1,
+            "voidedTickets": 1,
+            "anomalies": [],
+            "refundedAmount": 42.5
+          }
+        },
+        {
+          "showtimeId": 14,
+          "phase": "freeze",
+          "response": {
+            "operationId": "f454979b-3f5d-4227-96af-fc78cbc8544c-14-freeze",
+            "version": 1,
+            "mode": "MOCK",
+            "status": "SUCCEEDED",
+            "seatCount": 0,
+            "pendingOrders": 1,
+            "paidOrders": 1,
+            "cancelledOrders": 0,
+            "refundedOrders": 0,
+            "voidedTickets": 0,
+            "anomalies": [],
+            "refundedAmount": 0.0
+          }
+        }
+      ]
+    },
+    "effects": {
+      "version": 1,
+      "frozen": true,
+      "seatIds": [],
+      "orders": [
+        "CANCELLED",
+        "REFUNDED",
+        "CANCELLED",
+        "REFUNDED"
+      ],
+      "refundEffects": 1,
+      "cancelEffects": 1,
+      "voidEffects": 1,
+      "refundedTotal": 42.5,
+      "failCancel": 0,
+      "mode": "MOCK-only-volatile",
+      "orderDetails": [
+        {
+          "ticketStatus": "NONE",
+          "seatStatus": "AVAILABLE",
+          "paidAmount": 0,
+          "orderId": "mock-14-0",
+          "status": "CANCELLED",
+          "refundedAmount": 0
+        },
+        {
+          "ticketStatus": "VOID",
+          "seatStatus": "AVAILABLE",
+          "paidAmount": 42.5,
+          "orderId": "mock-14-1",
+          "status": "REFUNDED",
+          "refundedAmount": 42.5
+        },
+        {
+          "ticketStatus": "NONE",
+          "seatStatus": "AVAILABLE",
+          "paidAmount": 0,
+          "orderId": "mock-14-2",
+          "status": "CANCELLED",
+          "refundedAmount": 0
+        },
+        {
+          "ticketStatus": "VOID",
+          "seatStatus": "AVAILABLE",
+          "paidAmount": 42.5,
+          "orderId": "mock-14-3",
+          "status": "REFUNDED",
+          "refundedAmount": 42.5
+        }
+      ]
+    }
+  },
+  "trace": {
+    "incomingConsumerScheduleOrderTrace": "trace-c83586b36fa74671871eb70aac5bea16",
+    "matchedLogLines": 9,
+    "coordinatorReconcileTraceSamples": [
+      "5f527cac-bb90-4c2c-8e49-caa0377c29fd",
+      "154291d9-baf8-4ad8-8dec-4f9983f5022a",
+      "ed73804e-baa9-4988-96f2-d509b0d8b3ef"
+    ],
+    "sensitiveValuesRecorded": false
+  },
+  "status": "PASS"
+}

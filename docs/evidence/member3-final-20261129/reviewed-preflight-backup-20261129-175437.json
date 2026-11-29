@@ -1,0 +1,6 @@
+{
+  "backupPath": "<REDACTED_LOCAL_PATH>",
+  "bytes": 55681,
+  "sha256": "90cdb11ec1cd9efbee4c21c931012cc49ebcb6e9e19d56c8154548a4ddcc2831",
+  "preflight": "counts\t(SELECT COUNT(*) FROM movie)\t(SELECT COUNT(*) FROM hall)\t(SELECT COUNT(*) FROM showtime)\ncounts\t13\t16\t16\n"
+}

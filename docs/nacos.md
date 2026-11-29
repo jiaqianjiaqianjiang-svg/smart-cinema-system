@@ -2,6 +2,8 @@
 
 # Nacos 注册发现演示
 
+2026-11-29保留原发现实现与双实例模型，增加出站X-Trace-Id传播，不改负载均衡与3/5秒超时。本轮使用独立MySQL和项目复测，见[验收](member3/验收记录.md)。协调器订单对账仍用ORDER_RECONCILE_URL，未来按Nacos发现由4/6对接，未虚称已接正式订单。
+
 排期服务名固定 `cinema-schedule-service`，消费者用 `@LoadBalanced RestTemplate` 请求 `http://cinema-schedule-service/api/showtimes`。服务地址由 Nacos Discovery 提供；消费者不写死实例 IP 或端口。注册元数据含模块名与 API 版本，健康端点为 `/actuator/health`。
 
 先启动 Nacos 2.4.3（Compose：`docker compose up -d nacos`），再启动排期实例和消费者。第二个排期实例设置 `SCHEDULE_PORT=8084`、`SENTINEL_CLIENT_PORT=8720`；两个实例均设同一个 `NACOS_SERVER_ADDR`。检查：

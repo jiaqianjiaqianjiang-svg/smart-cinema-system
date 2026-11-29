@@ -1,0 +1,131 @@
+{
+  "phase": "dashboard",
+  "environment": "Docker Compose / shared MySQL 8.4 / loopback HTTP",
+  "started": "2026-11-29 17:55:13",
+  "result": {
+    "machine": {
+      "app": "cinema-schedule-service",
+      "appType": 0,
+      "hostname": "ece32f01a323",
+      "ip": "192.0.2.1",
+      "port": 8719,
+      "lastHeartbeat": 1795946106090,
+      "heartbeatVersion": 1795946106088,
+      "version": "1.8.8",
+      "healthy": true,
+      "dead": false
+    },
+    "before": [
+      {
+        "id": 1,
+        "app": "cinema-schedule-service",
+        "ip": "192.0.2.1",
+        "port": 8719,
+        "limitApp": "default",
+        "resource": "ticket-entry",
+        "grade": 1,
+        "count": 10.0,
+        "strategy": 0,
+        "refResource": null,
+        "controlBehavior": 0,
+        "warmUpPeriodSec": 10,
+        "maxQueueingTimeMs": 500,
+        "clusterMode": false,
+        "clusterConfig": null,
+        "gmtCreate": null,
+        "gmtModified": null
+      },
+      {
+        "id": 2,
+        "app": "cinema-schedule-service",
+        "ip": "192.0.2.1",
+        "port": 8719,
+        "limitApp": "default",
+        "resource": "showtimes-query",
+        "grade": 1,
+        "count": 5.0,
+        "strategy": 0,
+        "refResource": null,
+        "controlBehavior": 0,
+        "warmUpPeriodSec": 10,
+        "maxQueueingTimeMs": 500,
+        "clusterMode": false,
+        "clusterConfig": null,
+        "gmtCreate": null,
+        "gmtModified": null
+      }
+    ],
+    "changed": {
+      "success": true,
+      "code": 0,
+      "msg": "success",
+      "data": {
+        "id": 2,
+        "app": "cinema-schedule-service",
+        "ip": "192.0.2.1",
+        "port": 8719,
+        "limitApp": "default",
+        "resource": "showtimes-query",
+        "grade": 1,
+        "count": 0.0,
+        "strategy": 0,
+        "refResource": null,
+        "controlBehavior": 0,
+        "warmUpPeriodSec": 10,
+        "maxQueueingTimeMs": 500,
+        "clusterMode": false,
+        "clusterConfig": null,
+        "gmtCreate": null,
+        "gmtModified": "2026-11-29T09:55:13.472+00:00"
+      }
+    },
+    "blockedHttp": [
+      429,
+      429,
+      429,
+      429
+    ],
+    "afterRestart": [
+      {
+        "id": 3,
+        "app": "cinema-schedule-service",
+        "ip": "192.0.2.1",
+        "port": 8719,
+        "limitApp": "default",
+        "resource": "ticket-entry",
+        "grade": 1,
+        "count": 10.0,
+        "strategy": 0,
+        "refResource": null,
+        "controlBehavior": 0,
+        "warmUpPeriodSec": 10,
+        "maxQueueingTimeMs": 500,
+        "clusterMode": false,
+        "clusterConfig": null,
+        "gmtCreate": null,
+        "gmtModified": null
+      },
+      {
+        "id": 4,
+        "app": "cinema-schedule-service",
+        "ip": "192.0.2.1",
+        "port": 8719,
+        "limitApp": "default",
+        "resource": "showtimes-query",
+        "grade": 1,
+        "count": 5.0,
+        "strategy": 0,
+        "refResource": null,
+        "controlBehavior": 0,
+        "warmUpPeriodSec": 10,
+        "maxQueueingTimeMs": 500,
+        "clusterMode": false,
+        "clusterConfig": null,
+        "gmtCreate": null,
+        "gmtModified": null
+      }
+    ],
+    "normalHttp": 200
+  },
+  "status": "PASS"
+}

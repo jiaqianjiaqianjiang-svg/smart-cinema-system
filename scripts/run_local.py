@@ -1,5 +1,5 @@
 """Run an already built Java module on the host, using Docker infrastructure. Does not print secrets."""
-from runtime import ROOT,settings,port
+from runtime import ROOT,SOURCE_ROOT,settings,port
 from pathlib import Path
 import argparse,os,shutil,subprocess
 if __name__=='__main__':
@@ -8,8 +8,8 @@ if __name__=='__main__':
     required=['MYSQL_USER','MYSQL_PASSWORD']
     if args.service=='schedule' and any(not cfg.get(k) for k in required):parser.error('Create the private .env first')
     module={'schedule':'cinema-schedule-service','consumer':'cinema-consumer-demo','coordinator':'cinema-coordinator'}[args.service]
-    jar=ROOT/'backend'/module/'target'/f'{module}-0.1.0-SNAPSHOT.jar'
-    if not jar.exists():parser.error('Build first: mvn -f backend/pom.xml clean verify')
+    jar=SOURCE_ROOT/module/'target'/f'{module}-0.1.0-SNAPSHOT.jar'
+    if not jar.exists():parser.error('Build first: mvn '+('-f backend/pom.xml ' if SOURCE_ROOT!=ROOT else '')+'clean verify')
     java=str(Path(env['JAVA_HOME'])/'bin'/'java') if env.get('JAVA_HOME') else shutil.which('java')
     if not java:parser.error('Configure Java 17/JAVA_HOME')
     env.update(NACOS_SERVER_ADDR=f'127.0.0.1:{port(8848)}',SENTINEL_DASHBOARD=f'127.0.0.1:{port(8858)}',ZK_CONNECT=f'127.0.0.1:{port(2181)}')
